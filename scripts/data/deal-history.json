@@ -3326,9 +3326,9 @@
     },
     "ce286891fc29": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-11-28",
-      "endedAt": null
+      "endedAt": "2026-11-29"
     },
     "ce32de15696e": {
       "source": "IT之家",
@@ -3458,9 +3458,9 @@
     },
     "f1323ce17329": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-11-28",
-      "endedAt": null
+      "endedAt": "2026-11-29"
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -10636,6 +10636,36 @@
       "label": {
         "title": "inclusionAI: Ling 3.2 Flash (free)",
         "vendor": "inclusionAI"
+      }
+    },
+    {
+      "id": "ce286891fc29",
+      "at": "2026-11-29",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-11-28",
+      "runAt": "2026-11-28T19:38:09.368Z",
+      "label": {
+        "title": "Takehound",
+        "vendor": "Takehound"
+      }
+    },
+    {
+      "id": "f1323ce17329",
+      "at": "2026-11-29",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-11-28",
+      "runAt": "2026-11-28T19:38:09.368Z",
+      "label": {
+        "title": "NotiQ",
+        "vendor": "NotiQ"
       }
     }
   ]
