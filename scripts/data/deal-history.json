@@ -2814,6 +2814,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "2b95f56ce3a1": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-11-29",
+      "endedAt": null
+    },
     "2e5118bcd2c1": {
       "source": "AppSumo",
       "misses": 2,
@@ -3348,12 +3354,6 @@
       "since": "2026-11-23",
       "endedAt": "2026-11-24"
     },
-    "d175c32f71fd": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-21",
-      "endedAt": "2026-11-21"
-    },
     "d262c0445b55": {
       "source": "快科技",
       "misses": 1,
@@ -3455,12 +3455,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "f1323ce17329": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-28",
-      "endedAt": "2026-11-29"
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -10667,6 +10661,34 @@
         "title": "NotiQ",
         "vendor": "NotiQ"
       }
+    },
+    {
+      "id": "d175c32f71fd",
+      "at": "2026-11-29",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-11-29T05:46:51.697Z"
+    },
+    {
+      "id": "d175c32f71fd",
+      "at": "2026-11-29",
+      "type": "updated",
+      "field": "category",
+      "from": "音频语音",
+      "to": "其他",
+      "origin": "observed",
+      "runAt": "2026-11-29T05:46:51.697Z"
+    },
+    {
+      "id": "f1323ce17329",
+      "at": "2026-11-29",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-11-29T05:46:51.697Z"
     }
   ]
 }
