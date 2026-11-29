@@ -2772,6 +2772,12 @@
       "since": "2026-11-27",
       "endedAt": "2026-11-27"
     },
+    "1e6664d8fe3a": {
+      "source": "快科技",
+      "misses": 1,
+      "since": "2026-11-30",
+      "endedAt": null
+    },
     "1fff4784ec9d": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -2813,12 +2819,6 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
-    },
-    "2b95f56ce3a1": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-11-29",
-      "endedAt": null
     },
     "2e5118bcd2c1": {
       "source": "AppSumo",
@@ -3354,6 +3354,12 @@
       "since": "2026-11-23",
       "endedAt": "2026-11-24"
     },
+    "d175c32f71fd": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-11-30",
+      "endedAt": null
+    },
     "d262c0445b55": {
       "source": "快科技",
       "misses": 1,
@@ -3455,6 +3461,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "f1323ce17329": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-11-30",
+      "endedAt": null
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -10689,6 +10701,63 @@
       "from": null,
       "to": null,
       "runAt": "2026-11-29T05:46:51.697Z"
+    },
+    {
+      "id": "6bbf47fba8d3",
+      "at": "2026-11-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "快科技",
+        "sourceUrl": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+        "verified": false
+      },
+      "runAt": "2026-11-29T20:00:11.441Z"
+    },
+    {
+      "id": "99229f326e43",
+      "at": "2026-11-30",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-11-29T20:00:11.441Z"
+    },
+    {
+      "id": "c24e115fffed",
+      "at": "2026-11-30",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-11-29",
+      "to": "2026-12-01",
+      "origin": "observed",
+      "runAt": "2026-11-29T20:00:11.441Z"
+    },
+    {
+      "id": "d0b90f1ad076",
+      "at": "2026-11-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $49，原价 $599（省 92%）",
+        "pricingModel": "paid",
+        "priceLine": "$49 终身（原价 $599）",
+        "type": "deal",
+        "category": "搜索研究",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-11-29T20:00:11.441Z"
     }
   ]
 }
