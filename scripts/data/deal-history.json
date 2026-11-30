@@ -2774,9 +2774,9 @@
     },
     "1e6664d8fe3a": {
       "source": "快科技",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-11-30",
-      "endedAt": null
+      "endedAt": "2026-11-30"
     },
     "1fff4784ec9d": {
       "source": "aitools.fyi",
@@ -2916,12 +2916,6 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
-    "42df4fdc8aa9": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-25",
-      "endedAt": "2026-11-25"
-    },
     "44848acd19f3": {
       "source": "AppSumo",
       "misses": 2,
@@ -3036,6 +3030,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "6bbf47fba8d3": {
+      "source": "快科技",
+      "misses": 1,
+      "since": "2026-11-30",
+      "endedAt": null
+    },
     "6c02d0ffe148": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3089,12 +3089,6 @@
       "misses": 2,
       "since": "2026-11-28",
       "endedAt": "2026-11-28"
-    },
-    "7b9e80d90afc": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-25",
-      "endedAt": "2026-11-25"
     },
     "7d8921eb5c47": {
       "source": "aitools.fyi",
@@ -3294,12 +3288,6 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
-    "c2fc2a641d49": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-25",
-      "endedAt": "2026-11-25"
-    },
     "c3d6bd34ebfe": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3311,12 +3299,6 @@
       "misses": 2,
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
-    },
-    "c8784a307734": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-28",
-      "endedAt": "2026-11-28"
     },
     "c9c5429f2205": {
       "source": "aitools.fyi",
@@ -3348,6 +3330,12 @@
       "since": "2026-11-14",
       "endedAt": "2026-11-15"
     },
+    "d0b90f1ad076": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-11-30",
+      "endedAt": null
+    },
     "d0ed1daf6974": {
       "source": "AppSumo",
       "misses": 2,
@@ -3356,9 +3344,9 @@
     },
     "d175c32f71fd": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-11-30",
-      "endedAt": null
+      "endedAt": "2026-11-30"
     },
     "d262c0445b55": {
       "source": "快科技",
@@ -3464,9 +3452,9 @@
     },
     "f1323ce17329": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-11-30",
-      "endedAt": null
+      "endedAt": "2026-11-30"
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -10758,6 +10746,124 @@
         "verified": false
       },
       "runAt": "2026-11-29T20:00:11.441Z"
+    },
+    {
+      "id": "1e6664d8fe3a",
+      "at": "2026-11-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-11-30",
+      "runAt": "2026-11-30T06:24:03.351Z",
+      "label": {
+        "title": "豆包发布AI个人助理小豆：正式开启公测",
+        "vendor": "豆包"
+      }
+    },
+    {
+      "id": "23d7b85f4992",
+      "at": "2026-11-30",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-11-30T06:24:03.351Z"
+    },
+    {
+      "id": "27558d3945c7",
+      "at": "2026-11-30",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-11-30T06:24:03.351Z"
+    },
+    {
+      "id": "42df4fdc8aa9",
+      "at": "2026-11-30",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-11-30T06:24:03.351Z"
+    },
+    {
+      "id": "7b9e80d90afc",
+      "at": "2026-11-30",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-11-30T06:24:03.351Z"
+    },
+    {
+      "id": "c2fc2a641d49",
+      "at": "2026-11-30",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-11-30T06:24:03.351Z"
+    },
+    {
+      "id": "c8784a307734",
+      "at": "2026-11-30",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-11-30T06:24:03.351Z"
+    },
+    {
+      "id": "d175c32f71fd",
+      "at": "2026-11-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-11-30",
+      "runAt": "2026-11-30T06:24:03.351Z",
+      "label": {
+        "title": "Press Ranger",
+        "vendor": "Press Ranger"
+      }
+    },
+    {
+      "id": "f1323ce17329",
+      "at": "2026-11-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-11-30",
+      "runAt": "2026-11-30T06:24:03.351Z",
+      "label": {
+        "title": "NotiQ",
+        "vendor": "NotiQ"
+      }
+    },
+    {
+      "id": "ff99bb95e732",
+      "at": "2026-11-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "快科技",
+        "sourceUrl": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+        "verified": false
+      },
+      "runAt": "2026-11-30T06:24:03.351Z"
     }
   ]
 }
