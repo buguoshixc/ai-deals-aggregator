@@ -2820,6 +2820,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "2b95f56ce3a1": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-01",
+      "endedAt": null
+    },
     "2e5118bcd2c1": {
       "source": "AppSumo",
       "misses": 2,
@@ -2868,12 +2874,6 @@
       "since": "2026-11-17",
       "endedAt": "2026-11-17"
     },
-    "39d2832e3c8f": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-11-12",
-      "endedAt": "2026-11-12"
-    },
     "3c435ea3c1e1": {
       "source": "快科技",
       "misses": 1,
@@ -2915,6 +2915,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "42df4fdc8aa9": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-01",
+      "endedAt": null
     },
     "44848acd19f3": {
       "source": "AppSumo",
@@ -3288,6 +3294,18 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "bf08e4fbd5ac": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-01",
+      "endedAt": null
+    },
+    "c2fc2a641d49": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-01",
+      "endedAt": null
+    },
     "c3d6bd34ebfe": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3299,6 +3317,12 @@
       "misses": 2,
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
+    },
+    "c8784a307734": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-01",
+      "endedAt": null
     },
     "c9c5429f2205": {
       "source": "aitools.fyi",
@@ -3332,21 +3356,15 @@
     },
     "d0b90f1ad076": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-11-30",
-      "endedAt": null
+      "endedAt": "2026-12-01"
     },
     "d0ed1daf6974": {
       "source": "AppSumo",
       "misses": 2,
       "since": "2026-11-23",
       "endedAt": "2026-11-24"
-    },
-    "d175c32f71fd": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-30",
-      "endedAt": "2026-11-30"
     },
     "d262c0445b55": {
       "source": "快科技",
@@ -3449,12 +3467,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "f1323ce17329": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-30",
-      "endedAt": "2026-11-30"
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -10864,6 +10876,175 @@
         "verified": false
       },
       "runAt": "2026-11-30T06:24:03.351Z"
+    },
+    {
+      "id": "23d7b85f4992",
+      "at": "2026-12-01",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "39d2832e3c8f",
+      "at": "2026-12-01",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "c65b5fa37a6a",
+      "at": "2026-12-01",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "AppSumo 终身授权限时折扣：现价 $119，原价 $750（省 84%）",
+      "to": "AppSumo 终身授权限时折扣：现价 $129，原价 $750（省 83%）",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "c65b5fa37a6a",
+      "at": "2026-12-01",
+      "type": "benefit_changed",
+      "field": "priceLine",
+      "from": "$119 终身（原价 $750）",
+      "to": "$129 终身（原价 $750）",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "c65b5fa37a6a",
+      "at": "2026-12-01",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-11-30",
+      "to": "2026-12-02",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "c6fee0cf11a5",
+      "at": "2026-12-01",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "AppSumo 终身授权限时折扣：现价 $279，原价 $649（省 57%）",
+      "to": "AppSumo 终身授权限时折扣：现价 $289，原价 $649（省 55%）",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "c6fee0cf11a5",
+      "at": "2026-12-01",
+      "type": "benefit_changed",
+      "field": "priceLine",
+      "from": "$279 终身（原价 $649）",
+      "to": "$289 终身（原价 $649）",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "c6fee0cf11a5",
+      "at": "2026-12-01",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-11-30",
+      "to": "2026-12-02",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "d0b90f1ad076",
+      "at": "2026-12-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-11-30",
+      "runAt": "2026-12-01T01:14:39.389Z",
+      "label": {
+        "title": "QuQi",
+        "vendor": "QuQi"
+      }
+    },
+    {
+      "id": "d175c32f71fd",
+      "at": "2026-12-01",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "d324e2e454ba",
+      "at": "2026-12-01",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "极客公园",
+        "sourceUrl": "https://www.geekpark.net/rss",
+        "verified": false
+      },
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "f1323ce17329",
+      "at": "2026-12-01",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "fed3ff711f11",
+      "at": "2026-12-01",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "AppSumo 终身授权限时折扣：现价 $69，原价 $288（省 76%）",
+      "to": "AppSumo 终身授权限时折扣：现价 $79，原价 $288（省 73%）",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "fed3ff711f11",
+      "at": "2026-12-01",
+      "type": "benefit_changed",
+      "field": "priceLine",
+      "from": "$69 终身（原价 $288）",
+      "to": "$79 终身（原价 $288）",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "fed3ff711f11",
+      "at": "2026-12-01",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-11-30",
+      "to": "2026-12-02",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
+    },
+    {
+      "id": "fed3ff711f11",
+      "at": "2026-12-01",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-01T01:14:39.389Z"
     }
   ]
 }
