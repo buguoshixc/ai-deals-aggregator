@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-03T22:37:06+08:00",
-  "count": 283,
+  "count": 284,
   "deals": [
     {
       "id": "2eae0e246de2",
@@ -11162,6 +11162,92 @@
           "capturedAt": "2026-09-22"
         }
       ]
+    },
+    {
+      "id": "f925db207f3d",
+      "title": "Taskade CYBER 年付首单 30% 优惠（Taskade Genesis）",
+      "vendor": "Taskade",
+      "url": "https://www.taskade.com/pricing",
+      "source": "Curated",
+      "sourceUrl": null,
+      "region": "global",
+      "type": "deal",
+      "discountInfo": "新订阅用户在官方定价页选择年付套餐，结账时输入优惠码 CYBER，首笔账单可享 30% 优惠（Pro 年付标价 $10/月、$120/年，折后首年约 $84）。",
+      "pricingModel": "paid",
+      "priceLine": "Pro 年付 $120/年 → 首年约 $84",
+      "features": [
+        "优惠码 CYBER",
+        "年付首单 30%",
+        "Taskade Genesis 应用构建"
+      ],
+      "category": "办公效率",
+      "description": "Taskade Genesis 用一条提示生成可发布应用；在 https://www.taskade.com/pricing 选择年付档位，在结账页输入 CYBER。限新订阅；年付 Pro / Business / Max（Max 月付满足 $70 门槛亦可）；不含月付 Starter / Pro / Business、Enterprise 与一次性 License。500 次使用上限；截止 2026-12-31 23:59 太平洋时间。",
+      "eligibility": "新订阅用户（年付套餐）",
+      "validity": "至 2026-12-31 23:59 太平洋时间",
+      "expiresAt": "2026-12-31",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-03",
+      "verified": true,
+      "verifiedAt": "2026-12-03",
+      "audience": [
+        "general",
+        "developer"
+      ],
+      "benefitType": [
+        "discount"
+      ],
+      "eligibilityDetail": {
+        "identityVerificationRequired": false,
+        "newUserOnly": true
+      },
+      "claimRequirements": {
+        "manualApplication": false,
+        "accountRequired": true
+      },
+      "availability": {
+        "chinaUsable": "unknown"
+      },
+      "provenance": {
+        "credibility": "editorial",
+        "sourceUrl": "https://www.taskade.com/pricing",
+        "verifiedAt": "2026-12-03",
+        "contrib": {
+          "audience": [
+            "editorial"
+          ],
+          "benefitType": [
+            "editorial"
+          ],
+          "eligibilityDetail": [
+            "editorial"
+          ],
+          "claimRequirements": [
+            "editorial"
+          ],
+          "availability": [
+            "editorial"
+          ]
+        },
+        "fields": {
+          "audience": {
+            "basis": "source",
+            "derived": "stated"
+          },
+          "benefitType": {
+            "basis": "source",
+            "derived": "stated"
+          },
+          "eligibilityDetail": {
+            "basis": "source",
+            "derived": "stated"
+          },
+          "claimRequirements": {
+            "basis": "source",
+            "derived": "stated",
+            "note": "定价页促销横幅写明结账输入 CYBER"
+          }
+        }
+      }
     }
   ]
 }
