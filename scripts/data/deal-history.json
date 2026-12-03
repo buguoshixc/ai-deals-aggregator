@@ -2736,6 +2736,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-19"
     },
+    "0ad91501f24e": {
+      "source": "少数派",
+      "misses": 0,
+      "since": "2026-12-04",
+      "endedAt": "2026-12-04"
+    },
     "0d9b9646f1a5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3024,12 +3030,6 @@
       "since": "2026-12-01",
       "endedAt": null
     },
-    "646537ceb49c": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-02",
-      "endedAt": "2026-12-03"
-    },
     "654e05ed3453": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3222,17 +3222,17 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "935d32387deb": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-04",
+      "endedAt": null
+    },
     "940d872f9eac": {
       "source": "OpenRouter",
       "misses": 2,
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
-    },
-    "97d21ff73d3e": {
-      "source": "智谱AI活动页",
-      "misses": 1,
-      "since": "2026-12-03",
-      "endedAt": null
     },
     "98b5e610f7bc": {
       "source": "aitools.fyi",
@@ -3272,9 +3272,9 @@
     },
     "a01ebd902884": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-03",
-      "endedAt": null
+      "endedAt": "2026-12-04"
     },
     "a134b60a8edc": {
       "source": "aitools.fyi",
@@ -3296,9 +3296,9 @@
     },
     "a67c07bf4993": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-03",
-      "endedAt": null
+      "endedAt": "2026-12-04"
     },
     "a9053ca847fb": {
       "source": "aitools.fyi",
@@ -3342,17 +3342,17 @@
       "since": "2026-12-01",
       "endedAt": "2026-12-01"
     },
+    "c08f69abf1ff": {
+      "source": "36氪",
+      "misses": 0,
+      "since": "2026-12-04",
+      "endedAt": "2026-12-04"
+    },
     "c24e115fffed": {
       "source": "AppSumo",
       "misses": 2,
       "since": "2026-12-01",
       "endedAt": "2026-12-02"
-    },
-    "c2fc2a641d49": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-02",
-      "endedAt": "2026-12-03"
     },
     "c3d6bd34ebfe": {
       "source": "aitools.fyi",
@@ -3515,6 +3515,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "f34797ef8750": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-04",
+      "endedAt": null
     },
     "f68dfc4184bf": {
       "source": "IT之家",
@@ -12040,6 +12046,112 @@
         "title": "RobinReach",
         "vendor": "RobinReach"
       }
+    },
+    {
+      "id": "0ad91501f24e",
+      "at": "2026-12-04",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_expired",
+      "runAt": "2026-12-03T23:55:29.645Z",
+      "label": {
+        "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
+        "vendor": "ChatGPT"
+      }
+    },
+    {
+      "id": "2d983b8730bc",
+      "at": "2026-12-04",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-03T23:55:29.645Z"
+    },
+    {
+      "id": "646537ceb49c",
+      "at": "2026-12-04",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-03T23:55:29.645Z"
+    },
+    {
+      "id": "a01ebd902884",
+      "at": "2026-12-04",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-03",
+      "runAt": "2026-12-03T23:55:29.645Z",
+      "label": {
+        "title": "SalesBlink",
+        "vendor": "SalesBlink"
+      }
+    },
+    {
+      "id": "a67c07bf4993",
+      "at": "2026-12-04",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-03",
+      "runAt": "2026-12-03T23:55:29.645Z",
+      "label": {
+        "title": "Ankon AI",
+        "vendor": "Ankon AI"
+      }
+    },
+    {
+      "id": "c08f69abf1ff",
+      "at": "2026-12-04",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_expired",
+      "runAt": "2026-12-03T23:55:29.645Z",
+      "label": {
+        "title": "8点1氪丨英伟达市值一夜蒸发近9800亿元；福布斯中国辟谣“8万元包上榜”；斗鱼及创始人陈少杰被执行1.9亿余元",
+        "vendor": "Anthropic"
+      }
+    },
+    {
+      "id": "c2fc2a641d49",
+      "at": "2026-12-04",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-03T23:55:29.645Z"
+    },
+    {
+      "id": "c2fc2a641d49",
+      "at": "2026-12-04",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-02",
+      "to": "2026-12-05",
+      "origin": "observed",
+      "runAt": "2026-12-03T23:55:29.645Z"
+    },
+    {
+      "id": "fed3ff711f11",
+      "at": "2026-12-04",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-03T23:55:29.645Z"
     }
   ]
 }
