@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:16:26.604Z",
+  "generatedAt": "2026-12-03T14:37:25.266Z",
   "_note": "机器账本（collect 侧 scripts/tools/sync-vendor-slug-ledger.js 维护，**禁止手改**）：记录 /vendor/<slug>/ 已发布过的厂商 slug 与首次路由时间。人工要改 slug 时改 scripts/data/vendor-slugs.json（覆盖表），并在 scripts/data/landing-aliases.json 登记旧路由 → 新路由，让本工具迁移账本。构建过程不写这份文件。",
   "vendors": [
     {
@@ -115,6 +115,12 @@
       "vendorName": "AWS",
       "slug": "aws",
       "firstRoutedAt": "2026-11-15T09:25:13.229Z",
+      "status": "active"
+    },
+    {
+      "vendorName": "Baidu",
+      "slug": "baidu",
+      "firstRoutedAt": "2026-12-03T14:37:25.264Z",
       "status": "active"
     },
     {
@@ -238,6 +244,12 @@
       "status": "active"
     },
     {
+      "vendorName": "LiquidAI",
+      "slug": "liquidai",
+      "firstRoutedAt": "2026-12-03T14:37:25.264Z",
+      "status": "active"
+    },
+    {
       "vendorName": "Microsoft",
       "slug": "microsoft",
       "firstRoutedAt": "2026-11-15T09:25:13.229Z",
@@ -340,6 +352,12 @@
       "status": "active"
     },
     {
+      "vendorName": "Recursive",
+      "slug": "recursive",
+      "firstRoutedAt": "2026-12-03T14:37:25.264Z",
+      "status": "active"
+    },
+    {
       "vendorName": "Replit",
       "slug": "replit",
       "firstRoutedAt": "2026-11-15T09:25:13.229Z",
@@ -367,6 +385,12 @@
       "vendorName": "Rocky AI",
       "slug": "rocky-ai",
       "firstRoutedAt": "2026-11-22T19:08:10.020Z",
+      "status": "active"
+    },
+    {
+      "vendorName": "ScaleDown",
+      "slug": "scaledown",
+      "firstRoutedAt": "2026-12-03T14:37:25.264Z",
       "status": "active"
     },
     {

@@ -5,13 +5,21 @@
     "aggregator": "https://codex-resets.com",
     "account": "https://x.com/thsottiaux"
   },
-  "fetchedAt": "2026-12-02T20:15:22.237Z",
+  "fetchedAt": "2026-12-03T14:37:07.289Z",
   "stats": {
-    "total": 75,
-    "avgIntervalDays": 6,
-    "lastResetAt": "2026-12-02T04:44:12.000Z"
+    "total": 76,
+    "avgIntervalDays": 5.9,
+    "lastResetAt": "2026-12-03T07:47:17.000Z"
   },
   "events": [
+    {
+      "tweetId": "2128395632465576043",
+      "tweetUrl": "https://x.com/thsottiaux/status/2128395632465576043",
+      "announcedAt": "2026-12-03T07:47:17.000Z",
+      "resetType": "regular",
+      "source": "webhook",
+      "text": "My dot just confirmed that the reset is done"
+    },
     {
       "tweetId": "2127987172976529572",
       "tweetUrl": "https://x.com/thsottiaux/status/2127987172976529572",

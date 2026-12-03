@@ -2712,12 +2712,6 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
-    "06bc1d631f62": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-11-27",
-      "endedAt": "2026-11-28"
-    },
     "070cad8aa770": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -2783,12 +2777,6 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-15"
-    },
-    "23d7b85f4992": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-02",
-      "endedAt": "2026-12-03"
     },
     "2608e4a555a7": {
       "source": "Futuretools",
@@ -2990,9 +2978,9 @@
     },
     "5c45f40df3ed": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-03",
-      "endedAt": null
+      "endedAt": "2026-12-03"
     },
     "5e3897face03": {
       "source": "Futuretools",
@@ -3126,12 +3114,6 @@
       "since": "2026-11-28",
       "endedAt": "2026-11-28"
     },
-    "7b9e80d90afc": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-02",
-      "endedAt": "2026-12-03"
-    },
     "7d8921eb5c47": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3246,6 +3228,12 @@
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
     },
+    "97d21ff73d3e": {
+      "source": "智谱AI活动页",
+      "misses": 1,
+      "since": "2026-12-03",
+      "endedAt": null
+    },
     "98b5e610f7bc": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3282,6 +3270,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "a01ebd902884": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-03",
+      "endedAt": null
+    },
     "a134b60a8edc": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3299,6 +3293,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "a67c07bf4993": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-03",
+      "endedAt": null
     },
     "a9053ca847fb": {
       "source": "aitools.fyi",
@@ -3332,9 +3332,9 @@
     },
     "bce5afb96302": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-03",
-      "endedAt": null
+      "endedAt": "2026-12-03"
     },
     "bf08e4fbd5ac": {
       "source": "Futuretools",
@@ -3554,9 +3554,9 @@
     },
     "fa69020c164a": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-03",
-      "endedAt": null
+      "endedAt": "2026-12-03"
     },
     "fef21feaac71": {
       "source": "AppSumo",
@@ -11792,6 +11792,254 @@
       "to": "https://appsumo.com/collections/new/",
       "origin": "observed",
       "runAt": "2026-12-02T20:15:21.815Z"
+    },
+    {
+      "id": "06bc1d631f62",
+      "at": "2026-12-03",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "14f39f10f728",
+      "at": "2026-12-03",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：20 次/分钟；每日 50 次（累计购买 <10 credits）或 1000 次（≥10 credits）—— 出自 OpenRouter 官方限流文档；官方未标注免费截止日期",
+      "to": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：未标注（官方限流文档本次不可用或结构变化，未做猜测）；官方未标注免费截止日期",
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "14f39f10f728",
+      "at": "2026-12-03",
+      "type": "benefit_changed",
+      "field": "features",
+      "from": [
+        "免费 API",
+        "20 RPM / 50 RPD",
+        ":free 路由"
+      ],
+      "to": [
+        "免费 API",
+        "限流未标注",
+        ":free 路由"
+      ],
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "23d7b85f4992",
+      "at": "2026-12-03",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "23d7b85f4992",
+      "at": "2026-12-03",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-02",
+      "to": "2026-12-05",
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "3ce71322b703",
+      "at": "2026-12-03",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $89，原价 $816（省 89%）",
+        "pricingModel": "paid",
+        "priceLine": "$89 终身（原价 $816）",
+        "type": "deal",
+        "category": "其他",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "5c45f40df3ed",
+      "at": "2026-12-03",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-03",
+      "runAt": "2026-12-03T14:37:06.333Z",
+      "label": {
+        "title": "CluGTM (formerly Cleanlist AI)",
+        "vendor": "CluGTM"
+      }
+    },
+    {
+      "id": "70429356df40",
+      "at": "2026-12-03",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：未标注（官方限流文档本次不可用或结构变化，未做猜测）；官方未标注免费截止日期",
+        "pricingModel": "free",
+        "priceLine": "$0 输入 / $0 输出（免费）",
+        "features": [
+          "免费 API",
+          "限流未标注",
+          ":free 路由"
+        ],
+        "validity": "官方未标注免费截止日期",
+        "type": "deal",
+        "category": "API服务",
+        "region": "global",
+        "source": "OpenRouter",
+        "sourceUrl": "https://openrouter.ai/api/v1/models",
+        "verified": false
+      },
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "7b9e80d90afc",
+      "at": "2026-12-03",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "7b9e80d90afc",
+      "at": "2026-12-03",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-02",
+      "to": "2026-12-05",
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "98cfbb26c5cc",
+      "at": "2026-12-03",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：20 次/分钟；每日 50 次（累计购买 <10 credits）或 1000 次（≥10 credits）—— 出自 OpenRouter 官方限流文档；官方未标注免费截止日期",
+      "to": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：未标注（官方限流文档本次不可用或结构变化，未做猜测）；官方未标注免费截止日期",
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "98cfbb26c5cc",
+      "at": "2026-12-03",
+      "type": "benefit_changed",
+      "field": "features",
+      "from": [
+        "免费 API",
+        "20 RPM / 50 RPD",
+        ":free 路由"
+      ],
+      "to": [
+        "免费 API",
+        "限流未标注",
+        ":free 路由"
+      ],
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "a51acd912e48",
+      "at": "2026-12-03",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：未标注（官方限流文档本次不可用或结构变化，未做猜测）；官方未标注免费截止日期",
+        "pricingModel": "free",
+        "priceLine": "$0 输入 / $0 输出（免费）",
+        "features": [
+          "免费 API",
+          "限流未标注",
+          ":free 路由"
+        ],
+        "validity": "官方未标注免费截止日期",
+        "type": "deal",
+        "category": "API服务",
+        "region": "global",
+        "source": "OpenRouter",
+        "sourceUrl": "https://openrouter.ai/api/v1/models",
+        "verified": false
+      },
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "b63e21241678",
+      "at": "2026-12-03",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：20 次/分钟；每日 50 次（累计购买 <10 credits）或 1000 次（≥10 credits）—— 出自 OpenRouter 官方限流文档；官方未标注免费截止日期",
+      "to": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：未标注（官方限流文档本次不可用或结构变化，未做猜测）；官方未标注免费截止日期",
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "b63e21241678",
+      "at": "2026-12-03",
+      "type": "benefit_changed",
+      "field": "features",
+      "from": [
+        "免费 API",
+        "20 RPM / 50 RPD",
+        ":free 路由"
+      ],
+      "to": [
+        "免费 API",
+        "限流未标注",
+        ":free 路由"
+      ],
+      "origin": "observed",
+      "runAt": "2026-12-03T14:37:06.333Z"
+    },
+    {
+      "id": "bce5afb96302",
+      "at": "2026-12-03",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-03",
+      "runAt": "2026-12-03T14:37:06.333Z",
+      "label": {
+        "title": "Visby",
+        "vendor": "Visby"
+      }
+    },
+    {
+      "id": "fa69020c164a",
+      "at": "2026-12-03",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-03",
+      "runAt": "2026-12-03T14:37:06.333Z",
+      "label": {
+        "title": "RobinReach",
+        "vendor": "RobinReach"
+      }
     }
   ]
 }
