@@ -97,12 +97,31 @@ if (baseline.code !== 0) {
   process.exit(1);
 }
 
-/** 覆盖层里**真的有译文**的字段数（空字符串是 --scaffold 留下的空槽位，normalizeZh 当没译处理） */
-const overlayFieldCount = () => Object.keys(JSON.parse(original).byId)
-  .reduce((n, id) => n + Object.keys(JSON.parse(original).byId[id])
-    .filter(k => !k.startsWith('_') && k !== 'src' &&
-      typeof JSON.parse(original).byId[id][k] === 'string' && JSON.parse(original).byId[id][k].trim())
-    .length, 0);
+/**
+ * 字段数与漂移的**基线**都取自这次干净构建 / check，而不是覆盖层的原始字段数。
+ *
+ * 为什么（2026-12-04，issue #161）：覆盖层里可能本来就存在孤儿、原文已变、不合规的译文——
+ * 它们会被构建丢弃并回退英文，这是「译文层建议性」允许的常态。若拿覆盖层字段数当基线，
+ * 任何一处存量漂移都会让「坏字段 −1」的期望值永远差 1（85−1=84 vs 产物 83），
+ * 译文层就从「建议性」变回「停版开关」：#150 / #154 / #161 三次停版都是这个形状。
+ * 取产物基线，断言就只剩这条用例真正要证明的事：坏掉的那一个字段被丢掉了。
+ */
+const baselineCounted = /中文译文: \d+\/\d+ 条带中文译文（(\d+) 个字段）/.exec(baseline.out);
+if (!baselineCounted) {
+  console.log('\n❌ 干净构建的输出里没有「中文译文: …（N 个字段）」，无法建立字段数基线');
+  process.exit(1);
+}
+const baselineFields = Number(baselineCounted[1]);
+
+/** 演练前就存在的漂移数：复原检查回到这个数，而不是写死 0（存量漂移不是本次演练造成的）。 */
+const baselineCheck = runCheck();
+const baselineDriftCounted = /漂移 (\d+) 处/.exec(baselineCheck.out);
+if (!baselineDriftCounted) {
+  console.log('\n❌ 干净数据上的 check:zh 没有输出「漂移 N 处」，无法建立漂移基线');
+  console.log(`   ${baselineCheck.out.split('\n').slice(0, 3).join(' | ')}`);
+  process.exit(1);
+}
+const baselineDrift = Number(baselineDriftCounted[1]);
 
 function record(name, pass, detail, r) {
   results.push({ name, pass, detail });
@@ -132,7 +151,7 @@ try {
   write(bad);
   const r1 = run();
   const counted1 = /中文译文: \d+\/\d+ 条带中文译文（(\d+) 个字段）/.exec(r1.out);
-  const expected1 = overlayFieldCount() - 1;
+  const expected1 = baselineFields - 1;
   record('译文不含汉字 → 丢弃该字段、回退英文，构建照发',
     r1.code === 0 && /译文不合规，已回退英文原文/.test(r1.out) &&
       counted1 && Number(counted1[1]) === expected1,
@@ -144,7 +163,7 @@ try {
   write(stale);
   const r2 = run();
   const counted = /中文译文: \d+\/\d+ 条带中文译文（(\d+) 个字段）/.exec(r2.out);
-  const expected = overlayFieldCount() - 1;
+  const expected = baselineFields - 1;
   record('原文已变 → 警告并停用该字段译文',
     r2.code === 0 && /原文已变，译文已停用/.test(r2.out) &&
     counted && Number(counted[1]) === expected,
@@ -164,7 +183,7 @@ try {
   const r3b = runCheck();
   const r3bStrict = runCheck(['--strict']);
   record('译文对不上 id → check 标出漂移但不阻塞（--strict 才拦）',
-    r3b.code === 0 && /漂移 1 处/.test(r3b.out) && /孤儿\s+\[deadbeef0000\]/.test(r3b.out) &&
+    r3b.code === 0 && new RegExp(`漂移 ${baselineDrift + 1} 处`).test(r3b.out) && /孤儿\s+\[deadbeef0000\]/.test(r3b.out) &&
       r3bStrict.code !== 0 && /--strict/.test(r3bStrict.out),
     r3b.code === 0
       ? (r3bStrict.code !== 0 ? '建议性已标出，--strict 已拦' : '建议性放行，但 --strict 竟然也放行（牙没了）')
@@ -224,7 +243,7 @@ try {
   const r5b = runCheck();
   const r5bStrict = runCheck(['--strict']);
   record('撤回整条译文 → check 标出「管不到」但不阻塞（--strict 才拦）',
-    r5b.code === 0 && /漂移 1 处/.test(r5b.out) && /管不到/.test(r5b.out) && !/译文与数据一致/.test(r5b.out) &&
+    r5b.code === 0 && new RegExp(`漂移 ${baselineDrift + 1} 处`).test(r5b.out) && /管不到/.test(r5b.out) && !/译文与数据一致/.test(r5b.out) &&
       r5bStrict.code !== 0,
     r5b.code === 0
       ? (r5bStrict.code !== 0 ? '建议性已标出，--strict 已拦' : '建议性放行，但 --strict 竟然也放行（牙没了）')
@@ -235,20 +254,19 @@ try {
 
 // 复原后再构建一次：确认演练没有把覆盖层改坏
 const back = run();
-const fields = overlayFieldCount();
-const restored = back.code === 0 && new RegExp(`中文译文: \\d+/\\d+ 条带中文译文（${fields} 个字段）`).test(back.out);
+const restored = back.code === 0 && new RegExp(`中文译文: \\d+/\\d+ 条带中文译文（${baselineFields} 个字段）`).test(back.out);
 
 /**
- * 复原后的复核：要求**漂移回到 0 且 exit 0**。
+ * 复原后的复核：要求**漂移回到演练前的基线且 exit 0**（基线不是写死的 0，见上）。
  *
  * 为什么不再看「有没有待译超期」：2026-11-08 起译文层是**建议性**的，待译/超期只报告、
  * 不影响退出码。但也不能只查 exit 0（那等于「什么都看不见」也是绿的）：
- * 「漂移 0 处」证明检测器仍然看得见脏数据，只是不拦发布。
+ * 「漂移 N 处」与演练前一致，证明检测器仍然看得见脏数据，只是不拦发布。
  * 反过来说，复原后 exit 非 0 就说明建议性语义坏了（会重新卡死发布），这条同样会红。
  */
 const backCheck = runCheck();
-const driftZero = /漂移 0 处/.test(backCheck.out) && /✓ 漂移 0 处/.test(backCheck.out);
-const checkClean = driftZero && backCheck.code === 0;
+const driftBack = new RegExp(`漂移 ${baselineDrift} 处`).test(backCheck.out);
+const checkClean = driftBack && backCheck.code === 0;
 
 /* ------------------------------------------------------------------ */
 /* ⑦ 待译的年龄门禁：新条目进得来、陈年条目不放过                        */
@@ -451,8 +469,8 @@ try {
 
 console.log('\n=== 中文译文层演练（建议性：坏译文回退英文，不阻塞发布）===');
 results.forEach(r => console.log(`  ${r.pass ? '✓' : '✗'} ${r.name} — ${r.detail}`));
-console.log(`  ${restored ? '✓' : '✗'} 复原后构建回到 ${fields} 个译文字段`);
-console.log(`  ${checkClean ? '✓' : '✗'} 复原后 check 漂移回到 0 且建议性 exit 0`);
+console.log(`  ${restored ? '✓' : '✗'} 复原后构建回到 ${baselineFields} 个译文字段（演练前基线）`);
+console.log(`  ${checkClean ? '✓' : '✗'} 复原后 check 漂移回到 ${baselineDrift} 处（演练前基线）且建议性 exit 0`);
 const extra = [restored, checkClean];
 const failed = results.filter(r => !r.pass).length + extra.filter(v => !v).length;
 console.log(`\n${failed ? '❌' : '✅'} 演练 ${results.length + extra.length} 项，失败 ${failed} 项`);
