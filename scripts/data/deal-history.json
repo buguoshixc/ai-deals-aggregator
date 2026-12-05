@@ -2720,9 +2720,9 @@
     },
     "0750a3061d72": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-05",
-      "endedAt": null
+      "endedAt": "2026-12-06"
     },
     "08220811a35d": {
       "source": "爱范儿",
@@ -3006,6 +3006,12 @@
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
     },
+    "59f1ec99bf2d": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-06",
+      "endedAt": null
+    },
     "5d66f28a59b5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3052,6 +3058,12 @@
       "source": "IT之家",
       "misses": 1,
       "since": "2026-12-01",
+      "endedAt": "2026-12-06"
+    },
+    "646537ceb49c": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-06",
       "endedAt": null
     },
     "6534fe4c9677": {
@@ -3353,12 +3365,6 @@
       "misses": 2,
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
-    },
-    "b0e7aa9b16b6": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-01",
-      "endedAt": "2026-12-02"
     },
     "b4d191dd0c65": {
       "source": "Futuretools",
@@ -12882,6 +12888,64 @@
         "title": "Paperguide",
         "vendor": "Paperguide"
       }
+    },
+    {
+      "id": "0750a3061d72",
+      "at": "2026-12-06",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-05",
+      "runAt": "2026-12-05T19:57:21.124Z",
+      "label": {
+        "title": "Flora AI",
+        "vendor": "Flora AI"
+      }
+    },
+    {
+      "id": "3b964ce97a37",
+      "at": "2026-12-06",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $95，原价 $249（省 62%）",
+        "pricingModel": "paid",
+        "priceLine": "$95 终身（原价 $249）",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-05T19:57:21.124Z"
+    },
+    {
+      "id": "63eec5e817b2",
+      "at": "2026-12-06",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_expired",
+      "runAt": "2026-12-05T19:57:21.124Z",
+      "label": {
+        "title": "全球首个：联想为部分 Win11 商用电脑预装 OpenAI ChatGPT，企业登录最高可领 100 美元优惠额度",
+        "vendor": "OpenAI"
+      }
+    },
+    {
+      "id": "b0e7aa9b16b6",
+      "at": "2026-12-06",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-05T19:57:21.124Z"
     }
   ]
 }
