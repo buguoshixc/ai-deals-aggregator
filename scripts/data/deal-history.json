@@ -2814,6 +2814,12 @@
       "since": "2026-11-20",
       "endedAt": "2026-11-20"
     },
+    "27558d3945c7": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
+    },
     "27b4acca203a": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -2831,12 +2837,6 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
-    },
-    "2b95f56ce3a1": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-06",
-      "endedAt": null
     },
     "2d983b8730bc": {
       "source": "AppSumo",
@@ -3066,12 +3066,6 @@
       "since": "2026-12-01",
       "endedAt": "2026-12-06"
     },
-    "646537ceb49c": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-06",
-      "endedAt": "2026-12-06"
-    },
     "6534fe4c9677": {
       "source": "AppSumo",
       "misses": 2,
@@ -3100,7 +3094,7 @@
       "source": "快科技",
       "misses": 1,
       "since": "2026-11-30",
-      "endedAt": null
+      "endedAt": "2026-12-07"
     },
     "6c02d0ffe148": {
       "source": "aitools.fyi",
@@ -3371,6 +3365,12 @@
       "misses": 2,
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
+    },
+    "b0e7aa9b16b6": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
     },
     "b4d191dd0c65": {
       "source": "Futuretools",
@@ -13001,6 +13001,29 @@
       "label": {
         "title": "Mascowiz",
         "vendor": "Mascowiz"
+      }
+    },
+    {
+      "id": "646537ceb49c",
+      "at": "2026-12-07",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-06T19:56:42.191Z"
+    },
+    {
+      "id": "6bbf47fba8d3",
+      "at": "2026-12-07",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_expired",
+      "runAt": "2026-12-06T19:56:42.191Z",
+      "label": {
+        "title": "嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存",
+        "vendor": "OpenAI"
       }
     }
   ]
