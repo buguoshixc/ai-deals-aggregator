@@ -2832,6 +2832,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "2b95f56ce3a1": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-06",
+      "endedAt": null
+    },
     "2d983b8730bc": {
       "source": "AppSumo",
       "misses": 2,
@@ -3008,9 +3014,9 @@
     },
     "59f1ec99bf2d": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-06",
-      "endedAt": null
+      "endedAt": "2026-12-06"
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3062,9 +3068,9 @@
     },
     "646537ceb49c": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-06",
-      "endedAt": null
+      "endedAt": "2026-12-06"
     },
     "6534fe4c9677": {
       "source": "AppSumo",
@@ -12946,6 +12952,56 @@
       "from": null,
       "to": null,
       "runAt": "2026-12-05T19:57:21.124Z"
+    },
+    {
+      "id": "0ab195b89f95",
+      "at": "2026-12-06",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $49，原价 $599（省 92%）",
+        "pricingModel": "paid",
+        "priceLine": "$49 终身（原价 $599）",
+        "type": "deal",
+        "category": "搜索研究",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-06T05:57:44.568Z"
+    },
+    {
+      "id": "59f1ec99bf2d",
+      "at": "2026-12-06",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-06",
+      "runAt": "2026-12-06T05:57:44.568Z",
+      "label": {
+        "title": "Get MCP Ads",
+        "vendor": "Get MCP"
+      }
+    },
+    {
+      "id": "646537ceb49c",
+      "at": "2026-12-06",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-06",
+      "runAt": "2026-12-06T05:57:44.568Z",
+      "label": {
+        "title": "Mascowiz",
+        "vendor": "Mascowiz"
+      }
     }
   ]
 }
