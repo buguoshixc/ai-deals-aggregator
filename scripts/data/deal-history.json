@@ -2742,6 +2742,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-19"
     },
+    "0ab195b89f95": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
+    },
     "0ad91501f24e": {
       "source": "少数派",
       "misses": 0,
@@ -2760,6 +2766,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "0de010b42582": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
+    },
     "10c203c3a80e": {
       "source": "AppSumo",
       "misses": 2,
@@ -2771,6 +2783,12 @@
       "misses": 2,
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
+    },
+    "14f39f10f728": {
+      "source": "OpenRouter",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
     },
     "1688614d6669": {
       "source": "智谱AI活动页",
@@ -2813,12 +2831,6 @@
       "misses": 0,
       "since": "2026-11-20",
       "endedAt": "2026-11-20"
-    },
-    "27558d3945c7": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-07",
-      "endedAt": null
     },
     "27b4acca203a": {
       "source": "aitools.fyi",
@@ -2897,6 +2909,12 @@
       "misses": 1,
       "since": "2026-11-18",
       "endedAt": "2026-11-20"
+    },
+    "3e0abe88eb9f": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
     },
     "3eac4b6acccb": {
       "source": "快科技",
@@ -3162,6 +3180,18 @@
       "since": "2026-11-28",
       "endedAt": "2026-11-28"
     },
+    "765ade4c31aa": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
+    },
+    "78247437bac1": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
+    },
     "7b9e80d90afc": {
       "source": "AppSumo",
       "misses": 2,
@@ -3294,6 +3324,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "98cfbb26c5cc": {
+      "source": "OpenRouter",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
+    },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3368,9 +3404,9 @@
     },
     "b0e7aa9b16b6": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-07",
-      "endedAt": null
+      "endedAt": "2026-12-07"
     },
     "b4d191dd0c65": {
       "source": "Futuretools",
@@ -3557,6 +3593,12 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
+    },
+    "ee446d349239": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-07",
+      "endedAt": null
     },
     "ef3cba339a72": {
       "source": "OpenRouter",
@@ -13025,6 +13067,71 @@
         "title": "嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存",
         "vendor": "OpenAI"
       }
+    },
+    {
+      "id": "27558d3945c7",
+      "at": "2026-12-07",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-07T06:26:42.427Z"
+    },
+    {
+      "id": "7fda7c312f2b",
+      "at": "2026-12-07",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $149，原价 $240（省 38%）",
+        "pricingModel": "paid",
+        "priceLine": "$149 终身（原价 $240）",
+        "type": "deal",
+        "category": "其他",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-07T06:26:42.427Z"
+    },
+    {
+      "id": "b0e7aa9b16b6",
+      "at": "2026-12-07",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-07",
+      "runAt": "2026-12-07T06:26:42.427Z",
+      "label": {
+        "title": "Letronna",
+        "vendor": "Letronna"
+      }
+    },
+    {
+      "id": "e7c571011c53",
+      "at": "2026-12-07",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $99，原价 $990（省 90%）",
+        "pricingModel": "paid",
+        "priceLine": "$99 终身（原价 $990）",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-07T06:26:42.427Z"
     }
   ]
 }
