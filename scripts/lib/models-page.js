@@ -1467,7 +1467,7 @@ function assertPageHonesty(html, page = {}) {
     checkCommon();
     const model = page.model;
     const name = modelNameOf(model);
-    if (!text.includes(name)) problems.push(`缺少模型名「${name}」`);
+    if (!text.includes(escapeHtml(name))) problems.push(`缺少模型名「${name}」`);
     // 题面 D6 点名的六项基本信息 + coverage-expansion-v1 的三项（目录状态 / 模型角色 / 发布时间）
     for (const label of ['模型名称', '开发者', '别名', '官方链接', '目录状态', '模型角色', '发布时间']) {
       if (!text.includes(label)) problems.push(`详情页缺少「${label}」`);
@@ -1498,7 +1498,7 @@ function assertPageHonesty(html, page = {}) {
         }
         for (const item of release.evidence) {
           const url = String(item.sourceUrl || '');
-          if (url && !text.includes(`href="${url}"`)) {
+          if (url && !text.includes(`href="${escapeHtml(url)}"`)) {
             problems.push(`发布日期证据的出处 ${url} 没有出现在页面上（证据必须点得到）`);
           }
         }

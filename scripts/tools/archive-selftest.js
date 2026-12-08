@@ -463,6 +463,34 @@ section('⑦ 详情页与页码声明');
   const wrongCount = html.replace(`变化时间线（${entry.timeline.length} 条）`, '变化时间线（99 条）');
   check('【牙】时间线条数与数据不一致 → 红',
     archiveLib.assertPageHonesty(wrongCount, { kind: 'archive-entry', entry }).length > 0);
+
+  // 回归（issue #163）：真实优惠标题经常带 `&`（如 Formly - Forms, Surveys & Quizzes），
+  // 渲染层转义成 `&amp;`，断言不能拿未转义标题去硬匹配 HTML。
+  const specialTitle = 'Formly - Forms, Surveys & Quizzes <"v2"> \'Pro\'';
+  const specialEntry = archiveLib.buildArchive({
+    kind: 'deal',
+    baseline: { at: '2026-09-01', fields: { eeeeeeeeeee5: { title: specialTitle } } },
+    events: [{
+      id: 'eeeeeeeeeee5', at: '2026-09-12', type: 'ended', reason: 'source_no_longer_lists',
+      label: { title: specialTitle, vendor: 'Formly' }
+    }],
+    asOf: '2026-10-01'
+  }).entries[0];
+  const specialHtml = archiveLib.renderArchiveEntry(specialEntry, { prefix: archiveLib.archiveEntryPrefix(specialEntry) });
+  const specialProblems = archiveLib.assertPageHonesty(specialHtml, { kind: 'archive-entry', entry: specialEntry });
+  check('含 HTML 特殊字符（& / < / > / " / \'）的归档标题通过详情页诚实性断言（issue #163）',
+    specialProblems.length === 0, specialProblems.slice(0, 2).join('；'));
+  const escapedSpecialTitle = 'Formly - Forms, Surveys &amp; Quizzes &lt;&quot;v2&quot;&gt; &#39;Pro&#39;';
+  const removedSpecialTitle = specialHtml.split(escapedSpecialTitle).join('其他标题');
+  check('【牙】含 HTML 特殊字符的标题被拿掉 → 详情页诚实性断言变红',
+    removedSpecialTitle !== specialHtml
+    && archiveLib.assertPageHonesty(removedSpecialTitle, { kind: 'archive-entry', entry: specialEntry })
+      .some(problem => problem.includes('缺少标题')));
+  const unescapedSpecialTitle = specialHtml.split(escapedSpecialTitle).join(specialTitle);
+  check('【牙】未转义输出原始特殊字符标题 → 详情页诚实性断言变红',
+    unescapedSpecialTitle !== specialHtml
+    && archiveLib.assertPageHonesty(unescapedSpecialTitle, { kind: 'archive-entry', entry: specialEntry })
+      .some(problem => problem.includes('缺少标题')));
 }
 
 check('page-kinds 声明了 /archive/ 的 kind', pageKinds.kindOfRoute('archive/') === 'archive-index');

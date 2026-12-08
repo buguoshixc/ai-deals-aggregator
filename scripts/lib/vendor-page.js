@@ -519,13 +519,13 @@ function assertVendorPageHonesty(html, spec, ctx = {}) {
   }
   // 行数对账：每一条记录/模型都要真的出现在页面上
   for (const plan of view.codingPlans) {
-    if (!text.includes(plan.planName)) problems.push(`缺少 Coding 套餐「${plan.planName}」`);
+    if (!text.includes(escapeHtml(plan.planName))) problems.push(`缺少 Coding 套餐「${plan.planName}」`);
   }
   for (const record of view.apiRecords) {
-    if (!text.includes(record.planName)) problems.push(`缺少 API 计费记录「${record.planName}」`);
+    if (!text.includes(escapeHtml(record.planName))) problems.push(`缺少 API 计费记录「${record.planName}」`);
   }
   for (const model of view.models) {
-    if (!text.includes(model.name)) problems.push(`缺少模型「${model.name}」`);
+    if (!text.includes(escapeHtml(model.name))) problems.push(`缺少模型「${model.name}」`);
   }
   // 关系层指向的模型必须真的存在（不许渲染一个不存在的模型页链接）
   const knownSlugs = new Set((Array.isArray(ctx.models) ? ctx.models : ((ctx.models && ctx.models.models) || [])).map(m => String(m.slug || '')));
