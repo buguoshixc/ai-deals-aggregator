@@ -625,6 +625,36 @@ const ranked = gated.map(gate => models.find(model => model.slug === gate.slug))
     catalogMismatch !== relHtml && modelsPage.assertPageHonesty(catalogMismatch, {
       kind: 'model', model: releasedModel, ctx: relCtx
     }).some(problem => problem.includes('catalogStatus') || problem.includes('data-catalog-status')));
+
+  // 回归（issue #163 同类防护）：含 `&` 的模型名与证据 URL 在转义后必须过诚实性断言
+  const specialModel = {
+    ...releasedModel,
+    slug: 'special-amp-1',
+    canonicalName: '演练模型 A & B',
+    releaseEvidence: [{ sourceUrl: 'https://a.example/news?ref=1&lang=zh', quote: '官方公告原文', capturedAt: '2026-02-01' }]
+  };
+  const specialLinks = { schemaVersion: 1, links: [{
+    registrySlug: 'special-amp-1', apiPlanId: apiPlans[0].id, modelKey: apiPlans[0].models[0].modelKey,
+    variant: null, basis: 'explicit-mapping', evidence: [], note: '演练'
+  }] };
+  const { html: specialHtml, jsonLd: specialJsonLd, ctx: specialCtx } = detailPageOf(specialModel, { links: specialLinks });
+  const specialFull = specialHtml + specialJsonLd;
+  const specialProblems = modelsPage.assertPageHonesty(specialFull, {
+    kind: 'model', model: specialModel, ctx: specialCtx
+  });
+  check('含 `&` 的模型名与证据 URL 在渲染转义后通过详情页诚实性断言（issue #163 同类防护）',
+    specialProblems.length === 0, specialProblems.slice(0, 2).join('；'));
+  const missingSpecialName = specialFull.split('演练模型 A &amp; B').join('其他模型');
+  check('【牙】含 `&` 的模型名从详情页消失 → 断言变红',
+    missingSpecialName !== specialFull && modelsPage.assertPageHonesty(missingSpecialName, {
+      kind: 'model', model: specialModel, ctx: specialCtx
+    }).some(problem => problem.includes('缺少模型名')));
+  const missingSpecialUrl = specialFull
+    .replace('href="https://a.example/news?ref=1&amp;lang=zh"', 'href="https://a.example/other"');
+  check('【牙】含 `&` 的发布日期证据 URL 从详情页消失 → 断言变红',
+    missingSpecialUrl !== specialFull && modelsPage.assertPageHonesty(missingSpecialUrl, {
+      kind: 'model', model: specialModel, ctx: specialCtx
+    }).some(problem => problem.includes('出处')));
 }
 
 /* ------------------------------------------------------------------ */

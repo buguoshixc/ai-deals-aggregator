@@ -493,6 +493,28 @@ section('⑤ 牙 #8：API 数量与 api-plans 数据不一致');
   check('【牙 #8】少渲染一条计费记录 → 红',
     vendorPage.assertVendorApiCounts(truncated, spec, { ...ctx, view }).length > 0
     || vendorPage.assertVendorPageHonesty(wrapFragment(truncated, spec), spec, { ...ctx, view }).length > 0);
+
+  // 回归（issue #163 同类防护）：含 `&` 的套餐/API/模型名称在渲染转义后必须过诚实性断言
+  const specialView = {
+    ...view,
+    codingPlans: [...view.codingPlans, { id: 'selftest-plan-amp', planName: 'Pro & Team', lastSeen: null, officialUrl: null }],
+    apiRecords: [...view.apiRecords, {
+      id: 'selftest-api-amp', planName: 'API & Batch', channelLabel: 'standard',
+      unit: 'per_1M_tokens', modelCount: 1, lastSeen: null, officialUrl: null
+    }],
+    models: [...view.models, { slug: 'selftest-amp-model', name: 'Model A & B' }]
+  };
+  const specialCtx = { ...ctx, models: [...models, { slug: 'selftest-amp-model' }], view: specialView };
+  const specialFragment = vendorPage.renderVendorKnowledgeSections(spec, specialCtx);
+  const specialWrapped = wrapFragment(specialFragment, spec);
+  const specialProblems = vendorPage.assertVendorPageHonesty(specialWrapped, spec, specialCtx);
+  check('含 `&` 的套餐/API/模型名称在渲染转义后通过厂商页诚实性断言（issue #163 同类防护）',
+    specialProblems.length === 0, specialProblems.slice(0, 2).join('；'));
+  const missingSpecialModel = specialWrapped.split('Model A &amp; B').join('其他模型');
+  check('【牙】含 `&` 的模型名称从厂商页消失 → 诚实性断言变红',
+    missingSpecialModel !== specialWrapped
+    && vendorPage.assertVendorPageHonesty(missingSpecialModel, spec, specialCtx)
+      .some(problem => problem.includes('缺少模型')));
 }
 
 /* ================================================================== */

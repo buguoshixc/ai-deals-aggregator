@@ -877,7 +877,7 @@ function assertPageHonesty(html, page = {}) {
     // 空态：每个领域都必须有一句明确的空态，而不是空白。
     // 比对的文本要先**去掉标签**：空态文案里的 `**加粗**` 会被渲染成 `<b>`，
     // 拿带标签的 HTML 去 includes 原始文案会永远为假（这正是"断言看起来在守着什么"的坏味道）。
-    const plain = stripTags(text);
+    const plain = decodeEntities(stripTags(text));
     for (const archive of archives) {
       if ((archive.entries || []).length) continue;
       const empty = archiveEmptyText(archive.kind, archive);
@@ -943,7 +943,9 @@ function assertPageHonesty(html, page = {}) {
 
     const entry = page.entry;
     const title = entry.title || entry.id;
-    if (!text.includes(title)) problems.push(`缺少标题「${title}」`);
+    // 渲染侧（renderArchiveEntry）对标题执行了 escapeHtml，断言必须拿同一转义形态比对：
+    // 既避免含 `&` / `"` / `'` / `<` / `>` 的真实标题误报（issue #163），也顺带守住未转义输出。
+    if (!text.includes(escapeHtml(title))) problems.push(`缺少标题「${title}」`);
     for (const required of ['状态', '首次发现', '最后有效时间', '结束发现时间', '最后已知内容', '变化时间线', '官方来源']) {
       if (!text.includes(required)) problems.push(`详情页缺少「${required}」`);
     }
