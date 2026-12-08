@@ -2714,21 +2714,15 @@
     },
     "0407e73991c1": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-08",
-      "endedAt": null
+      "endedAt": "2026-12-09"
     },
     "070cad8aa770": {
       "source": "aitools.fyi",
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "0750a3061d72": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-05",
-      "endedAt": "2026-12-06"
     },
     "08220811a35d": {
       "source": "爱范儿",
@@ -3048,6 +3042,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "55b7ef000ccf": {
+      "source": "OpenRouter",
+      "misses": 1,
+      "since": "2026-12-09",
+      "endedAt": null
+    },
     "5788d238a2fe": {
       "source": "极客公园",
       "misses": 1,
@@ -3122,9 +3122,9 @@
     },
     "646537ceb49c": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-08",
-      "endedAt": null
+      "endedAt": "2026-12-09"
     },
     "6534fe4c9677": {
       "source": "AppSumo",
@@ -3191,12 +3191,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "72100a42eb69": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-19",
-      "endedAt": "2026-11-19"
     },
     "72410d92e184": {
       "source": "Futuretools",
@@ -3282,6 +3276,12 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
     },
+    "7feed1880253": {
+      "source": "IT之家",
+      "misses": 0,
+      "since": "2026-12-09",
+      "endedAt": "2026-12-09"
+    },
     "8384e847f282": {
       "source": "Futuretools",
       "misses": 2,
@@ -3323,6 +3323,12 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
+    },
+    "88b2afba57cf": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-09",
+      "endedAt": null
     },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
@@ -3401,6 +3407,12 @@
       "misses": 2,
       "since": "2026-12-07",
       "endedAt": "2026-12-08"
+    },
+    "99229f326e43": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-09",
+      "endedAt": null
     },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
@@ -3500,9 +3512,9 @@
     },
     "bc94f0e0f385": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-08",
-      "endedAt": null
+      "endedAt": "2026-12-09"
     },
     "bf08e4fbd5ac": {
       "source": "Futuretools",
@@ -14021,6 +14033,150 @@
       "label": {
         "title": "CloneCut",
         "vendor": "CloneCut"
+      }
+    },
+    {
+      "id": "0407e73991c1",
+      "at": "2026-12-09",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-08",
+      "runAt": "2026-12-08T23:12:27.441Z",
+      "label": {
+        "title": "SheetXAI",
+        "vendor": "SheetXAI"
+      }
+    },
+    {
+      "id": "0750a3061d72",
+      "at": "2026-12-09",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-08T23:12:27.441Z"
+    },
+    {
+      "id": "5b5a9f5bd4aa",
+      "at": "2026-12-09",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $69，原价 $588（省 88%）",
+        "pricingModel": "paid",
+        "priceLine": "$69 终身（原价 $588）",
+        "expiresAt": "2026-12-16",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/ending-soon/",
+        "verified": false
+      },
+      "runAt": "2026-12-08T23:12:27.441Z"
+    },
+    {
+      "id": "646537ceb49c",
+      "at": "2026-12-09",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-08",
+      "runAt": "2026-12-08T23:12:27.441Z",
+      "label": {
+        "title": "Mascowiz",
+        "vendor": "Mascowiz"
+      }
+    },
+    {
+      "id": "72100a42eb69",
+      "at": "2026-12-09",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-08T23:12:27.441Z"
+    },
+    {
+      "id": "72100a42eb69",
+      "at": "2026-12-09",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": null,
+      "to": "2026-12-16",
+      "origin": "observed",
+      "runAt": "2026-12-08T23:12:27.441Z"
+    },
+    {
+      "id": "72100a42eb69",
+      "at": "2026-12-09",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-08T23:12:27.441Z"
+    },
+    {
+      "id": "7feed1880253",
+      "at": "2026-12-09",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_expired",
+      "runAt": "2026-12-08T23:12:27.441Z",
+      "label": {
+        "title": "豆包工作官宣给医护工作人员免费送会员：面向全国医生、护士群体发放 6 个月体验套餐",
+        "vendor": "豆包"
+      }
+    },
+    {
+      "id": "a2252176f410",
+      "at": "2026-12-09",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "OpenRouter 免费模型：prompt / completion 价格均为 $0；限流：未标注（官方限流文档本次不可用或结构变化，未做猜测）；官方未标注免费截止日期",
+        "pricingModel": "free",
+        "priceLine": "$0 输入 / $0 输出（免费）",
+        "features": [
+          "免费 API",
+          "限流未标注",
+          ":free 路由"
+        ],
+        "validity": "官方未标注免费截止日期",
+        "type": "deal",
+        "category": "API服务",
+        "region": "global",
+        "source": "OpenRouter",
+        "sourceUrl": "https://openrouter.ai/api/v1/models",
+        "verified": false
+      },
+      "runAt": "2026-12-08T23:12:27.441Z"
+    },
+    {
+      "id": "bc94f0e0f385",
+      "at": "2026-12-09",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-08",
+      "runAt": "2026-12-08T23:12:27.441Z",
+      "label": {
+        "title": "Skillplate",
+        "vendor": "Skillplate"
       }
     }
   ]
