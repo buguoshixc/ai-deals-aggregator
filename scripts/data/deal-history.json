@@ -3044,9 +3044,9 @@
     },
     "55b7ef000ccf": {
       "source": "OpenRouter",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-09",
-      "endedAt": null
+      "endedAt": "2026-12-09"
     },
     "5788d238a2fe": {
       "source": "极客公园",
@@ -3324,12 +3324,6 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
-    "88b2afba57cf": {
-      "source": "Futuretools",
-      "misses": 1,
-      "since": "2026-12-09",
-      "endedAt": null
-    },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3378,6 +3372,12 @@
       "since": "2026-12-01",
       "endedAt": "2026-12-02"
     },
+    "8f479fcbe8f9": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-09",
+      "endedAt": null
+    },
     "90ef368f720d": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3410,9 +3410,9 @@
     },
     "99229f326e43": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-09",
-      "endedAt": null
+      "endedAt": "2026-12-09"
     },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
@@ -14177,6 +14177,46 @@
       "label": {
         "title": "Skillplate",
         "vendor": "Skillplate"
+      }
+    },
+    {
+      "id": "55b7ef000ccf",
+      "at": "2026-12-09",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-09",
+      "runAt": "2026-12-09T09:53:30.510Z",
+      "label": {
+        "title": "Tinsel Alpha",
+        "vendor": "Tinsel"
+      }
+    },
+    {
+      "id": "5b5a9f5bd4aa",
+      "at": "2026-12-09",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-09T09:53:30.510Z"
+    },
+    {
+      "id": "99229f326e43",
+      "at": "2026-12-09",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-09",
+      "runAt": "2026-12-09T09:53:30.510Z",
+      "label": {
+        "title": "Mootion",
+        "vendor": "Mootion"
       }
     }
   ]
