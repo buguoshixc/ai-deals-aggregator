@@ -873,15 +873,15 @@
     "type": "deal",
     "pricingModel": "paid",
     "category": "办公效率",
-    "discountInfo": "新订阅用户在官方定价页选择年付套餐，结账时输入优惠码 CYBER，首笔账单可享 30% 优惠（Pro 年付标价 $10/月、$120/年，折后首年约 $84）。",
-    "description": "Taskade Genesis 用一条提示生成可发布应用；在 https://www.taskade.com/pricing 选择年付档位，在结账页输入 CYBER。限新订阅；年付 Pro / Business / Max；不含月付 Starter / Pro / Business、Enterprise 与一次性 License。截止 2026-12-31 23:59 太平洋时间。",
+    "discountInfo": "新订阅用户在官方定价页选择年付套餐，结账时输入优惠码 CYBER，首年可享 30% 优惠（Pro 年付标价 $10/月、$120/年，折后首年约 $84）。",
+    "description": "Taskade Genesis 用一条提示生成可发布应用；在 https://www.taskade.com/pricing 选择年付档位，在结账页输入 CYBER。限新订阅；年付 Pro / Business / Max。截止 2026-12-31 23:59 太平洋时间。",
     "eligibility": "新订阅用户（年付套餐）",
     "validity": "至 2026-12-31 23:59 太平洋时间",
     "expiresAt": "2026-12-31",
     "verified": true,
     "features": [
       "优惠码 CYBER",
-      "年付首单 30%",
+      "年付首年 30%",
       "Taskade Genesis 应用构建"
     ],
     "priceLine": "Pro 年付 $120/年 → 首年约 $84",
