@@ -14218,6 +14218,52 @@
         "title": "Mootion",
         "vendor": "Mootion"
       }
+    },
+    {
+      "id": "f925db207f3d",
+      "at": "2026-12-09",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "新订阅用户在官方定价页选择年付套餐，结账时输入优惠码 CYBER，首笔账单可享 30% 优惠（Pro 年付标价 $10/月、$120/年，折后首年约 $84）。",
+        "pricingModel": "paid",
+        "priceLine": "Pro 年付 $120/年 → 首年约 $84",
+        "features": [
+          "优惠码 CYBER",
+          "年付首单 30%",
+          "Taskade Genesis 应用构建"
+        ],
+        "benefitType": [
+          "discount"
+        ],
+        "eligibility": "新订阅用户（年付套餐）",
+        "eligibilityDetail": {
+          "identityVerificationRequired": false,
+          "newUserOnly": true
+        },
+        "claimRequirements": {
+          "manualApplication": false,
+          "accountRequired": true
+        },
+        "audience": [
+          "general",
+          "developer"
+        ],
+        "availability": {
+          "chinaUsable": "unknown"
+        },
+        "expiresAt": "2026-12-31",
+        "validity": "至 2026-12-31 23:59 太平洋时间",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "Curated",
+        "verified": true,
+        "verifiedAt": "2026-12-09"
+      },
+      "runAt": "2026-12-09T10:09:24.944Z"
     }
   ]
 }
