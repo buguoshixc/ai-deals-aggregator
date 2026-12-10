@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-10T10:33:39+08:00",
-  "count": 300,
+  "count": 299,
   "deals": [
     {
       "id": "2eae0e246de2",
@@ -8757,51 +8757,6 @@
       "lastSeen": "2026-10-07",
       "verified": false,
       "verifiedAt": null
-    },
-    {
-      "id": "413a77602a7c",
-      "title": "Tenki Cloud",
-      "vendor": "Tenki Cloud",
-      "url": "https://www.tenki.cloud/",
-      "source": "Futuretools",
-      "sourceUrl": "https://futuretools.io/tools/tenki-cloud",
-      "region": "global",
-      "type": "tool",
-      "discountInfo": null,
-      "pricingModel": null,
-      "priceLine": null,
-      "features": null,
-      "category": "办公效率",
-      "description": "A tool for self-hosted GitHub Actions runners with automatic scaling capabilities.",
-      "eligibility": null,
-      "validity": null,
-      "expiresAt": null,
-      "firstSeen": "2026-09-21",
-      "lastSeen": "2026-10-05",
-      "verified": false,
-      "verifiedAt": null,
-      "audience": [
-        "developer"
-      ],
-      "provenance": {
-        "credibility": "curated",
-        "sourceUrl": "https://futuretools.io/tools/tenki-cloud",
-        "contrib": {
-          "audience": [
-            "curated"
-          ]
-        },
-        "fields": {
-          "audience": {
-            "basis": "source",
-            "derived": "inferred",
-            "note": "description 原文「self-hosted GitHub Actions runners with automatic scaling」是开发者基础设施 → developer（推断）"
-          }
-        }
-      },
-      "zh": {
-        "description": "自建 GitHub Actions 运行器，支持自动扩缩容。"
-      }
     },
     {
       "id": "cb45e0c735bd",
