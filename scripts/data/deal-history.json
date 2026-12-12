@@ -3126,6 +3126,12 @@
       "since": "2026-12-06",
       "endedAt": "2026-12-06"
     },
+    "5b5a9f5bd4aa": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-12",
+      "endedAt": null
+    },
     "5d66f28a59b5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3176,9 +3182,9 @@
     },
     "6534fe4c9677": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-11",
-      "endedAt": null
+      "endedAt": "2026-12-12"
     },
     "654e05ed3453": {
       "source": "aitools.fyi",
@@ -3494,9 +3500,9 @@
     },
     "9fdccd9de525": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-11",
-      "endedAt": null
+      "endedAt": "2026-12-12"
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -3821,6 +3827,12 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
+    },
+    "f1323ce17329": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-12",
+      "endedAt": null
     },
     "f68dfc4184bf": {
       "source": "IT之家",
@@ -14788,6 +14800,57 @@
       "label": {
         "title": "Selects",
         "vendor": "Selects"
+      }
+    },
+    {
+      "id": "19534c3589ec",
+      "at": "2026-12-12",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $59，原价 $192（省 69%）",
+        "pricingModel": "paid",
+        "priceLine": "$59 终身（原价 $192）",
+        "expiresAt": "2026-12-26",
+        "type": "deal",
+        "category": "音频语音",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/ending-soon/",
+        "verified": false
+      },
+      "runAt": "2026-12-12T05:15:57.832Z"
+    },
+    {
+      "id": "6534fe4c9677",
+      "at": "2026-12-12",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-11",
+      "runAt": "2026-12-12T05:15:57.832Z",
+      "label": {
+        "title": "Jupitrr AI",
+        "vendor": "Jupitrr AI"
+      }
+    },
+    {
+      "id": "9fdccd9de525",
+      "at": "2026-12-12",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-11",
+      "runAt": "2026-12-12T05:15:57.832Z",
+      "label": {
+        "title": "Humva",
+        "vendor": "Humva"
       }
     }
   ]
