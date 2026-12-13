@@ -2742,6 +2742,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-19"
     },
+    "0ab195b89f95": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
+    },
     "0ad91501f24e": {
       "source": "少数派",
       "misses": 0,
@@ -2789,6 +2795,12 @@
       "misses": 2,
       "since": "2026-11-27",
       "endedAt": "2026-11-27"
+    },
+    "16e8d5b7267f": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
     },
     "1888ab62bd67": {
       "source": "火山方舟",
@@ -3326,9 +3338,9 @@
     },
     "7fda7c312f2b": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-12",
-      "endedAt": null
+      "endedAt": "2026-12-13"
     },
     "7feed1880253": {
       "source": "IT之家",
@@ -3743,12 +3755,6 @@
       "misses": 2,
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
-    },
-    "e13cc550e295": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-11",
-      "endedAt": "2026-12-11"
     },
     "e174981f60ea": {
       "source": "AppSumo",
@@ -14911,6 +14917,51 @@
         "title": "NotiQ",
         "vendor": "NotiQ"
       }
+    },
+    {
+      "id": "3b1c81a93452",
+      "at": "2026-12-13",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $69，原价 $104（省 34%）",
+        "pricingModel": "paid",
+        "priceLine": "$69 终身（原价 $104）",
+        "expiresAt": "2026-12-15",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-13T04:00:12.666Z"
+    },
+    {
+      "id": "7fda7c312f2b",
+      "at": "2026-12-13",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-12",
+      "runAt": "2026-12-13T04:00:12.666Z",
+      "label": {
+        "title": "AI SiteForger",
+        "vendor": "AI SiteForger"
+      }
+    },
+    {
+      "id": "e13cc550e295",
+      "at": "2026-12-13",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-13T04:00:12.666Z"
     }
   ]
 }
