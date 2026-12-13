@@ -2744,9 +2744,9 @@
     },
     "0ab195b89f95": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-13",
-      "endedAt": null
+      "endedAt": "2026-12-13"
     },
     "0ad91501f24e": {
       "source": "少数派",
@@ -2798,9 +2798,9 @@
     },
     "16e8d5b7267f": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-13",
-      "endedAt": null
+      "endedAt": "2026-12-13"
     },
     "1888ab62bd67": {
       "source": "火山方舟",
@@ -2819,6 +2819,12 @@
       "misses": 2,
       "since": "2026-11-30",
       "endedAt": "2026-11-30"
+    },
+    "1f90238cc965": {
+      "source": "aitools.fyi",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
     },
     "1fff4784ec9d": {
       "source": "aitools.fyi",
@@ -2861,6 +2867,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "29be3db37d5c": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
     },
     "29ff7f061d59": {
       "source": "AppSumo",
@@ -3096,6 +3108,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "51ac22163721": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
+    },
     "54d867a4530d": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3227,6 +3245,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "6c5769c3fdff": {
+      "source": "aitools.fyi",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
     },
     "6e7cfea4dbc1": {
       "source": "AppSumo",
@@ -3468,6 +3492,12 @@
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
     },
+    "97d21ff73d3e": {
+      "source": "智谱AI活动页",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
+    },
     "98b5e610f7bc": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3552,6 +3582,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "aaa7b830f037": {
+      "source": "aitools.fyi",
+      "misses": 1,
+      "since": "2026-12-13",
+      "endedAt": null
+    },
     "ab4c0e5c007e": {
       "source": "Futuretools",
       "misses": 2,
@@ -3581,12 +3617,6 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
-    },
-    "bf08e4fbd5ac": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-01",
-      "endedAt": "2026-12-01"
     },
     "c08f69abf1ff": {
       "source": "36氪",
@@ -14962,6 +14992,113 @@
       "from": null,
       "to": null,
       "runAt": "2026-12-13T04:00:12.666Z"
+    },
+    {
+      "id": "0ab195b89f95",
+      "at": "2026-12-13",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-13",
+      "runAt": "2026-12-13T11:50:25.867Z",
+      "label": {
+        "title": "QuQi - AI Marketing Crew",
+        "vendor": "QuQi"
+      }
+    },
+    {
+      "id": "16e8d5b7267f",
+      "at": "2026-12-13",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-13",
+      "runAt": "2026-12-13T11:50:25.867Z",
+      "label": {
+        "title": "Immersity AI",
+        "vendor": "Immersity AI"
+      }
+    },
+    {
+      "id": "40871cde9e60",
+      "at": "2026-12-13",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "pricingModel": "freemium",
+        "type": "tool",
+        "category": "视频",
+        "region": "global",
+        "source": "aitools.fyi",
+        "verified": false
+      },
+      "runAt": "2026-12-13T11:50:25.867Z"
+    },
+    {
+      "id": "bf08e4fbd5ac",
+      "at": "2026-12-13",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-13T11:50:25.867Z"
+    },
+    {
+      "id": "cadd599a921c",
+      "at": "2026-12-13",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "办公效率",
+        "region": "global",
+        "source": "Futuretools",
+        "sourceUrl": "https://futuretools.io/tools/bgbye",
+        "verified": false
+      },
+      "runAt": "2026-12-13T11:50:25.867Z"
+    },
+    {
+      "id": "cb7c4c532422",
+      "at": "2026-12-13",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "pricingModel": "paid",
+        "type": "tool",
+        "category": "其他",
+        "region": "global",
+        "source": "aitools.fyi",
+        "verified": false
+      },
+      "runAt": "2026-12-13T11:50:25.867Z"
+    },
+    {
+      "id": "d901e8a23aa3",
+      "at": "2026-12-13",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "pricingModel": "freemium",
+        "type": "tool",
+        "category": "办公效率",
+        "region": "global",
+        "source": "aitools.fyi",
+        "verified": false
+      },
+      "runAt": "2026-12-13T11:50:25.867Z"
     }
   ]
 }
