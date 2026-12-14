@@ -3114,6 +3114,12 @@
       "since": "2026-12-13",
       "endedAt": null
     },
+    "52ab0b930bc4": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-14",
+      "endedAt": null
+    },
     "54d867a4530d": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3155,6 +3161,12 @@
       "misses": 2,
       "since": "2026-12-06",
       "endedAt": "2026-12-06"
+    },
+    "5b5a9f5bd4aa": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-14",
+      "endedAt": null
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3203,6 +3215,12 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
+    },
+    "6534fe4c9677": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-14",
+      "endedAt": null
     },
     "654e05ed3453": {
       "source": "aitools.fyi",
@@ -3486,6 +3504,12 @@
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
     },
+    "97d21ff73d3e": {
+      "source": "智谱AI活动页",
+      "misses": 1,
+      "since": "2026-12-14",
+      "endedAt": null
+    },
     "98b5e610f7bc": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3656,9 +3680,9 @@
     },
     "c8784a307734": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-14",
-      "endedAt": null
+      "endedAt": "2026-12-14"
     },
     "c9c5429f2205": {
       "source": "aitools.fyi",
@@ -3803,6 +3827,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "e5fcacad308b": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-14",
+      "endedAt": null
     },
     "e6da58501e1d": {
       "source": "aitools.fyi",
@@ -15156,6 +15186,21 @@
       "label": {
         "title": "Demoly",
         "vendor": "Demoly"
+      }
+    },
+    {
+      "id": "c8784a307734",
+      "at": "2026-12-14",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-14",
+      "runAt": "2026-12-14T12:37:37.649Z",
+      "label": {
+        "title": "Lety.ai",
+        "vendor": "Lety.ai"
       }
     }
   ]
