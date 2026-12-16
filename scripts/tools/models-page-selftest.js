@@ -753,10 +753,19 @@ const ranked = gated.map(gate => models.find(model => model.slug === gate.slug))
   const withDeals = ranked.find(item => item.refs.deals.length);
   if (withDeals) {
     const { html } = detailPageOf(withDeals.model);
+    // 活跃关系必须链接到对应优惠详情页；退役关系（deal-plan-links.retired）按 models-page.js
+    // 刻意不给 deal/<id>/ 死链，而是保留标题 +「已退役的关系」状态。
     check(`相关优惠只来自 deal-plan-links 的显式两跳关系（${withDeals.model.slug}：${withDeals.refs.deals.length} 条）`,
-      withDeals.refs.deals.every(item => html.includes(`deal/${item.deal.id}/`)));
-    check('相关优惠带状态（当前有效 / 已结束），不把已结束的写成当前',
-      /class="mstatus">当前有效|class="mstatus">已结束/.test(html));
+      withDeals.refs.deals.every(item => {
+        const href = `deal/${encodeURIComponent(item.deal.id)}/`;
+        if (item.retired) {
+          const title = plansPageLib.escapeHtml(item.deal.title || item.deal.id);
+          return html.includes(`<li>${title}<small class="mstatus">已退役的关系</small>`) && !html.includes(href);
+        }
+        return html.includes(href);
+      }));
+    check('相关优惠带状态（当前有效 / 已结束 / 已退役的关系），不把已结束的写成当前',
+      /class="mstatus">(?:当前有效|已结束|已退役的关系)/.test(html));
   } else check('相关优惠：本轮没有样本（如实跳过，不编关系）', true);
 }
 
