@@ -54,31 +54,6 @@
       }
     },
     {
-      "dealId": "97d21ff73d3e",
-      "planIds": [
-        "646f01c662e6"
-      ],
-      "provider": "zhipu",
-      "basis": "official-pricing-page",
-      "evidence": [
-        {
-          "field": "relation",
-          "quote": "新用户注册专享 2000万免费Tokens资源包120次图像和视频资源包",
-          "sourceUrl": "https://open.bigmodel.cn/pricing",
-          "capturedAt": "2026-10-01",
-          "lang": "zh"
-        },
-        {
-          "field": "relation",
-          "quote": "新用户注册得 2000万 Tokens，新模型免费玩到爽！",
-          "sourceUrl": "https://open.bigmodel.cn/pricing",
-          "capturedAt": "2026-10-01",
-          "lang": "zh"
-        }
-      ],
-      "confirmedAt": "2026-10-01"
-    },
-    {
       "dealId": "df8ec56faa17",
       "planIds": [
         "dd5cd38ae7b7"
@@ -115,5 +90,35 @@
       "confirmedAt": "2026-10-01"
     }
   ],
-  "retired": []
+  "retired": [
+    {
+      "dealId": "97d21ff73d3e",
+      "planIds": [
+        "646f01c662e6"
+      ],
+      "provider": "zhipu",
+      "basis": "official-pricing-page",
+      "evidence": [
+        {
+          "field": "relation",
+          "quote": "新用户注册专享 2000万免费Tokens资源包120次图像和视频资源包",
+          "sourceUrl": "https://open.bigmodel.cn/pricing",
+          "capturedAt": "2026-10-01",
+          "lang": "zh"
+        },
+        {
+          "field": "relation",
+          "quote": "新用户注册得 2000万 Tokens，新模型免费玩到爽！",
+          "sourceUrl": "https://open.bigmodel.cn/pricing",
+          "capturedAt": "2026-10-01",
+          "lang": "zh"
+        }
+      ],
+      "confirmedAt": "2026-10-01",
+      "title": "智谱AI 新用户注册专享 2000万 免费 Tokens 资源包",
+      "vendor": "智谱AI",
+      "endedAt": "2026-12-14",
+      "reason": "campaign_ended"
+    }
+  ]
 }
