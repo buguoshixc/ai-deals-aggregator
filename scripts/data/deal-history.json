@@ -2886,12 +2886,6 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
-    "2b95f56ce3a1": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-17",
-      "endedAt": null
-    },
     "2d983b8730bc": {
       "source": "AppSumo",
       "misses": 2,
@@ -3158,8 +3152,14 @@
     },
     "594cac5ede89": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
+      "endedAt": "2026-12-18"
+    },
+    "59c7b0179308": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-18",
       "endedAt": null
     },
     "59f1ec99bf2d": {
@@ -3383,6 +3383,12 @@
       "misses": 0,
       "since": "2026-12-09",
       "endedAt": "2026-12-09"
+    },
+    "8327817457bd": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-18",
+      "endedAt": null
     },
     "8384e847f282": {
       "source": "Futuretools",
@@ -3971,12 +3977,6 @@
       "misses": 2,
       "since": "2026-11-13",
       "endedAt": "2026-11-13"
-    },
-    "ff8cbecdd5f6": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-19",
-      "endedAt": "2026-11-19"
     },
     "ff99bb95e732": {
       "source": "快科技",
@@ -15705,6 +15705,154 @@
         "title": "Cinemagiq",
         "vendor": "Cinemagiq"
       }
+    },
+    {
+      "id": "13fe7396378d",
+      "at": "2026-12-18",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $59，原价 $648（省 91%）",
+        "pricingModel": "paid",
+        "priceLine": "$59 终身（原价 $648）",
+        "expiresAt": "2026-12-19",
+        "type": "deal",
+        "category": "其他",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "2b95f56ce3a1",
+      "at": "2026-12-18",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "594cac5ede89",
+      "at": "2026-12-18",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T17:43:47.581Z",
+      "label": {
+        "title": "TinyCommand",
+        "vendor": "TinyCommand"
+      }
+    },
+    {
+      "id": "9501997de47a",
+      "at": "2026-12-18",
+      "type": "updated",
+      "field": "category",
+      "from": "办公效率",
+      "to": "其他",
+      "origin": "observed",
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "bdca37a90bfd",
+      "at": "2026-12-18",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $59，原价 $744（省 92%）",
+        "pricingModel": "paid",
+        "priceLine": "$59 终身（原价 $744）",
+        "expiresAt": "2026-12-24",
+        "type": "deal",
+        "category": "音频语音",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "e9d1bf9f15a6",
+      "at": "2026-12-18",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $59，原价 $199（省 70%）",
+        "pricingModel": "paid",
+        "priceLine": "$59 终身（原价 $199）",
+        "expiresAt": "2027-01-01",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/ending-soon/",
+        "verified": false
+      },
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "f5473c049248",
+      "at": "2026-12-18",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $59，原价 $708（省 92%）",
+        "pricingModel": "paid",
+        "priceLine": "$59 终身（原价 $708）",
+        "expiresAt": "2026-12-23",
+        "type": "deal",
+        "category": "视频",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "ff8cbecdd5f6",
+      "at": "2026-12-18",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "ff8cbecdd5f6",
+      "at": "2026-12-18",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": null,
+      "to": "2027-01-01",
+      "origin": "observed",
+      "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "ff8cbecdd5f6",
+      "at": "2026-12-18",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-17T17:43:47.581Z"
     }
   ]
 }
