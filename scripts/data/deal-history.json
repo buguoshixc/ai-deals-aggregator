@@ -2886,6 +2886,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "2b95f56ce3a1": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-17",
+      "endedAt": null
+    },
     "2d983b8730bc": {
       "source": "AppSumo",
       "misses": 2,
@@ -3150,6 +3156,12 @@
       "since": "2026-11-25",
       "endedAt": "2026-11-25"
     },
+    "594cac5ede89": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-17",
+      "endedAt": null
+    },
     "59f1ec99bf2d": {
       "source": "AppSumo",
       "misses": 2,
@@ -3194,9 +3206,9 @@
     },
     "6371b7bf2818": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
-      "endedAt": null
+      "endedAt": "2026-12-17"
     },
     "63eec5e817b2": {
       "source": "IT之家",
@@ -3416,9 +3428,9 @@
     },
     "87b01677e7b2": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
-      "endedAt": null
+      "endedAt": "2026-12-17"
     },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
@@ -3476,9 +3488,9 @@
     },
     "8ff85fd5acf4": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
-      "endedAt": null
+      "endedAt": "2026-12-17"
     },
     "90ef368f720d": {
       "source": "aitools.fyi",
@@ -3566,15 +3578,15 @@
     },
     "a157ed655587": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
-      "endedAt": null
+      "endedAt": "2026-12-17"
     },
     "a2252176f410": {
       "source": "OpenRouter",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
-      "endedAt": null
+      "endedAt": "2026-12-17"
     },
     "a3f18a7a4b9d": {
       "source": "aitools.fyi",
@@ -3620,9 +3632,9 @@
     },
     "b0e7aa9b16b6": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
-      "endedAt": null
+      "endedAt": "2026-12-17"
     },
     "b4d191dd0c65": {
       "source": "Futuretools",
@@ -3914,9 +3926,9 @@
     },
     "f73f99f96585": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-17",
-      "endedAt": null
+      "endedAt": "2026-12-17"
     },
     "f7d846f3c57f": {
       "source": "Futuretools",
@@ -15588,6 +15600,111 @@
       "to": "https://appsumo.com/collections/ending-soon/",
       "origin": "observed",
       "runAt": "2026-12-16T20:51:08.196Z"
+    },
+    {
+      "id": "6371b7bf2818",
+      "at": "2026-12-17",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T04:46:26.641Z",
+      "label": {
+        "title": "Prompt Architects",
+        "vendor": "Prompt Architects"
+      }
+    },
+    {
+      "id": "87b01677e7b2",
+      "at": "2026-12-17",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T04:46:26.641Z",
+      "label": {
+        "title": "AppMySite",
+        "vendor": "AppMySite"
+      }
+    },
+    {
+      "id": "8ff85fd5acf4",
+      "at": "2026-12-17",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T04:46:26.641Z",
+      "label": {
+        "title": "Storytime",
+        "vendor": "Storytime"
+      }
+    },
+    {
+      "id": "a157ed655587",
+      "at": "2026-12-17",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T04:46:26.641Z",
+      "label": {
+        "title": "Rerun — AI Coworkers",
+        "vendor": "Rerun"
+      }
+    },
+    {
+      "id": "a2252176f410",
+      "at": "2026-12-17",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T04:46:26.641Z",
+      "label": {
+        "title": "Meta: Muse Ember 1.1 (free)",
+        "vendor": "Meta"
+      }
+    },
+    {
+      "id": "b0e7aa9b16b6",
+      "at": "2026-12-17",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T04:46:26.641Z",
+      "label": {
+        "title": "Letronna",
+        "vendor": "Letronna"
+      }
+    },
+    {
+      "id": "f73f99f96585",
+      "at": "2026-12-17",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-17",
+      "runAt": "2026-12-17T04:46:26.641Z",
+      "label": {
+        "title": "Cinemagiq",
+        "vendor": "Cinemagiq"
+      }
     }
   ]
 }
