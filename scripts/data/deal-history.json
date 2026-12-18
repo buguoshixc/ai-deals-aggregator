@@ -2730,12 +2730,6 @@
       "since": "2026-11-25",
       "endedAt": "2026-11-25"
     },
-    "086534ebceeb": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-19",
-      "endedAt": "2026-11-19"
-    },
     "0a2fc31c76cc": {
       "source": "IT之家",
       "misses": 1,
@@ -2945,6 +2939,12 @@
       "misses": 2,
       "since": "2026-11-17",
       "endedAt": "2026-11-17"
+    },
+    "3b1c81a93452": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-19",
+      "endedAt": null
     },
     "3b964ce97a37": {
       "source": "AppSumo",
@@ -3170,9 +3170,9 @@
     },
     "5b5a9f5bd4aa": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-18",
-      "endedAt": null
+      "endedAt": "2026-12-19"
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3254,9 +3254,9 @@
     },
     "698be3290114": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-18",
-      "endedAt": null
+      "endedAt": "2026-12-19"
     },
     "69a0d047e3f9": {
       "source": "Futuretools",
@@ -3266,9 +3266,9 @@
     },
     "6a64c2569954": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-18",
-      "endedAt": null
+      "endedAt": "2026-12-19"
     },
     "6bbf47fba8d3": {
       "source": "快科技",
@@ -3492,12 +3492,6 @@
       "since": "2026-12-10",
       "endedAt": "2026-12-11"
     },
-    "8e4af3df250c": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-16",
-      "endedAt": "2026-11-17"
-    },
     "8e4c1be70ec3": {
       "source": "Futuretools",
       "misses": 2,
@@ -3678,6 +3672,12 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
     },
+    "bdca37a90bfd": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-19",
+      "endedAt": null
+    },
     "c08f69abf1ff": {
       "source": "36氪",
       "misses": 0,
@@ -3707,12 +3707,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "c61916544faf": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-19",
-      "endedAt": "2026-11-20"
     },
     "c65b5fa37a6a": {
       "source": "AppSumo",
@@ -3940,6 +3934,12 @@
       "source": "AppSumo",
       "misses": 1,
       "since": "2026-12-18",
+      "endedAt": "2026-12-19"
+    },
+    "f5473c049248": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-19",
       "endedAt": null
     },
     "f68dfc4184bf": {
@@ -15917,6 +15917,220 @@
         "title": "Let's Enhance",
         "vendor": "Let's Enhance"
       }
+    },
+    {
+      "id": "086534ebceeb",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "086534ebceeb",
+      "at": "2026-12-19",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": null,
+      "to": "2027-01-02",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "086534ebceeb",
+      "at": "2026-12-19",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "2b95f56ce3a1",
+      "at": "2026-12-19",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "5b5a9f5bd4aa",
+      "at": "2026-12-19",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-18",
+      "runAt": "2026-12-18T17:28:00.023Z",
+      "label": {
+        "title": "Voizee Licensing",
+        "vendor": "Voizee Licensing"
+      }
+    },
+    {
+      "id": "698be3290114",
+      "at": "2026-12-19",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-18",
+      "runAt": "2026-12-18T17:28:00.023Z",
+      "label": {
+        "title": "More Good Reviews",
+        "vendor": "More Good"
+      }
+    },
+    {
+      "id": "6a64c2569954",
+      "at": "2026-12-19",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-18",
+      "runAt": "2026-12-18T17:28:00.023Z",
+      "label": {
+        "title": "XInterview AI",
+        "vendor": "XInterview AI"
+      }
+    },
+    {
+      "id": "8e4af3df250c",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "8e4af3df250c",
+      "at": "2026-12-19",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": null,
+      "to": "2027-01-02",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "8e4af3df250c",
+      "at": "2026-12-19",
+      "type": "updated",
+      "field": "category",
+      "from": "教育学习",
+      "to": "搜索研究",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "8e4af3df250c",
+      "at": "2026-12-19",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "9b1c89d641ae",
+      "at": "2026-12-19",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $39，原价 $468（省 92%）",
+        "pricingModel": "paid",
+        "priceLine": "$39 终身（原价 $468）",
+        "expiresAt": "2026-12-24",
+        "type": "deal",
+        "category": "其他",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "c61916544faf",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "c61916544faf",
+      "at": "2026-12-19",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": null,
+      "to": "2027-01-02",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "c61916544faf",
+      "at": "2026-12-19",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "e2bea3790e12",
+      "at": "2026-12-19",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-18",
+      "to": "2026-12-21",
+      "origin": "observed",
+      "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "f34797ef8750",
+      "at": "2026-12-19",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_expired",
+      "runAt": "2026-12-18T17:28:00.023Z",
+      "label": {
+        "title": "ScrollHaus",
+        "vendor": "ScrollHaus"
+      }
+    },
+    {
+      "id": "fe75393fd78e",
+      "at": "2026-12-19",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-18T17:28:00.023Z"
     }
   ]
 }
