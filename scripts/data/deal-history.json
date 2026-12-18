@@ -3158,15 +3158,21 @@
     },
     "59c7b0179308": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-18",
-      "endedAt": null
+      "endedAt": "2026-12-18"
     },
     "59f1ec99bf2d": {
       "source": "AppSumo",
       "misses": 2,
       "since": "2026-12-06",
       "endedAt": "2026-12-06"
+    },
+    "5b5a9f5bd4aa": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-18",
+      "endedAt": null
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3246,11 +3252,23 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
     },
+    "698be3290114": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-18",
+      "endedAt": null
+    },
     "69a0d047e3f9": {
       "source": "Futuretools",
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "6a64c2569954": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-18",
+      "endedAt": null
     },
     "6bbf47fba8d3": {
       "source": "快科技",
@@ -3386,9 +3404,9 @@
     },
     "8327817457bd": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-18",
-      "endedAt": null
+      "endedAt": "2026-12-18"
     },
     "8384e847f282": {
       "source": "Futuretools",
@@ -3917,6 +3935,12 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
+    },
+    "f34797ef8750": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-18",
+      "endedAt": null
     },
     "f68dfc4184bf": {
       "source": "IT之家",
@@ -15853,6 +15877,46 @@
       "to": "https://appsumo.com/collections/ending-soon/",
       "origin": "observed",
       "runAt": "2026-12-17T17:43:47.581Z"
+    },
+    {
+      "id": "2b95f56ce3a1",
+      "at": "2026-12-18",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-18T04:02:15.492Z"
+    },
+    {
+      "id": "59c7b0179308",
+      "at": "2026-12-18",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-18",
+      "runAt": "2026-12-18T04:02:15.492Z",
+      "label": {
+        "title": "Kavout",
+        "vendor": "Kavout"
+      }
+    },
+    {
+      "id": "8327817457bd",
+      "at": "2026-12-18",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-18",
+      "runAt": "2026-12-18T04:02:15.492Z",
+      "label": {
+        "title": "Let's Enhance",
+        "vendor": "Let's Enhance"
+      }
     }
   ]
 }
