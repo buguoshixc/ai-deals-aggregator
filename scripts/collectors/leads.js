@@ -32,7 +32,7 @@
  * | 量子位 | 200，RSS（10 条，AI 垂直） | ✅ 收录 |
  * | 爱范儿 | 200，RSS（20 条） | ✅ 收录 |
  * | 少数派 | 200，RSS（10 条） | ✅ 收录 |
- * | 极客公园 | 200，RSS（30 条，覆盖约 10 天） | ✅ 收录 |
+ * | 极客公园 | 2026-11-09 时 200/RSS（30 条）；2026-12-16 起全站返回 HTTP 403 + WAF Cookie/JS 跳转页 | ❌ 已于 2026-12-19 退役（见 source-rulings.json） |
  * | 快科技 | 200，RSS（100 条；`rss.mydrivers.com`） | ✅ 收录（本轮唯一真实线索来源） |
  * | 钛媒体 | 200，RSS（16 条） | ✅ 收录 |
  * | V2EX | 超时（www / hk / global 三个入口均 25s 无响应） | ❌ 本机不可达 |
@@ -108,12 +108,6 @@ const FEEDS = [
     name: '少数派',
     url: 'https://sspai.com/feed',
     homepage: 'https://sspai.com/'
-  },
-  {
-    id: 'leads_geekpark',
-    name: '极客公园',
-    url: 'https://www.geekpark.net/rss',
-    homepage: 'https://www.geekpark.net/'
   },
   {
     id: 'leads_mydrivers',

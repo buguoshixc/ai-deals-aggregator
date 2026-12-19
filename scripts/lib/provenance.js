@@ -85,6 +85,7 @@ const SOURCE_TYPES = {
   '量子位': 'lead',
   '爱范儿': 'lead',
   '少数派': 'lead',
+  // 已于 2026-12-19 退役（见 scripts/data/source-rulings.json），保留映射以兼容 deal-history.json 历史归属
   '极客公园': 'lead',
   '快科技': 'lead',
   '钛媒体': 'lead',

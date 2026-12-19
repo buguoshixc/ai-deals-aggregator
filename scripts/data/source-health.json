@@ -245,28 +245,6 @@
       "headlessReady": null
     },
     {
-      "source": "leads_geekpark",
-      "name": "极客公园",
-      "region": "cn",
-      "kind": "static",
-      "lastAttemptAt": "2026-12-18T17:26:52.479Z",
-      "lastSuccessAt": "2026-12-14T12:35:28.794Z",
-      "lastItemCount": 1,
-      "previousItemCount": 1,
-      "delta": 0,
-      "consecutiveFailures": 5,
-      "consecutiveZero": 0,
-      "status": "failed",
-      "reason": "collector_error",
-      "lastError": "https://www.geekpark.net/rss 抓取失败: HTTP 403",
-      "lastDurationMs": 3633,
-      "pausedAt": "2026-12-18T17:26:52.479Z",
-      "pausedReason": "circuit_open: 连续失败 5 次（最近错误：https://www.geekpark.net/rss 抓取失败: HTTP 403）",
-      "headlessReady": null,
-      "stale": true,
-      "lastRunMissing": true
-    },
-    {
       "source": "leads_ifanr",
       "name": "爱范儿",
       "region": "cn",

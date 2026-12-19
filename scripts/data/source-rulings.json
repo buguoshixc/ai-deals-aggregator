@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-10-05",
+  "reviewedAt": "2026-12-19",
   "_note": "长期失败来源的人工裁决层（内部维护层，**不发布**：不进 PUBLIC_DATASETS / Dataset Manifest / Sitemap / Feed）。judgment 只写在这里，**状态读数一律只来自 scripts/data/source-health.json**，本文件不产生任何读数。判据层与三方对账在 scripts/lib/source-rulings.js（schema 校验 + source 的 code-unit 稳定序 + 裁决↔采集器注册表↔source-health），本文件只写数据。约定四条：(1) evidence[].url 是**证据的对象**（被观测的那个地址），不是证据文件的存放位置——证据文件路径与 sha256 写在 reading 里，全部落在 research/_raw/coverage-depth-v1/source-reliability/；(2) 所有健康陈述都带 source-health.json 的 generatedAt，不写永久性结论（结论都有复查窗口）；(3) overlap 三个计数的口径（唯一出处 overlap-fp-round1.json 的 numbers 段）：historicalItems = 数据集里已存在的该来源记录条数，overlapItems = 本次 live 条目中与其它来源重合的条数（判据 extended = T_titleKey ∪ U_urlKey ∪ S_sourceKey），uniqueItems = 本次 live 条目中其它来源没有对应项的条数；(4) maintenanceCost 是**保留这条来源的持续成本**（代码面 + 运行面 + 人工 triage 面），不是它的产出价值：low = 无人值守也不出错，medium = 需要定期人工 triage 或有中等运行成本，high = 有可修缺陷 / 需要持续改规则 / 停产风险高。",
   "rulings": [
     {
@@ -52,6 +52,37 @@
       },
       "whyKept": "四条理由：(1) CI 侧 403 是**跨环境观测不一致**，本机 5 变体 + 9 轮全成功且没有任何可复现的缺陷 —— 在拿不出可修对象时盲改（repair）与「不猜」相冲突；(2) 失败**不污染数据**：失败源不进 absenceEligibleSources，不产生批量 ended，不删除任何记录，只是这一轮不刷新；(3) 它是 Midjourney / HubSpot AEO Sensor 两条**独占记录的唯一发现通道**，一旦停采这两条的 lastSeen 会冻结在 2026-09-30（可见的陈旧，需要人知道），而记录本身不会被删；(4) 成本极低：55 行代码、0 新增依赖、每轮 8 次 HTTP / 约 2.93 MB、本机 4.5–6.8 s；机制上只要某一轮 CI 成功，健康层下一轮就会按既定规则回 healthy（这是规则行为，不是对未来的断言）。代价与反方已如实记录于 reason 与本文件的 maintenanceCost=medium（每轮 CI 失败都要人工 triage 一次「还是那条已知的 403 吗」）。",
       "revisitBy": "2026-10-19 前复查（两周复审窗口）。到点用**同一条命令**重读两套读数：CI 侧 scripts/data/source-health.json 的 generatedAt 与 futurepedia.consecutiveFailures，加本机 dry-run 轮次。四条升级触发条件（满足任一条即提前复查并改裁决）：① CI 侧连续失败 ≥ 20 次（约再 5 天）且队长判定不再等它 → 转 headless-migrate 或 retire；② 另一来源开始覆盖 Midjourney / HubSpot AEO Sensor（独占价值消失）→ 转 retire；③ CI 侧出现与 403 不同形态的失败（HTML 结构变化 / 零产出 / 登录墙）→ 转 repair（那时才是真的可修缺陷）；④ 若决意保留其内容贡献 → 按 headless-migrate 走，且**必须先拿到 CI 出口下连续多轮 --headless 的稳定性读数**，否则不允许落地。",
+      "headlessStability": null
+    },
+    {
+      "source": "leads_geekpark",
+      "decision": "retire",
+      "reason": "极客公园 RSS（https://www.geekpark.net/rss）自 2026-12-16 起在 CI 与本机两端稳定复现 HTTP 403 反爬拦截（nginx 返回 113 字节空壳 HTML + Set-Cookie + window.location.href JS 跳转页），且 /feed 与 /rss.xml 均为 404，不存在可直接替代的静态 RSS 地址。四类裁决逐条对照：repair 不选（属于站点全站启用的 WAF Cookie/JS 挑战，而非解析器缺陷或 URL 迁移，静态 HTTP 链路不可修也不应绕过反爬）；headless-migrate 不选（为了 8 个未核验科技媒体线索源之一引入无头浏览器维护成本与复杂度严重不成比例，且无 CI 侧多轮无头稳定性读数）；keep-degraded 不选（与 futurepedia 的跨环境偶发 403 且保有独占 live 记录不同，leads_geekpark 在两端均 100% 403、当前 deals.json 存量 0 条、历史仅产出过 2 条短期未核验资讯线索且均已过期，其余 7 个中文科技媒体 RSS 均 healthy，继续保留只会制造长期熔断噪声）；且 scripts/collectors/leads.js 本身即按「能访问且有静态 RSS」准入并已明确排除 WAF/403 站点（如虎嗅、雷峰网）。故裁决 retire 并退出采集链路。",
+      "evidence": [
+        {
+          "url": "https://www.geekpark.net/rss",
+          "capturedAt": "2026-12-19",
+          "reading": "盘上心跳与 CI 历史（scripts/data/source-health.json，commit=21ab400，generatedAt=2026-12-19T03:59:31.591Z，sha256=78ea921ec1ab8ba3735f01bfd34f55b47a3af00ec22e28d52f013c1aa85c304e）：leads_geekpark 在 2026-12-14T12:35:28.794Z（bb403f4）最后一次 healthy 之后，自 2026-12-16T20:51:08Z（e0a8af1）起连续 5 轮 collector_error（lastError=\"https://www.geekpark.net/rss 抓取失败: HTTP 403\"），于 2026-12-18T17:26:52.479Z（2d4f856）触发 P3 自动熔断暂停（consecutiveFailures=5）；同期其余 7 个 leads_* 来源（leads_36kr / leads_ifanr / leads_ithome / leads_mydrivers / leads_qbitai / leads_sspai / leads_tmtpost）全部 healthy 且 consecutiveFailures=0"
+        },
+        {
+          "url": "https://www.geekpark.net/rss",
+          "capturedAt": "2026-12-19",
+          "reading": "本机 HTTP 归因实测（2026-12-19T09:26Z）：对 https://www.geekpark.net/rss 分别使用采集器头、无 UA、Chrome 浏览器头、curl/8.5.0 四组请求头均返回 HTTP 403（113 B，server=nginx，content-type=text/html;charset=utf8，cache-control=no-store），响应头下发两条挑战 Cookie（5fd9565a2c951da9110f7e5960ea8376=... 与 server_session_2cbee144=...），响应体为「<html><meta charset=\"utf-8\" /><title></title><div></div></html> <script> window.location.href =\"/rss\"; </script>」；首页 https://www.geekpark.net/ 同样返回 403（110 B JS 跳转页）；备选路径 /feed 与 /rss.xml 均返回 HTTP 404；robots.txt 返回 200（仅 Disallow /admin/ /search/ /users/）"
+        },
+        {
+          "url": "https://www.geekpark.net/rss",
+          "capturedAt": "2026-12-19",
+          "reading": "存量与历史产出核查（origin/master=21ab400）：deals.json 当前来自「极客公园」/ leads_geekpark 的活跃记录为 0 条；scripts/data/deal-history.json 全部历史中仅记录过 2 条未核验资讯线索（5788d238a2fe 创建于 2026-11-25、d324e2e454ba 创建于 2026-12-01，均为豆包「小豆」公测/体验报道，均已按 7 天 TTL 通过 pruned_expired 正常下线），无独占在售优惠受影响"
+        }
+      ],
+      "overlap": {
+        "historicalItems": 0,
+        "uniqueItems": 0,
+        "overlapItems": 0,
+        "maintenanceCost": "high"
+      },
+      "whyKept": null,
+      "revisitBy": "已退出采集链路（retire）；仅在 https://www.geekpark.net/rss 恢复直接 HTTP 200 返回标准 RSS XML 且不再拦截静态客户端时，再重新评估是否恢复收录。",
       "headlessStability": null
     }
   ]
