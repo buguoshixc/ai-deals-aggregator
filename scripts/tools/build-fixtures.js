@@ -120,7 +120,6 @@ const RSS_FIXTURE_FEEDS = {
   'leads_qbitai.feeds': 'https://www.qbitai.com/feed',
   'leads_ifanr.feeds': 'https://www.ifanr.com/feed',
   'leads_sspai.feeds': 'https://sspai.com/feed',
-  'leads_geekpark.feeds': 'https://www.geekpark.net/rss',
   'leads_mydrivers.feeds': 'https://rss.mydrivers.com/rss.aspx?Tid=1',
   'leads_tmtpost.feeds': 'https://www.tmtpost.com/rss'
 };

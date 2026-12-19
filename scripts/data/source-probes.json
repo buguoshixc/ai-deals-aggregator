@@ -107,12 +107,6 @@
       "selectors": ["item", "item title", "item link"],
       "regexes": [{ "name": "rss-items", "pattern": "<item>", "flags": "g" }]
     },
-    "leads_geekpark": {
-      "url": "https://www.geekpark.net/rss",
-      "keywords": ["item", "title", "link", "pubDate"],
-      "selectors": ["item", "item title", "item link"],
-      "regexes": [{ "name": "rss-items", "pattern": "<item>", "flags": "g" }]
-    },
     "leads_mydrivers": {
       "url": "https://rss.mydrivers.com/rss.aspx?Tid=1",
       "keywords": ["item", "title", "link", "pubDate"],
