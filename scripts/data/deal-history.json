@@ -2874,6 +2874,12 @@
       "since": "2026-11-19",
       "endedAt": "2026-11-19"
     },
+    "2a7204391275": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-19",
+      "endedAt": null
+    },
     "2add85b3877d": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -2939,12 +2945,6 @@
       "misses": 2,
       "since": "2026-11-17",
       "endedAt": "2026-11-17"
-    },
-    "3b1c81a93452": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-19",
-      "endedAt": null
     },
     "3b964ce97a37": {
       "source": "AppSumo",
@@ -3156,23 +3156,11 @@
       "since": "2026-12-17",
       "endedAt": "2026-12-18"
     },
-    "59c7b0179308": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-18",
-      "endedAt": "2026-12-18"
-    },
     "59f1ec99bf2d": {
       "source": "AppSumo",
       "misses": 2,
       "since": "2026-12-06",
       "endedAt": "2026-12-06"
-    },
-    "5b5a9f5bd4aa": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-18",
-      "endedAt": "2026-12-19"
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3210,12 +3198,6 @@
       "since": "2026-11-17",
       "endedAt": "2026-11-18"
     },
-    "6371b7bf2818": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-17",
-      "endedAt": "2026-12-17"
-    },
     "63eec5e817b2": {
       "source": "IT之家",
       "misses": 1,
@@ -3251,12 +3233,6 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
-    },
-    "698be3290114": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-18",
-      "endedAt": "2026-12-19"
     },
     "69a0d047e3f9": {
       "source": "Futuretools",
@@ -3335,6 +3311,12 @@
       "misses": 2,
       "since": "2026-11-28",
       "endedAt": "2026-12-01"
+    },
+    "7569157d322d": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-19",
+      "endedAt": null
     },
     "75c584a4d6a2": {
       "source": "OpenRouter",
@@ -3449,12 +3431,6 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
-    },
-    "87b01677e7b2": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-17",
-      "endedAt": "2026-12-17"
     },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
@@ -3672,11 +3648,17 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
     },
-    "bdca37a90bfd": {
+    "bce5afb96302": {
       "source": "AppSumo",
       "misses": 1,
       "since": "2026-12-19",
       "endedAt": null
+    },
+    "bdca37a90bfd": {
+      "source": "AppSumo",
+      "misses": 2,
+      "since": "2026-12-19",
+      "endedAt": "2026-12-19"
     },
     "c08f69abf1ff": {
       "source": "36氪",
@@ -3936,12 +3918,6 @@
       "since": "2026-12-18",
       "endedAt": "2026-12-19"
     },
-    "f5473c049248": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-19",
-      "endedAt": null
-    },
     "f68dfc4184bf": {
       "source": "IT之家",
       "misses": 2,
@@ -3989,6 +3965,12 @@
       "misses": 2,
       "since": "2026-12-03",
       "endedAt": "2026-12-03"
+    },
+    "fe75393fd78e": {
+      "source": "IT之家",
+      "misses": 0,
+      "since": "2026-12-19",
+      "endedAt": "2026-12-19"
     },
     "fed3ff711f11": {
       "source": "AppSumo",
@@ -16131,6 +16113,147 @@
         "verified": false
       },
       "runAt": "2026-12-18T17:28:00.023Z"
+    },
+    {
+      "id": "3b1c81a93452",
+      "at": "2026-12-19",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "AppSumo 终身授权限时折扣：现价 $69，原价 $104（省 34%）",
+      "to": "AppSumo 终身授权限时折扣：现价 $79，原价 $104（省 24%）",
+      "origin": "observed",
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "3b1c81a93452",
+      "at": "2026-12-19",
+      "type": "benefit_changed",
+      "field": "priceLine",
+      "from": "$69 终身（原价 $104）",
+      "to": "$79 终身（原价 $104）",
+      "origin": "observed",
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "3b1c81a93452",
+      "at": "2026-12-19",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-15",
+      "to": "2027-01-21",
+      "origin": "observed",
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "59c7b0179308",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "59c7b0179308",
+      "at": "2026-12-19",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-05",
+      "to": "2027-01-19",
+      "origin": "observed",
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "59c7b0179308",
+      "at": "2026-12-19",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "5b5a9f5bd4aa",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "6371b7bf2818",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "698be3290114",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "87b01677e7b2",
+      "at": "2026-12-19",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "9a2340c6ae1b",
+      "at": "2026-12-19",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-19T03:59:31.129Z"
+    },
+    {
+      "id": "bdca37a90bfd",
+      "at": "2026-12-19",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-19",
+      "runAt": "2026-12-19T03:59:31.129Z",
+      "label": {
+        "title": "Commentify",
+        "vendor": "Commentify"
+      }
+    },
+    {
+      "id": "fe75393fd78e",
+      "at": "2026-12-19",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_overflow",
+      "runAt": "2026-12-19T03:59:31.129Z",
+      "label": {
+        "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+        "vendor": "OpenAI"
+      }
     }
   ]
 }
