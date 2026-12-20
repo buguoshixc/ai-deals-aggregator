@@ -3162,12 +3162,6 @@
       "since": "2026-12-06",
       "endedAt": "2026-12-06"
     },
-    "5c45f40df3ed": {
-      "source": "AppSumo",
-      "misses": 0,
-      "since": "2026-12-20",
-      "endedAt": "2026-12-20"
-    },
     "5d66f28a59b5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3248,9 +3242,9 @@
     },
     "6a24ca76881b": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-20",
-      "endedAt": null
+      "endedAt": "2026-12-20"
     },
     "6a64c2569954": {
       "source": "AppSumo",
@@ -3446,9 +3440,9 @@
     },
     "87b01677e7b2": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-20",
-      "endedAt": null
+      "endedAt": "2026-12-20"
     },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
@@ -3935,6 +3929,12 @@
       "misses": 1,
       "since": "2026-12-18",
       "endedAt": "2026-12-19"
+    },
+    "f5473c049248": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-20",
+      "endedAt": null
     },
     "f68dfc4184bf": {
       "source": "IT之家",
@@ -16366,6 +16366,75 @@
       "to": "2026-12-22",
       "origin": "observed",
       "runAt": "2026-12-19T16:37:38.221Z"
+    },
+    {
+      "id": "0d58e714f67c",
+      "at": "2026-12-20",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $69，原价 $240（省 71%）",
+        "pricingModel": "paid",
+        "priceLine": "$69 终身（原价 $240）",
+        "expiresAt": "2026-12-24",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-20T03:46:50.384Z"
+    },
+    {
+      "id": "5c45f40df3ed",
+      "at": "2026-12-20",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-20T03:46:50.384Z"
+    },
+    {
+      "id": "5c45f40df3ed",
+      "at": "2026-12-20",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-05",
+      "to": null,
+      "origin": "observed"
+    },
+    {
+      "id": "6a24ca76881b",
+      "at": "2026-12-20",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-20",
+      "runAt": "2026-12-20T03:46:50.384Z",
+      "label": {
+        "title": "Fuzen",
+        "vendor": "Fuzen"
+      }
+    },
+    {
+      "id": "87b01677e7b2",
+      "at": "2026-12-20",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-20",
+      "runAt": "2026-12-20T03:46:50.384Z",
+      "label": {
+        "title": "AppMySite",
+        "vendor": "AppMySite"
+      }
     }
   ]
 }
