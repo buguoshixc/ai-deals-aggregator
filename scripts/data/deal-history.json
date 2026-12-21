@@ -2748,12 +2748,6 @@
       "since": "2026-12-04",
       "endedAt": "2026-12-04"
     },
-    "0d58e714f67c": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-21",
-      "endedAt": null
-    },
     "0d9b9646f1a5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3162,6 +3156,12 @@
       "since": "2026-12-17",
       "endedAt": "2026-12-18"
     },
+    "59c7b0179308": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-21",
+      "endedAt": null
+    },
     "59f1ec99bf2d": {
       "source": "AppSumo",
       "misses": 2,
@@ -3546,6 +3546,12 @@
       "since": "2026-12-09",
       "endedAt": "2026-12-09"
     },
+    "9a2340c6ae1b": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2026-12-21",
+      "endedAt": null
+    },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3678,6 +3684,12 @@
       "since": "2026-12-19",
       "endedAt": "2026-12-19"
     },
+    "bf08e4fbd5ac": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-21",
+      "endedAt": null
+    },
     "c08f69abf1ff": {
       "source": "36氪",
       "misses": 0,
@@ -3734,9 +3746,9 @@
     },
     "cadd599a921c": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-21",
-      "endedAt": null
+      "endedAt": "2026-12-21"
     },
     "cb17bb1508c4": {
       "source": "aitools.fyi",
@@ -3840,6 +3852,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "deb624de61a4": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-21",
+      "endedAt": null
+    },
     "dfa07fdc244d": {
       "source": "AppSumo",
       "misses": 2,
@@ -3941,6 +3959,12 @@
       "misses": 1,
       "since": "2026-12-18",
       "endedAt": "2026-12-19"
+    },
+    "f5473c049248": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-21",
+      "endedAt": null
     },
     "f68dfc4184bf": {
       "source": "IT之家",
@@ -16505,6 +16529,119 @@
         "verified": false
       },
       "runAt": "2026-12-20T16:55:54.705Z"
+    },
+    {
+      "id": "05a586040657",
+      "at": "2026-12-21",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-21T04:06:11.427Z"
+    },
+    {
+      "id": "0dcf2a4d3f9c",
+      "at": "2026-12-21",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-21T04:06:11.427Z"
+    },
+    {
+      "id": "3b1c81a93452",
+      "at": "2026-12-21",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-21",
+      "to": "2027-02-20",
+      "origin": "observed",
+      "runAt": "2026-12-21T04:06:11.427Z"
+    },
+    {
+      "id": "47fa7dbbfe01",
+      "at": "2026-12-21",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "编程开发",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-21T04:06:11.427Z"
+    },
+    {
+      "id": "9501997de47a",
+      "at": "2026-12-21",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-21T04:06:11.427Z"
+    },
+    {
+      "id": "95c17c6f4b2a",
+      "at": "2026-12-21",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "编程开发",
+        "region": "cn",
+        "source": "快科技",
+        "sourceUrl": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+        "verified": false
+      },
+      "runAt": "2026-12-21T04:06:11.427Z"
+    },
+    {
+      "id": "c75367f868d1",
+      "at": "2026-12-21",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "对话模型",
+        "region": "global",
+        "source": "Futuretools",
+        "sourceUrl": "https://futuretools.io/tools/socratic",
+        "verified": false
+      },
+      "runAt": "2026-12-21T04:06:11.427Z"
+    },
+    {
+      "id": "cadd599a921c",
+      "at": "2026-12-21",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-21",
+      "runAt": "2026-12-21T04:06:11.427Z",
+      "label": {
+        "title": "BGBye",
+        "vendor": "BGBye"
+      }
     }
   ]
 }
