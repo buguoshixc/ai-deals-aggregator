@@ -2754,6 +2754,12 @@
       "since": "2026-11-21",
       "endedAt": "2026-11-21"
     },
+    "0dcf2a4d3f9c": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
+    },
     "0ddacfb2cc6e": {
       "source": "Futuretools",
       "misses": 2,
@@ -3060,6 +3066,12 @@
       "since": "2026-12-10",
       "endedAt": "2026-12-11"
     },
+    "47fa7dbbfe01": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
+    },
     "49f87d205620": {
       "source": "AppSumo",
       "misses": 2,
@@ -3150,17 +3162,11 @@
       "since": "2026-11-25",
       "endedAt": "2026-11-25"
     },
-    "594cac5ede89": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-17",
-      "endedAt": "2026-12-18"
-    },
     "59c7b0179308": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-21",
-      "endedAt": null
+      "endedAt": "2026-12-22"
     },
     "59f1ec99bf2d": {
       "source": "AppSumo",
@@ -3192,17 +3198,17 @@
       "since": "2026-11-28",
       "endedAt": "2026-11-28"
     },
-    "620ef4290482": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-11-18",
-      "endedAt": "2026-11-18"
-    },
     "62e3166acec0": {
       "source": "智谱AI",
       "misses": 2,
       "since": "2026-11-17",
       "endedAt": "2026-11-18"
+    },
+    "6371b7bf2818": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
     },
     "63eec5e817b2": {
       "source": "IT之家",
@@ -3510,6 +3516,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "93482283d591": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
+    },
     "935d32387deb": {
       "source": "Futuretools",
       "misses": 2,
@@ -3548,8 +3560,14 @@
     },
     "9a2340c6ae1b": {
       "source": "IT之家",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-21",
+      "endedAt": "2026-12-22"
+    },
+    "9af1c2367e9e": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-22",
       "endedAt": null
     },
     "9b734ca08ce5": {
@@ -3683,12 +3701,6 @@
       "misses": 2,
       "since": "2026-12-19",
       "endedAt": "2026-12-19"
-    },
-    "bf08e4fbd5ac": {
-      "source": "Futuretools",
-      "misses": 1,
-      "since": "2026-12-21",
-      "endedAt": null
     },
     "c08f69abf1ff": {
       "source": "36氪",
@@ -3854,9 +3866,9 @@
     },
     "deb624de61a4": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-21",
-      "endedAt": null
+      "endedAt": "2026-12-22"
     },
     "dfa07fdc244d": {
       "source": "AppSumo",
@@ -3881,6 +3893,12 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
+    },
+    "e2bea3790e12": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
     },
     "e3af28ce5ca1": {
       "source": "Futuretools",
@@ -3959,12 +3977,6 @@
       "misses": 1,
       "since": "2026-12-18",
       "endedAt": "2026-12-19"
-    },
-    "f5473c049248": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-21",
-      "endedAt": null
     },
     "f68dfc4184bf": {
       "source": "IT之家",
@@ -16641,6 +16653,116 @@
       "label": {
         "title": "BGBye",
         "vendor": "BGBye"
+      }
+    },
+    {
+      "id": "27558d3945c7",
+      "at": "2026-12-22",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-21",
+      "to": "2026-12-24",
+      "origin": "observed",
+      "runAt": "2026-12-21T20:52:09.068Z"
+    },
+    {
+      "id": "594cac5ede89",
+      "at": "2026-12-22",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-21T20:52:09.068Z"
+    },
+    {
+      "id": "59c7b0179308",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-21",
+      "runAt": "2026-12-21T20:52:09.068Z",
+      "label": {
+        "title": "Kavout",
+        "vendor": "Kavout"
+      }
+    },
+    {
+      "id": "620ef4290482",
+      "at": "2026-12-22",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-21T20:52:09.068Z"
+    },
+    {
+      "id": "620ef4290482",
+      "at": "2026-12-22",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": null,
+      "to": "2027-01-02",
+      "origin": "observed",
+      "runAt": "2026-12-21T20:52:09.068Z"
+    },
+    {
+      "id": "620ef4290482",
+      "at": "2026-12-22",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-21T20:52:09.068Z"
+    },
+    {
+      "id": "9a2340c6ae1b",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-21",
+      "runAt": "2026-12-21T20:52:09.068Z",
+      "label": {
+        "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元…",
+        "vendor": "Anthropic"
+      }
+    },
+    {
+      "id": "c1c99c7da935",
+      "at": "2026-12-22",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-21T20:52:09.068Z"
+    },
+    {
+      "id": "deb624de61a4",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-21",
+      "runAt": "2026-12-21T20:52:09.068Z",
+      "label": {
+        "title": "kosa8",
+        "vendor": "kosa8"
       }
     }
   ]
