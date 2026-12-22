@@ -2756,9 +2756,9 @@
     },
     "0dcf2a4d3f9c": {
       "source": "IT之家",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-22",
-      "endedAt": null
+      "endedAt": "2026-12-22"
     },
     "0ddacfb2cc6e": {
       "source": "Futuretools",
@@ -3068,9 +3068,9 @@
     },
     "47fa7dbbfe01": {
       "source": "IT之家",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-22",
-      "endedAt": null
+      "endedAt": "2026-12-22"
     },
     "49f87d205620": {
       "source": "AppSumo",
@@ -3206,9 +3206,9 @@
     },
     "6371b7bf2818": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-22",
-      "endedAt": null
+      "endedAt": "2026-12-22"
     },
     "63eec5e817b2": {
       "source": "IT之家",
@@ -3516,11 +3516,17 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
-    "93482283d591": {
-      "source": "AppSumo",
+    "91412347193f": {
+      "source": "快科技",
       "misses": 1,
       "since": "2026-12-22",
       "endedAt": null
+    },
+    "93482283d591": {
+      "source": "AppSumo",
+      "misses": 2,
+      "since": "2026-12-22",
+      "endedAt": "2026-12-22"
     },
     "935d32387deb": {
       "source": "Futuretools",
@@ -3533,6 +3539,12 @@
       "misses": 2,
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
+    },
+    "95c17c6f4b2a": {
+      "source": "快科技",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
     },
     "97d21ff73d3e": {
       "source": "智谱AI活动页",
@@ -3566,9 +3578,9 @@
     },
     "9af1c2367e9e": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-22",
-      "endedAt": null
+      "endedAt": "2026-12-22"
     },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
@@ -3702,11 +3714,23 @@
       "since": "2026-12-19",
       "endedAt": "2026-12-19"
     },
+    "bf08e4fbd5ac": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
+    },
     "c08f69abf1ff": {
       "source": "36氪",
       "misses": 0,
       "since": "2026-12-04",
       "endedAt": "2026-12-04"
+    },
+    "c1c99c7da935": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2026-12-22",
+      "endedAt": null
     },
     "c21fd9ee54d1": {
       "source": "aitools.fyi",
@@ -3896,9 +3920,9 @@
     },
     "e2bea3790e12": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-22",
-      "endedAt": null
+      "endedAt": "2026-12-22"
     },
     "e3af28ce5ca1": {
       "source": "Futuretools",
@@ -16763,6 +16787,164 @@
       "label": {
         "title": "kosa8",
         "vendor": "kosa8"
+      }
+    },
+    {
+      "id": "02f22edcabda",
+      "at": "2026-12-22",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-22T05:41:25.430Z"
+    },
+    {
+      "id": "0dcf2a4d3f9c",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-22",
+      "runAt": "2026-12-22T05:41:25.430Z",
+      "label": {
+        "title": "劲酒公司承诺不因 AI 减员：实行每周 4.5 天工作制，全员年涨薪 6000 元",
+        "vendor": "天工"
+      }
+    },
+    {
+      "id": "47fa7dbbfe01",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-22",
+      "runAt": "2026-12-22T05:41:25.430Z",
+      "label": {
+        "title": "耗时 5 年开发的赛车游戏被人用 ChatGPT 花 20 分钟仿制，一独立开发者宣布退出游戏行业",
+        "vendor": "ChatGPT"
+      }
+    },
+    {
+      "id": "480ae96543b9",
+      "at": "2026-12-22",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "对话模型",
+        "region": "global",
+        "source": "Futuretools",
+        "sourceUrl": "https://futuretools.io/tools/the-wisdom-table-dbd708fe",
+        "verified": false
+      },
+      "runAt": "2026-12-22T05:41:25.430Z"
+    },
+    {
+      "id": "6371b7bf2818",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-22",
+      "runAt": "2026-12-22T05:41:25.430Z",
+      "label": {
+        "title": "Prompt Architects",
+        "vendor": "Prompt Architects"
+      }
+    },
+    {
+      "id": "93482283d591",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-22",
+      "runAt": "2026-12-22T05:41:25.430Z",
+      "label": {
+        "title": "Storytime | Unlock Authentic Social Media Growth",
+        "vendor": "Storytime"
+      }
+    },
+    {
+      "id": "9af1c2367e9e",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-22",
+      "runAt": "2026-12-22T05:41:25.430Z",
+      "label": {
+        "title": "Face Swap by Akool",
+        "vendor": "Face Swap"
+      }
+    },
+    {
+      "id": "b9120287876e",
+      "at": "2026-12-22",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "快科技",
+        "sourceUrl": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+        "verified": false
+      },
+      "runAt": "2026-12-22T05:41:25.430Z"
+    },
+    {
+      "id": "c8eeab392b51",
+      "at": "2026-12-22",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "办公效率",
+        "region": "cn",
+        "source": "快科技",
+        "sourceUrl": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+        "verified": false
+      },
+      "runAt": "2026-12-22T05:41:25.430Z"
+    },
+    {
+      "id": "e2bea3790e12",
+      "at": "2026-12-22",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-22",
+      "runAt": "2026-12-22T05:41:25.430Z",
+      "label": {
+        "title": "AdaptlyPost",
+        "vendor": "AdaptlyPost"
       }
     }
   ]
