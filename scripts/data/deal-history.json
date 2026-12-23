@@ -3024,12 +3024,6 @@
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
     },
-    "42df4fdc8aa9": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-05",
-      "endedAt": "2026-12-05"
-    },
     "44848acd19f3": {
       "source": "AppSumo",
       "misses": 2,
@@ -3132,6 +3126,12 @@
       "since": "2026-12-14",
       "endedAt": "2026-12-17"
     },
+    "52ae1c870540": {
+      "source": "OpenRouter",
+      "misses": 1,
+      "since": "2026-12-23",
+      "endedAt": null
+    },
     "54d867a4530d": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3164,9 +3164,9 @@
     },
     "594cac5ede89": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-23",
-      "endedAt": null
+      "endedAt": "2026-12-23"
     },
     "59c7b0179308": {
       "source": "AppSumo",
@@ -3218,9 +3218,9 @@
     },
     "63aadf5002df": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-23",
-      "endedAt": null
+      "endedAt": "2026-12-23"
     },
     "63eec5e817b2": {
       "source": "IT之家",
@@ -3594,6 +3594,12 @@
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
     },
+    "9b1c89d641ae": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-23",
+      "endedAt": null
+    },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3714,12 +3720,6 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
     },
-    "bdca37a90bfd": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-19",
-      "endedAt": "2026-12-19"
-    },
     "bf08e4fbd5ac": {
       "source": "Futuretools",
       "misses": 2,
@@ -3728,9 +3728,9 @@
     },
     "bf4c27850632": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-23",
-      "endedAt": null
+      "endedAt": "2026-12-23"
     },
     "c08f69abf1ff": {
       "source": "36氪",
@@ -17012,6 +17012,95 @@
       "label": {
         "title": "Star By Face",
         "vendor": "Star By"
+      }
+    },
+    {
+      "id": "15dc06f8ae14",
+      "at": "2026-12-23",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "36氪",
+        "sourceUrl": "https://www.36kr.com/feed",
+        "verified": false
+      },
+      "runAt": "2026-12-23T04:54:52.461Z"
+    },
+    {
+      "id": "42df4fdc8aa9",
+      "at": "2026-12-23",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-23T04:54:52.461Z"
+    },
+    {
+      "id": "42df4fdc8aa9",
+      "at": "2026-12-23",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-05",
+      "to": "2027-01-06",
+      "origin": "observed"
+    },
+    {
+      "id": "594cac5ede89",
+      "at": "2026-12-23",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-23",
+      "runAt": "2026-12-23T04:54:52.461Z",
+      "label": {
+        "title": "TinyCommand",
+        "vendor": "TinyCommand"
+      }
+    },
+    {
+      "id": "63aadf5002df",
+      "at": "2026-12-23",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-23",
+      "runAt": "2026-12-23T04:54:52.461Z",
+      "label": {
+        "title": "AutomateNexus CRM",
+        "vendor": "AutomateNexus CRM"
+      }
+    },
+    {
+      "id": "bdca37a90bfd",
+      "at": "2026-12-23",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-23T04:54:52.461Z"
+    },
+    {
+      "id": "bf4c27850632",
+      "at": "2026-12-23",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-23",
+      "runAt": "2026-12-23T04:54:52.461Z",
+      "label": {
+        "title": "Inrō",
+        "vendor": "Inrō"
       }
     }
   ]
