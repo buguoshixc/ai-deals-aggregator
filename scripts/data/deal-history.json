@@ -2718,6 +2718,12 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
     },
+    "05a586040657": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-24",
+      "endedAt": null
+    },
     "070cad8aa770": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -2952,6 +2958,12 @@
       "since": "2026-11-17",
       "endedAt": "2026-11-17"
     },
+    "3b1c81a93452": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-24",
+      "endedAt": null
+    },
     "3b964ce97a37": {
       "source": "AppSumo",
       "misses": 0,
@@ -3023,6 +3035,12 @@
       "misses": 2,
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
+    },
+    "42df4fdc8aa9": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-24",
+      "endedAt": null
     },
     "44848acd19f3": {
       "source": "AppSumo",
@@ -3128,9 +3146,9 @@
     },
     "52ae1c870540": {
       "source": "OpenRouter",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-23",
-      "endedAt": null
+      "endedAt": "2026-12-24"
     },
     "54d867a4530d": {
       "source": "aitools.fyi",
@@ -3215,12 +3233,6 @@
       "misses": 2,
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
-    },
-    "63aadf5002df": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-23",
-      "endedAt": "2026-12-23"
     },
     "63eec5e817b2": {
       "source": "IT之家",
@@ -3593,12 +3605,6 @@
       "misses": 2,
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
-    },
-    "9b1c89d641ae": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-23",
-      "endedAt": null
     },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
@@ -17102,6 +17108,50 @@
         "title": "Inrō",
         "vendor": "Inrō"
       }
+    },
+    {
+      "id": "52ae1c870540",
+      "at": "2026-12-24",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-23",
+      "runAt": "2026-12-23T18:44:51.964Z",
+      "label": {
+        "title": "ScaleDown: Toolcall Fast (free)",
+        "vendor": "ScaleDown"
+      }
+    },
+    {
+      "id": "63aadf5002df",
+      "at": "2026-12-24",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-23T18:44:51.964Z"
+    },
+    {
+      "id": "8bd3529942c0",
+      "at": "2026-12-24",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $59，原价 $420（省 86%）",
+        "pricingModel": "paid",
+        "priceLine": "$59 终身（原价 $420）",
+        "type": "deal",
+        "category": "教育学习",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-23T18:44:51.964Z"
     }
   ]
 }
