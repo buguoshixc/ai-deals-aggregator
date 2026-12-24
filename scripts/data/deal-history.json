@@ -2720,9 +2720,9 @@
     },
     "05a586040657": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-24",
-      "endedAt": null
+      "endedAt": "2026-12-24"
     },
     "070cad8aa770": {
       "source": "aitools.fyi",
@@ -2958,12 +2958,6 @@
       "since": "2026-11-17",
       "endedAt": "2026-11-17"
     },
-    "3b1c81a93452": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-24",
-      "endedAt": null
-    },
     "3b964ce97a37": {
       "source": "AppSumo",
       "misses": 0,
@@ -3038,9 +3032,9 @@
     },
     "42df4fdc8aa9": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-24",
-      "endedAt": null
+      "endedAt": "2026-12-24"
     },
     "44848acd19f3": {
       "source": "AppSumo",
@@ -3198,6 +3192,12 @@
       "since": "2026-12-06",
       "endedAt": "2026-12-06"
     },
+    "5b5a9f5bd4aa": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-24",
+      "endedAt": null
+    },
     "5d66f28a59b5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3233,6 +3233,12 @@
       "misses": 2,
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
+    },
+    "63aadf5002df": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-24",
+      "endedAt": null
     },
     "63eec5e817b2": {
       "source": "IT之家",
@@ -3473,12 +3479,6 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
-    },
-    "87b01677e7b2": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-20",
-      "endedAt": "2026-12-20"
     },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
@@ -17152,6 +17152,45 @@
         "verified": false
       },
       "runAt": "2026-12-23T18:44:51.964Z"
+    },
+    {
+      "id": "05a586040657",
+      "at": "2026-12-24",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-24",
+      "runAt": "2026-12-24T04:59:55.203Z",
+      "label": {
+        "title": "Brizy Cloud",
+        "vendor": "Brizy Cloud"
+      }
+    },
+    {
+      "id": "42df4fdc8aa9",
+      "at": "2026-12-24",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-24",
+      "runAt": "2026-12-24T04:59:55.203Z",
+      "label": {
+        "title": "Triplo AI",
+        "vendor": "Triplo AI"
+      }
+    },
+    {
+      "id": "87b01677e7b2",
+      "at": "2026-12-24",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-24T04:59:55.203Z"
     }
   ]
 }
