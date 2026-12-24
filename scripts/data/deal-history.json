@@ -17191,6 +17191,26 @@
       "from": null,
       "to": null,
       "runAt": "2026-12-24T04:59:55.203Z"
+    },
+    {
+      "id": "f925db207f3d",
+      "at": "2026-12-24",
+      "type": "benefit_changed",
+      "field": "discountInfo",
+      "from": "新订阅用户在官方定价页选择年付套餐，结账时输入优惠码 CYBER，首笔账单可享 30% 优惠（Pro 年付标价 $10/月、$120/年，折后首年约 $84）。",
+      "to": "新订阅用户在官方定价页选择年付 Starter / Pro / Business / Max 套餐，结账时输入优惠码 CYBER，首年可享 30% 优惠。",
+      "origin": "observed",
+      "runAt": "2026-12-24T15:13:19.369Z"
+    },
+    {
+      "id": "f925db207f3d",
+      "at": "2026-12-24",
+      "type": "benefit_changed",
+      "field": "priceLine",
+      "from": "Pro 年付 $120/年 → 首年约 $84",
+      "to": null,
+      "origin": "observed",
+      "runAt": "2026-12-24T15:13:19.369Z"
     }
   ]
 }
