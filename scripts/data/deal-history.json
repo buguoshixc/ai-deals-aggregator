@@ -2868,6 +2868,12 @@
       "since": "2026-11-20",
       "endedAt": "2026-11-20"
     },
+    "27558d3945c7": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-25",
+      "endedAt": null
+    },
     "27b4acca203a": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3030,12 +3036,6 @@
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
     },
-    "42df4fdc8aa9": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-24",
-      "endedAt": "2026-12-24"
-    },
     "44848acd19f3": {
       "source": "AppSumo",
       "misses": 2,
@@ -3194,9 +3194,9 @@
     },
     "5b5a9f5bd4aa": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-24",
-      "endedAt": null
+      "endedAt": "2026-12-25"
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3236,9 +3236,9 @@
     },
     "63aadf5002df": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-24",
-      "endedAt": null
+      "endedAt": "2026-12-25"
     },
     "63eec5e817b2": {
       "source": "IT之家",
@@ -3480,6 +3480,18 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "87b01677e7b2": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-25",
+      "endedAt": null
+    },
+    "88b2afba57cf": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-25",
+      "endedAt": null
+    },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3563,6 +3575,12 @@
       "misses": 2,
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
+    },
+    "9501997de47a": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-25",
+      "endedAt": null
     },
     "95c17c6f4b2a": {
       "source": "快科技",
@@ -3797,12 +3815,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "cadd599a921c": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-21",
-      "endedAt": "2026-12-21"
     },
     "cb17bb1508c4": {
       "source": "aitools.fyi",
@@ -17191,6 +17203,84 @@
       "from": null,
       "to": null,
       "runAt": "2026-12-24T04:59:55.203Z"
+    },
+    {
+      "id": "1682db4ea961",
+      "at": "2026-12-25",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $59，原价 $199（省 70%）",
+        "pricingModel": "paid",
+        "priceLine": "$59 终身（原价 $199）",
+        "type": "deal",
+        "category": "视频",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-24T18:22:52.372Z"
+    },
+    {
+      "id": "42df4fdc8aa9",
+      "at": "2026-12-25",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-24T18:22:52.372Z"
+    },
+    {
+      "id": "5b5a9f5bd4aa",
+      "at": "2026-12-25",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-24",
+      "runAt": "2026-12-24T18:22:52.372Z",
+      "label": {
+        "title": "Voizee Licensing",
+        "vendor": "Voizee Licensing"
+      }
+    },
+    {
+      "id": "63aadf5002df",
+      "at": "2026-12-25",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-24",
+      "runAt": "2026-12-24T18:22:52.372Z",
+      "label": {
+        "title": "AutomateNexus CRM",
+        "vendor": "AutomateNexus CRM"
+      }
+    },
+    {
+      "id": "cadd599a921c",
+      "at": "2026-12-25",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-24T18:22:52.372Z"
+    },
+    {
+      "id": "f888e8856509",
+      "at": "2026-12-25",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-24",
+      "to": "2026-12-28",
+      "origin": "observed",
+      "runAt": "2026-12-24T18:22:52.372Z"
     }
   ]
 }
