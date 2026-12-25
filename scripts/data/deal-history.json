@@ -2870,9 +2870,9 @@
     },
     "27558d3945c7": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-25",
-      "endedAt": null
+      "endedAt": "2026-12-25"
     },
     "27b4acca203a": {
       "source": "aitools.fyi",
@@ -3192,12 +3192,6 @@
       "since": "2026-12-06",
       "endedAt": "2026-12-06"
     },
-    "5b5a9f5bd4aa": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-24",
-      "endedAt": "2026-12-25"
-    },
     "5d66f28a59b5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3482,15 +3476,15 @@
     },
     "87b01677e7b2": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-25",
-      "endedAt": null
+      "endedAt": "2026-12-25"
     },
     "88b2afba57cf": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-25",
-      "endedAt": null
+      "endedAt": "2026-12-25"
     },
     "88e36f3c0ff8": {
       "source": "aitools.fyi",
@@ -3578,9 +3572,9 @@
     },
     "9501997de47a": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-25",
-      "endedAt": null
+      "endedAt": "2026-12-25"
     },
     "95c17c6f4b2a": {
       "source": "快科技",
@@ -3743,6 +3737,12 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
+    },
+    "bdca37a90bfd": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-25",
+      "endedAt": null
     },
     "bf08e4fbd5ac": {
       "source": "Futuretools",
@@ -17281,6 +17281,75 @@
       "to": "2026-12-28",
       "origin": "observed",
       "runAt": "2026-12-24T18:22:52.372Z"
+    },
+    {
+      "id": "27558d3945c7",
+      "at": "2026-12-25",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-25",
+      "runAt": "2026-12-25T04:47:55.753Z",
+      "label": {
+        "title": "Plutio",
+        "vendor": "Plutio"
+      }
+    },
+    {
+      "id": "5b5a9f5bd4aa",
+      "at": "2026-12-25",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-25T04:47:55.753Z"
+    },
+    {
+      "id": "87b01677e7b2",
+      "at": "2026-12-25",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-25",
+      "runAt": "2026-12-25T04:47:55.753Z",
+      "label": {
+        "title": "AppMySite",
+        "vendor": "AppMySite"
+      }
+    },
+    {
+      "id": "88b2afba57cf",
+      "at": "2026-12-25",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-25",
+      "runAt": "2026-12-25T04:47:55.753Z",
+      "label": {
+        "title": "OpenMontage",
+        "vendor": "OpenMontage"
+      }
+    },
+    {
+      "id": "9501997de47a",
+      "at": "2026-12-25",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-25",
+      "runAt": "2026-12-25T04:47:55.753Z",
+      "label": {
+        "title": "NoCode-X",
+        "vendor": "NoCode"
+      }
     }
   ]
 }
