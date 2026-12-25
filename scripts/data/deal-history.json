@@ -2712,6 +2712,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "02f22edcabda": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2026-12-26",
+      "endedAt": null
+    },
     "0407e73991c1": {
       "source": "AppSumo",
       "misses": 2,
@@ -3740,9 +3746,9 @@
     },
     "bdca37a90bfd": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-25",
-      "endedAt": null
+      "endedAt": "2026-12-26"
     },
     "bf08e4fbd5ac": {
       "source": "Futuretools",
@@ -3764,9 +3770,9 @@
     },
     "c1c99c7da935": {
       "source": "IT之家",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-22",
-      "endedAt": null
+      "endedAt": "2026-12-26"
     },
     "c21fd9ee54d1": {
       "source": "aitools.fyi",
@@ -17350,6 +17356,73 @@
         "title": "NoCode-X",
         "vendor": "NoCode"
       }
+    },
+    {
+      "id": "80d950c50a9c",
+      "at": "2026-12-26",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "编程开发",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-25T18:24:16.498Z"
+    },
+    {
+      "id": "bdca37a90bfd",
+      "at": "2026-12-26",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-25",
+      "runAt": "2026-12-25T18:24:16.498Z",
+      "label": {
+        "title": "Commentify",
+        "vendor": "Commentify"
+      }
+    },
+    {
+      "id": "c1c99c7da935",
+      "at": "2026-12-26",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-22",
+      "runAt": "2026-12-25T18:24:16.498Z",
+      "label": {
+        "title": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费",
+        "vendor": "DeepSeek"
+      }
+    },
+    {
+      "id": "f8f49fd8e11e",
+      "at": "2026-12-26",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $49，原价 $199（省 75%）",
+        "pricingModel": "paid",
+        "priceLine": "$49 终身（原价 $199）",
+        "type": "deal",
+        "category": "智能体",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-25T18:24:16.498Z"
     }
   ]
 }
