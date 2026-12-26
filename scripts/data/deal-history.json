@@ -3822,6 +3822,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "cadd599a921c": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-26",
+      "endedAt": null
+    },
     "cb17bb1508c4": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -17423,6 +17429,23 @@
         "verified": false
       },
       "runAt": "2026-12-25T18:24:16.498Z"
+    },
+    {
+      "id": "010fda98f5f3",
+      "at": "2026-12-26",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "图像绘画",
+        "region": "global",
+        "source": "Futuretools",
+        "sourceUrl": "https://futuretools.io/tools/ai-color-match",
+        "verified": false
+      },
+      "runAt": "2026-12-26T04:43:30.867Z"
     }
   ]
 }
