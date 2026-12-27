@@ -3648,6 +3648,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "9fdccd9de525": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-27",
+      "endedAt": null
+    },
     "a01ebd902884": {
       "source": "AppSumo",
       "misses": 2,
@@ -3942,12 +3948,6 @@
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
     },
-    "e13cc550e295": {
-      "source": "Futuretools",
-      "misses": 1,
-      "since": "2026-12-27",
-      "endedAt": null
-    },
     "e174981f60ea": {
       "source": "AppSumo",
       "misses": 2,
@@ -4070,9 +4070,9 @@
     },
     "f8f49fd8e11e": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-27",
-      "endedAt": null
+      "endedAt": "2026-12-27"
     },
     "f91e1085801f": {
       "source": "aitools.fyi",
@@ -17485,6 +17485,21 @@
       "label": {
         "title": "BGBye",
         "vendor": "BGBye"
+      }
+    },
+    {
+      "id": "f8f49fd8e11e",
+      "at": "2026-12-27",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-27",
+      "runAt": "2026-12-27T04:29:43.933Z",
+      "label": {
+        "title": "Extra - AI Computer Use Agent",
+        "vendor": "Extra"
       }
     }
   ]
