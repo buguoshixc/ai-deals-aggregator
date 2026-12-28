@@ -3642,12 +3642,6 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
-    "9fdccd9de525": {
-      "source": "Futuretools",
-      "misses": 2,
-      "since": "2026-12-27",
-      "endedAt": "2026-12-28"
-    },
     "a01ebd902884": {
       "source": "AppSumo",
       "misses": 2,
@@ -3806,9 +3800,9 @@
     },
     "c75367f868d1": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-28",
-      "endedAt": null
+      "endedAt": "2026-12-28"
     },
     "c8784a307734": {
       "source": "AppSumo",
@@ -3989,6 +3983,12 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
+    },
+    "e7b9f8740c32": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-28",
+      "endedAt": null
     },
     "e7c571011c53": {
       "source": "AppSumo",
@@ -17555,6 +17555,30 @@
       "label": {
         "title": "Humva",
         "vendor": "Humva"
+      }
+    },
+    {
+      "id": "9fdccd9de525",
+      "at": "2026-12-28",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-28T04:55:12.136Z"
+    },
+    {
+      "id": "c75367f868d1",
+      "at": "2026-12-28",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-28",
+      "runAt": "2026-12-28T04:55:12.136Z",
+      "label": {
+        "title": "Socratic",
+        "vendor": "Socratic"
       }
     }
   ]
