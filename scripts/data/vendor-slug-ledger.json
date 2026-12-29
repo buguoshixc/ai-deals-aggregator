@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T06:01:09.649Z",
+  "generatedAt": "2026-12-29T19:41:20.734Z",
   "_note": "机器账本（collect 侧 scripts/tools/sync-vendor-slug-ledger.js 维护，**禁止手改**）：记录 /vendor/<slug>/ 已发布过的厂商 slug 与首次路由时间。人工要改 slug 时改 scripts/data/vendor-slugs.json（覆盖表），并在 scripts/data/landing-aliases.json 登记旧路由 → 新路由，让本工具迁移账本。构建过程不写这份文件。",
   "vendors": [
     {
@@ -418,6 +418,12 @@
       "status": "active"
     },
     {
+      "vendorName": "Perplexity",
+      "slug": "perplexity",
+      "firstRoutedAt": "2026-12-29T19:41:20.733Z",
+      "status": "active"
+    },
+    {
       "vendorName": "PlugThis AI",
       "slug": "plugthis-ai",
       "firstRoutedAt": "2026-11-25T07:09:35.837Z",
@@ -469,6 +475,12 @@
       "vendorName": "QuQi",
       "slug": "quqi",
       "firstRoutedAt": "2026-12-06T05:57:57.393Z",
+      "status": "active"
+    },
+    {
+      "vendorName": "Raft",
+      "slug": "raft",
+      "firstRoutedAt": "2026-12-29T19:41:20.733Z",
       "status": "active"
     },
     {
@@ -613,6 +625,12 @@
       "vendorName": "Voicina",
       "slug": "voicina",
       "firstRoutedAt": "2026-12-16T20:51:24.586Z",
+      "status": "active"
+    },
+    {
+      "vendorName": "Vois Studio",
+      "slug": "vois-studio",
+      "firstRoutedAt": "2026-12-29T19:41:20.733Z",
       "status": "active"
     },
     {

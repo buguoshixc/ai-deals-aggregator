@@ -2724,6 +2724,12 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-09"
     },
+    "05a586040657": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-30",
+      "endedAt": null
+    },
     "070cad8aa770": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -2753,12 +2759,6 @@
       "misses": 0,
       "since": "2026-12-04",
       "endedAt": "2026-12-04"
-    },
-    "0d58e714f67c": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-29",
-      "endedAt": "2026-12-29"
     },
     "0d9b9646f1a5": {
       "source": "AppSumo",
@@ -2802,6 +2802,12 @@
       "since": "2026-12-07",
       "endedAt": "2026-12-08"
     },
+    "15dc06f8ae14": {
+      "source": "36氪",
+      "misses": 0,
+      "since": "2026-12-30",
+      "endedAt": "2026-12-30"
+    },
     "1688614d6669": {
       "source": "智谱AI活动页",
       "misses": 2,
@@ -2828,9 +2834,9 @@
     },
     "19534c3589ec": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-29",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "1e6664d8fe3a": {
       "source": "快科技",
@@ -2879,6 +2885,12 @@
       "misses": 0,
       "since": "2026-11-20",
       "endedAt": "2026-11-20"
+    },
+    "27464ee85f06": {
+      "source": "快科技",
+      "misses": 1,
+      "since": "2026-12-30",
+      "endedAt": null
     },
     "27558d3945c7": {
       "source": "AppSumo",
@@ -3224,9 +3236,9 @@
     },
     "5c45f40df3ed": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-29",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3372,6 +3384,12 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
+    "72100a42eb69": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-30",
+      "endedAt": null
+    },
     "72410d92e184": {
       "source": "Futuretools",
       "misses": 2,
@@ -3432,6 +3450,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "7e68fde5f5e4": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2026-12-30",
+      "endedAt": null
+    },
     "7f06124571e2": {
       "source": "AppSumo",
       "misses": 2,
@@ -3470,9 +3494,9 @@
     },
     "80d950c50a9c": {
       "source": "IT之家",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-29",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "8327817457bd": {
       "source": "Futuretools",
@@ -3695,12 +3719,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "9e82b6dbb6f0": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-29",
-      "endedAt": null
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -4022,9 +4040,9 @@
     },
     "e13cc550e295": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-29",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "e174981f60ea": {
       "source": "AppSumo",
@@ -4130,9 +4148,9 @@
     },
     "f5473c049248": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-29",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "f68dfc4184bf": {
       "source": "IT之家",
@@ -18154,6 +18172,148 @@
         "title": "FuseBase",
         "vendor": "FuseBase"
       }
+    },
+    {
+      "id": "0d58e714f67c",
+      "at": "2026-12-30",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-29T19:41:03.902Z"
+    },
+    {
+      "id": "15dc06f8ae14",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_overflow",
+      "runAt": "2026-12-29T19:41:03.902Z",
+      "label": {
+        "title": "8点1氪丨追觅俞浩发文感谢刘强东；日本东京房价大幅下跌，跌幅创纪录；字节超23亿元在上海拿地",
+        "vendor": "OpenAI"
+      }
+    },
+    {
+      "id": "19534c3589ec",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-29",
+      "runAt": "2026-12-29T19:41:03.902Z",
+      "label": {
+        "title": "Vois Studio",
+        "vendor": "Vois Studio"
+      }
+    },
+    {
+      "id": "5c45f40df3ed",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-29",
+      "runAt": "2026-12-29T19:41:03.902Z",
+      "label": {
+        "title": "CluGTM (formerly Cleanlist AI)",
+        "vendor": "CluGTM"
+      }
+    },
+    {
+      "id": "7b3c221b7ba7",
+      "at": "2026-12-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "智能体",
+        "region": "cn",
+        "source": "快科技",
+        "sourceUrl": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+        "verified": false
+      },
+      "runAt": "2026-12-29T19:41:03.902Z"
+    },
+    {
+      "id": "80d950c50a9c",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-29",
+      "runAt": "2026-12-29T19:41:03.902Z",
+      "label": {
+        "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+        "vendor": "Perplexity"
+      }
+    },
+    {
+      "id": "8bf0a44a93b7",
+      "at": "2026-12-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "智能体",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-29T19:41:03.902Z"
+    },
+    {
+      "id": "e13cc550e295",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-29",
+      "runAt": "2026-12-29T19:41:03.902Z",
+      "label": {
+        "title": "Selects",
+        "vendor": "Selects"
+      }
+    },
+    {
+      "id": "f5473c049248",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-29",
+      "runAt": "2026-12-29T19:41:03.902Z",
+      "label": {
+        "title": "Motionflare",
+        "vendor": "Motionflare"
+      }
+    },
+    {
+      "id": "f6162b846e0e",
+      "at": "2026-12-30",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-29T19:41:03.902Z"
     }
   ]
 }

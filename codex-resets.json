@@ -5,13 +5,21 @@
     "aggregator": "https://codex-resets.com",
     "account": "https://x.com/thsottiaux"
   },
-  "fetchedAt": "2026-12-29T06:00:53.475Z",
+  "fetchedAt": "2026-12-29T19:41:04.300Z",
   "stats": {
-    "total": 81,
+    "total": 82,
     "avgIntervalDays": 5.8,
-    "lastResetAt": "2026-12-28T00:04:56.000Z"
+    "lastResetAt": "2026-12-29T00:00:00.000Z"
   },
   "events": [
+    {
+      "tweetId": "observed-2137685978311720999",
+      "tweetUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+      "announcedAt": "2026-12-29T00:00:00.000Z",
+      "resetType": "regular",
+      "source": "observed",
+      "text": "Codex usage limits have been reset. Check your limits."
+    },
     {
       "tweetId": "2137338978378641753",
       "tweetUrl": "https://x.com/thsottiaux/status/2137338978378641753",
