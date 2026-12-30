@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T19:41:20.734Z",
+  "generatedAt": "2026-12-30T05:03:50.596Z",
   "_note": "机器账本（collect 侧 scripts/tools/sync-vendor-slug-ledger.js 维护，**禁止手改**）：记录 /vendor/<slug>/ 已发布过的厂商 slug 与首次路由时间。人工要改 slug 时改 scripts/data/vendor-slugs.json（覆盖表），并在 scripts/data/landing-aliases.json 登记旧路由 → 新路由，让本工具迁移账本。构建过程不写这份文件。",
   "vendors": [
     {
@@ -544,6 +544,12 @@
       "status": "active"
     },
     {
+      "vendorName": "ScaliQ",
+      "slug": "scaliq",
+      "firstRoutedAt": "2026-12-30T05:03:50.596Z",
+      "status": "active"
+    },
+    {
       "vendorName": "ScrollHaus",
       "slug": "scrollhaus",
       "firstRoutedAt": "2026-11-20T05:53:03.647Z",
@@ -589,6 +595,12 @@
       "vendorName": "Triplo AI",
       "slug": "triplo-ai",
       "firstRoutedAt": "2026-11-20T19:41:27.970Z",
+      "status": "active"
+    },
+    {
+      "vendorName": "TubeOnAI",
+      "slug": "tubeonai",
+      "firstRoutedAt": "2026-12-30T05:03:50.596Z",
       "status": "active"
     },
     {

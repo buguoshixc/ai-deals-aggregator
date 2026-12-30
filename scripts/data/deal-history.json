@@ -2726,9 +2726,9 @@
     },
     "05a586040657": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-30",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "070cad8aa770": {
       "source": "aitools.fyi",
@@ -2890,7 +2890,7 @@
       "source": "快科技",
       "misses": 1,
       "since": "2026-12-30",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "27558d3945c7": {
       "source": "AppSumo",
@@ -3234,12 +3234,6 @@
       "since": "2026-12-29",
       "endedAt": "2026-12-29"
     },
-    "5c45f40df3ed": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-29",
-      "endedAt": "2026-12-30"
-    },
     "5d66f28a59b5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3386,9 +3380,9 @@
     },
     "72100a42eb69": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-30",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "72410d92e184": {
       "source": "Futuretools",
@@ -3454,7 +3448,7 @@
       "source": "IT之家",
       "misses": 1,
       "since": "2026-12-30",
-      "endedAt": null
+      "endedAt": "2026-12-30"
     },
     "7f06124571e2": {
       "source": "AppSumo",
@@ -3719,6 +3713,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "9e82b6dbb6f0": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-30",
+      "endedAt": null
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -18314,6 +18314,157 @@
       "to": "https://appsumo.com/collections/new/",
       "origin": "observed",
       "runAt": "2026-12-29T19:41:03.902Z"
+    },
+    {
+      "id": "05a586040657",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-30",
+      "runAt": "2026-12-30T05:03:14.268Z",
+      "label": {
+        "title": "Brizy Cloud",
+        "vendor": "Brizy Cloud"
+      }
+    },
+    {
+      "id": "27464ee85f06",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_overflow",
+      "runAt": "2026-12-30T05:03:14.268Z",
+      "label": {
+        "title": "OpenAI急着赚钱了！计划明年出售自研芯片：广告收入目标覆盖免费用户成本",
+        "vendor": "OpenAI"
+      }
+    },
+    {
+      "id": "476651d78c2d",
+      "at": "2026-12-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "36氪",
+        "sourceUrl": "https://www.36kr.com/feed",
+        "verified": false
+      },
+      "runAt": "2026-12-30T05:03:14.268Z"
+    },
+    {
+      "id": "4d6affa78a34",
+      "at": "2026-12-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $69，原价 $299（省 77%）",
+        "pricingModel": "paid",
+        "priceLine": "$69 终身（原价 $299）",
+        "type": "deal",
+        "category": "办公效率",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-30T05:03:14.268Z"
+    },
+    {
+      "id": "5c45f40df3ed",
+      "at": "2026-12-30",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-30T05:03:14.268Z"
+    },
+    {
+      "id": "72100a42eb69",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-30",
+      "runAt": "2026-12-30T05:03:14.268Z",
+      "label": {
+        "title": "Hedy AI",
+        "vendor": "Hedy AI"
+      }
+    },
+    {
+      "id": "796d7352dd07",
+      "at": "2026-12-30",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-30T05:03:14.268Z"
+    },
+    {
+      "id": "7e68fde5f5e4",
+      "at": "2026-12-30",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_overflow",
+      "runAt": "2026-12-30T05:03:14.268Z",
+      "label": {
+        "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+        "vendor": "OpenAI"
+      }
+    },
+    {
+      "id": "a0c6faf7f6e7",
+      "at": "2026-12-30",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-30T05:03:14.268Z"
+    },
+    {
+      "id": "aaed2d74717a",
+      "at": "2026-12-30",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "其他",
+        "region": "cn",
+        "source": "爱范儿",
+        "sourceUrl": "https://www.ifanr.com/feed",
+        "verified": false
+      },
+      "runAt": "2026-12-30T05:03:14.268Z"
+    },
+    {
+      "id": "f6162b846e0e",
+      "at": "2026-12-30",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-30T05:03:14.268Z"
     }
   ]
 }
