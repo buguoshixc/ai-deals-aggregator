@@ -3132,6 +3132,12 @@
       "since": "2026-12-10",
       "endedAt": "2026-12-11"
     },
+    "4d6affa78a34": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-31",
+      "endedAt": null
+    },
     "4de51b8410b0": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3714,12 +3720,6 @@
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
     },
-    "9e82b6dbb6f0": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2026-12-30",
-      "endedAt": null
-    },
     "a01ebd902884": {
       "source": "AppSumo",
       "misses": 2,
@@ -3875,12 +3875,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "c61916544faf": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-29",
-      "endedAt": "2026-12-29"
     },
     "c65b5fa37a6a": {
       "source": "AppSumo",
@@ -4139,6 +4133,12 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
+    },
+    "f1323ce17329": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-31",
+      "endedAt": null
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -18465,6 +18465,55 @@
       "to": "https://appsumo.com/collections/ending-soon/",
       "origin": "observed",
       "runAt": "2026-12-30T05:03:14.268Z"
+    },
+    {
+      "id": "796d7352dd07",
+      "at": "2026-12-31",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-30T19:07:13.547Z"
+    },
+    {
+      "id": "7b9e80d90afc",
+      "at": "2026-12-31",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-30",
+      "to": "2027-01-02",
+      "origin": "observed",
+      "runAt": "2026-12-30T19:07:13.547Z"
+    },
+    {
+      "id": "a0c6faf7f6e7",
+      "at": "2026-12-31",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-30T19:07:13.547Z"
+    },
+    {
+      "id": "bc2a1c40c0ac",
+      "at": "2026-12-31",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-30T19:07:13.547Z"
+    },
+    {
+      "id": "c61916544faf",
+      "at": "2026-12-31",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-30T19:07:13.547Z"
     }
   ]
 }
