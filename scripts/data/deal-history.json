@@ -2880,6 +2880,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-15"
     },
+    "265f61f05f4d": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2027-01-01",
+      "endedAt": null
+    },
     "26a04b07193d": {
       "source": "钛媒体",
       "misses": 0,
@@ -2990,9 +2996,9 @@
     },
     "39d2832e3c8f": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-31",
-      "endedAt": null
+      "endedAt": "2027-01-01"
     },
     "3b1c81a93452": {
       "source": "AppSumo",
@@ -3330,6 +3336,12 @@
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
     },
+    "698be3290114": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-01",
+      "endedAt": null
+    },
     "69a0d047e3f9": {
       "source": "Futuretools",
       "misses": 2,
@@ -3449,6 +3461,12 @@
       "misses": 2,
       "since": "2026-12-07",
       "endedAt": "2026-12-08"
+    },
+    "7b3c221b7ba7": {
+      "source": "快科技",
+      "misses": 0,
+      "since": "2027-01-01",
+      "endedAt": "2027-01-01"
     },
     "7d8921eb5c47": {
       "source": "aitools.fyi",
@@ -3580,7 +3598,7 @@
       "source": "IT之家",
       "misses": 1,
       "since": "2026-12-31",
-      "endedAt": null
+      "endedAt": "2027-01-01"
     },
     "8c2a12fcf560": {
       "source": "aitools.fyi",
@@ -3702,6 +3720,12 @@
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
     },
+    "9b1c89d641ae": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-01",
+      "endedAt": null
+    },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3728,9 +3752,9 @@
     },
     "9e82b6dbb6f0": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-31",
-      "endedAt": null
+      "endedAt": "2027-01-01"
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -3815,6 +3839,12 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
+    },
+    "b63e21241678": {
+      "source": "OpenRouter",
+      "misses": 1,
+      "since": "2027-01-01",
+      "endedAt": null
     },
     "b9120287876e": {
       "source": "快科技",
@@ -4031,6 +4061,12 @@
       "misses": 2,
       "since": "2026-12-21",
       "endedAt": "2026-12-22"
+    },
+    "deb7c8e2557d": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2027-01-01",
+      "endedAt": null
     },
     "dfa07fdc244d": {
       "source": "AppSumo",
@@ -18619,6 +18655,138 @@
         "title": "NotiQ",
         "vendor": "NotiQ"
       }
+    },
+    {
+      "id": "39d2832e3c8f",
+      "at": "2027-01-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-31",
+      "runAt": "2026-12-31T19:35:21.881Z",
+      "label": {
+        "title": "Unboring.ai",
+        "vendor": "Unboring.ai"
+      }
+    },
+    {
+      "id": "56f2a17bd0d4",
+      "at": "2027-01-01",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "discountInfo": "AppSumo 终身授权限时折扣：现价 $29，原价 $112（省 74%）",
+        "pricingModel": "paid",
+        "priceLine": "$29 终身（原价 $112）",
+        "type": "deal",
+        "category": "视频",
+        "region": "global",
+        "source": "AppSumo",
+        "sourceUrl": "https://appsumo.com/collections/new/",
+        "verified": false
+      },
+      "runAt": "2026-12-31T19:35:21.881Z"
+    },
+    {
+      "id": "7179ba3f9e73",
+      "at": "2027-01-01",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "图像绘画",
+        "region": "global",
+        "source": "Futuretools",
+        "sourceUrl": "https://futuretools.io/tools/photext-3a251248",
+        "verified": false
+      },
+      "runAt": "2026-12-31T19:35:21.881Z"
+    },
+    {
+      "id": "7b3c221b7ba7",
+      "at": "2027-01-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_overflow",
+      "runAt": "2026-12-31T19:35:21.881Z",
+      "label": {
+        "title": "腾讯个人AI助手“小元”上架App Store：能点外卖、叫车、订餐厅",
+        "vendor": "腾讯元宝"
+      }
+    },
+    {
+      "id": "8bf0a44a93b7",
+      "at": "2027-01-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "pruned_overflow",
+      "runAt": "2026-12-31T19:35:21.881Z",
+      "label": {
+        "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+        "vendor": "腾讯元宝"
+      }
+    },
+    {
+      "id": "9e82b6dbb6f0",
+      "at": "2027-01-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-31",
+      "runAt": "2026-12-31T19:35:21.881Z",
+      "label": {
+        "title": "Stride",
+        "vendor": "Stride"
+      }
+    },
+    {
+      "id": "a0c6faf7f6e7",
+      "at": "2027-01-01",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/new/",
+      "to": "https://appsumo.com/collections/ending-soon/",
+      "origin": "observed",
+      "runAt": "2026-12-31T19:35:21.881Z"
+    },
+    {
+      "id": "ede73aa7a497",
+      "at": "2027-01-01",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "API服务",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-31T19:35:21.881Z"
+    },
+    {
+      "id": "f6162b846e0e",
+      "at": "2027-01-01",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-31T19:35:21.881Z"
     }
   ]
 }

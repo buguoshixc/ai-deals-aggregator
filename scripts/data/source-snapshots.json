@@ -1,13 +1,120 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:08:54.029Z",
+  "updatedAt": "2026-12-31T19:35:21.897Z",
   "note": "每个来源保留两代页面结构摘要（不含页面正文）。用于 AI 诊断与人工排查；`npm run selftest:ai` 守着体积上限。",
   "sources": [
     {
       "source": "aitools",
       "name": "aitools.fyi",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
       "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "v": 1,
+            "url": "https://aitools.fyi/",
+            "capturedAt": "2026-12-31T19:34:20.668Z",
+            "httpStatus": 200,
+            "bytes": 443031,
+            "htmlSha256": "58458bd0d9044999",
+            "titleSha256": "2e672bf8da775099",
+            "markers": {
+              "login": false,
+              "captcha": false,
+              "cloudflare": false,
+              "errorPage": false,
+              "consentOnly": false,
+              "spaShell": false,
+              "noDataTable": true
+            },
+            "counts": {
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 110,
+              "listItem": 19,
+              "heading": 17,
+              "heading1": 1,
+              "link": 115,
+              "form": 1,
+              "input": 1,
+              "script": 32,
+              "div": 182
+            },
+            "shape": {
+              "hasDataTable": false,
+              "hasCards": true,
+              "scriptToTextRatio": 87.06
+            },
+            "textLength": 3222,
+            "textSha256": "e7fd84c8f3744f87",
+            "keywordHits": {
+              "tool": 1,
+              "free": 10,
+              "discount": 0
+            },
+            "selectorHits": {
+              "script#__NEXT_DATA__[type=\"application/json\"]": 0,
+              "a[href*=\"/tool/\"]": 0
+            },
+            "regexHits": {
+              "next-data": 0
+            },
+            "topClasses": [
+              {
+                "name": "flex",
+                "count": 121
+              },
+              {
+                "name": "focus-visible:outline-none",
+                "count": 104
+              },
+              {
+                "name": "duration-200",
+                "count": 91
+              },
+              {
+                "name": "focus-visible:ring-2",
+                "count": 88
+              },
+              {
+                "name": "items-center",
+                "count": 88
+              },
+              {
+                "name": "focus-visible:ring-primary/40",
+                "count": 86
+              },
+              {
+                "name": "rounded-md",
+                "count": 84
+              },
+              {
+                "name": "absolute",
+                "count": 80
+              },
+              {
+                "name": "font-semibold",
+                "count": 75
+              },
+              {
+                "name": "shrink-0",
+                "count": 75
+              },
+              {
+                "name": "py-0.5",
+                "count": 74
+              },
+              {
+                "name": "focus-visible:ring-offset-2",
+                "count": 73
+              }
+            ]
+          }
+        ]
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -113,19 +220,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
-        "itemCount": 1,
+      }
+    },
+    {
+      "source": "appsumo",
+      "name": "AppSumo",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
+        "itemCount": 2,
         "items": [
           {
             "v": 1,
-            "url": "https://aitools.fyi/",
-            "capturedAt": "2026-12-30T19:06:36.765Z",
+            "url": "https://appsumo.com/collections/new/",
+            "capturedAt": "2026-12-31T19:34:06.520Z",
             "httpStatus": 200,
-            "bytes": 442898,
-            "htmlSha256": "1d159dc4bf4882c0",
-            "titleSha256": "2e672bf8da775099",
+            "bytes": 670769,
+            "htmlSha256": "8d86640c2f9c9a25",
+            "titleSha256": "a8f0130d7543b187",
             "markers": {
               "login": false,
               "captcha": false,
@@ -139,94 +251,192 @@
               "table": 0,
               "tr": 0,
               "td": 0,
-              "card": 110,
-              "listItem": 19,
-              "heading": 17,
+              "card": 20,
+              "listItem": 46,
+              "heading": 1,
               "heading1": 1,
-              "link": 115,
-              "form": 1,
-              "input": 1,
-              "script": 32,
-              "div": 182
+              "link": 155,
+              "form": 0,
+              "input": 2,
+              "script": 48,
+              "div": 607
             },
             "shape": {
               "hasDataTable": false,
               "hasCards": true,
-              "scriptToTextRatio": 87.01
+              "scriptToTextRatio": 58.05
             },
-            "textLength": 3222,
-            "textSha256": "e7fd84c8f3744f87",
+            "textLength": 4764,
+            "textSha256": "554009a53284ae5f",
             "keywordHits": {
-              "tool": 1,
-              "free": 10,
-              "discount": 0
+              "Lifetime Deal": 0,
+              "AppSumo": 6,
+              "ending-soon": 0
             },
             "selectorHits": {
-              "script#__NEXT_DATA__[type=\"application/json\"]": 0,
-              "a[href*=\"/tool/\"]": 0
+              "script#__NEXT_DATA__[type=\"application/json\"]": 1,
+              "a[href^=\"/products/\"]": 80
             },
             "regexHits": {
-              "next-data": 0
+              "next-data": 1,
+              "product-link": 100
             },
             "topClasses": [
               {
                 "name": "flex",
-                "count": 121
+                "count": 248
               },
               {
-                "name": "focus-visible:outline-none",
-                "count": 104
-              },
-              {
-                "name": "duration-200",
-                "count": 91
-              },
-              {
-                "name": "focus-visible:ring-2",
-                "count": 88
+                "name": "h-full",
+                "count": 231
               },
               {
                 "name": "items-center",
-                "count": 88
+                "count": 215
               },
               {
-                "name": "focus-visible:ring-primary/40",
-                "count": 86
+                "name": "w-full",
+                "count": 184
               },
               {
-                "name": "rounded-md",
-                "count": 84
+                "name": "relative",
+                "count": 168
               },
               {
                 "name": "absolute",
+                "count": 127
+              },
+              {
+                "name": "z-2",
+                "count": 126
+              },
+              {
+                "name": "text-sm",
+                "count": 110
+              },
+              {
+                "name": "left-0",
+                "count": 87
+              },
+              {
+                "name": "contents",
+                "count": 81
+              },
+              {
+                "name": "whitespace-nowrap",
+                "count": 81
+              },
+              {
+                "name": "overflow-hidden",
+                "count": 77
+              }
+            ]
+          },
+          {
+            "v": 1,
+            "url": "https://appsumo.com/collections/ending-soon/",
+            "capturedAt": "2026-12-31T19:34:07.501Z",
+            "httpStatus": 200,
+            "bytes": 692108,
+            "htmlSha256": "1278d0e6c2c4a23a",
+            "titleSha256": "8c36f7591fa97f3b",
+            "markers": {
+              "login": false,
+              "captcha": false,
+              "cloudflare": false,
+              "errorPage": false,
+              "consentOnly": false,
+              "spaShell": false,
+              "noDataTable": true
+            },
+            "counts": {
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 20,
+              "listItem": 46,
+              "heading": 1,
+              "heading1": 1,
+              "link": 155,
+              "form": 0,
+              "input": 2,
+              "script": 48,
+              "div": 614
+            },
+            "shape": {
+              "hasDataTable": false,
+              "hasCards": true,
+              "scriptToTextRatio": 56.64
+            },
+            "textLength": 4963,
+            "textSha256": "20e413b2e39a4e45",
+            "keywordHits": {
+              "Lifetime Deal": 0,
+              "AppSumo": 6,
+              "ending-soon": 0
+            },
+            "selectorHits": {
+              "script#__NEXT_DATA__[type=\"application/json\"]": 1,
+              "a[href^=\"/products/\"]": 80
+            },
+            "regexHits": {
+              "next-data": 1,
+              "product-link": 100
+            },
+            "topClasses": [
+              {
+                "name": "flex",
+                "count": 254
+              },
+              {
+                "name": "h-full",
+                "count": 240
+              },
+              {
+                "name": "items-center",
+                "count": 222
+              },
+              {
+                "name": "w-full",
+                "count": 190
+              },
+              {
+                "name": "relative",
+                "count": 168
+              },
+              {
+                "name": "z-2",
+                "count": 139
+              },
+              {
+                "name": "absolute",
+                "count": 131
+              },
+              {
+                "name": "text-sm",
+                "count": 107
+              },
+              {
+                "name": "left-0",
+                "count": 91
+              },
+              {
+                "name": "whitespace-nowrap",
+                "count": 84
+              },
+              {
+                "name": "contents",
+                "count": 81
+              },
+              {
+                "name": "overflow-hidden",
                 "count": 80
-              },
-              {
-                "name": "font-semibold",
-                "count": 75
-              },
-              {
-                "name": "shrink-0",
-                "count": 75
-              },
-              {
-                "name": "py-0.5",
-                "count": 74
-              },
-              {
-                "name": "focus-visible:ring-offset-2",
-                "count": 73
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "appsumo",
-      "name": "AppSumo",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 2,
         "items": [
@@ -435,223 +645,123 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
-        "itemCount": 2,
-        "items": [
-          {
-            "v": 1,
-            "url": "https://appsumo.com/collections/new/",
-            "capturedAt": "2026-12-30T19:06:21.287Z",
-            "httpStatus": 200,
-            "bytes": 672429,
-            "htmlSha256": "4683cfcbd88c4283",
-            "titleSha256": "a8f0130d7543b187",
-            "markers": {
-              "login": false,
-              "captcha": false,
-              "cloudflare": false,
-              "errorPage": false,
-              "consentOnly": false,
-              "spaShell": false,
-              "noDataTable": true
-            },
-            "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 20,
-              "listItem": 46,
-              "heading": 1,
-              "heading1": 1,
-              "link": 155,
-              "form": 0,
-              "input": 2,
-              "script": 48,
-              "div": 611
-            },
-            "shape": {
-              "hasDataTable": false,
-              "hasCards": true,
-              "scriptToTextRatio": 59.71
-            },
-            "textLength": 4650,
-            "textSha256": "8e647821c7e59c45",
-            "keywordHits": {
-              "Lifetime Deal": 0,
-              "AppSumo": 6,
-              "ending-soon": 0
-            },
-            "selectorHits": {
-              "script#__NEXT_DATA__[type=\"application/json\"]": 1,
-              "a[href^=\"/products/\"]": 80
-            },
-            "regexHits": {
-              "next-data": 1,
-              "product-link": 100
-            },
-            "topClasses": [
-              {
-                "name": "flex",
-                "count": 254
-              },
-              {
-                "name": "h-full",
-                "count": 240
-              },
-              {
-                "name": "items-center",
-                "count": 219
-              },
-              {
-                "name": "w-full",
-                "count": 190
-              },
-              {
-                "name": "relative",
-                "count": 168
-              },
-              {
-                "name": "absolute",
-                "count": 128
-              },
-              {
-                "name": "z-2",
-                "count": 127
-              },
-              {
-                "name": "text-sm",
-                "count": 109
-              },
-              {
-                "name": "left-0",
-                "count": 88
-              },
-              {
-                "name": "whitespace-nowrap",
-                "count": 84
-              },
-              {
-                "name": "contents",
-                "count": 81
-              },
-              {
-                "name": "overflow-hidden",
-                "count": 80
-              }
-            ]
-          },
-          {
-            "v": 1,
-            "url": "https://appsumo.com/collections/ending-soon/",
-            "capturedAt": "2026-12-30T19:06:22.131Z",
-            "httpStatus": 200,
-            "bytes": 692191,
-            "htmlSha256": "606ae15f2d7e4ab6",
-            "titleSha256": "8c36f7591fa97f3b",
-            "markers": {
-              "login": false,
-              "captcha": false,
-              "cloudflare": false,
-              "errorPage": false,
-              "consentOnly": false,
-              "spaShell": false,
-              "noDataTable": true
-            },
-            "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 20,
-              "listItem": 46,
-              "heading": 1,
-              "heading1": 1,
-              "link": 155,
-              "form": 0,
-              "input": 2,
-              "script": 48,
-              "div": 614
-            },
-            "shape": {
-              "hasDataTable": false,
-              "hasCards": true,
-              "scriptToTextRatio": 56.6
-            },
-            "textLength": 4966,
-            "textSha256": "825f0bbb7ad41363",
-            "keywordHits": {
-              "Lifetime Deal": 0,
-              "AppSumo": 6,
-              "ending-soon": 0
-            },
-            "selectorHits": {
-              "script#__NEXT_DATA__[type=\"application/json\"]": 1,
-              "a[href^=\"/products/\"]": 80
-            },
-            "regexHits": {
-              "next-data": 1,
-              "product-link": 100
-            },
-            "topClasses": [
-              {
-                "name": "flex",
-                "count": 254
-              },
-              {
-                "name": "h-full",
-                "count": 240
-              },
-              {
-                "name": "items-center",
-                "count": 222
-              },
-              {
-                "name": "w-full",
-                "count": 190
-              },
-              {
-                "name": "relative",
-                "count": 168
-              },
-              {
-                "name": "z-2",
-                "count": 139
-              },
-              {
-                "name": "absolute",
-                "count": 131
-              },
-              {
-                "name": "text-sm",
-                "count": 107
-              },
-              {
-                "name": "left-0",
-                "count": 91
-              },
-              {
-                "name": "whitespace-nowrap",
-                "count": 84
-              },
-              {
-                "name": "contents",
-                "count": 81
-              },
-              {
-                "name": "overflow-hidden",
-                "count": 80
-              }
-            ]
-          }
-        ]
       }
     },
     {
       "source": "cn_aliyun",
       "name": "阿里云百炼",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
       "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "v": 1,
+            "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+            "capturedAt": "2026-12-31T19:34:05.255Z",
+            "httpStatus": 200,
+            "bytes": 72414,
+            "htmlSha256": "e2422b2b82846846",
+            "titleSha256": "645631f20b7050a3",
+            "markers": {
+              "login": false,
+              "captcha": false,
+              "cloudflare": false,
+              "errorPage": false,
+              "consentOnly": false,
+              "spaShell": false,
+              "noDataTable": true
+            },
+            "counts": {
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 0,
+              "listItem": 40,
+              "heading": 36,
+              "heading1": 1,
+              "link": 135,
+              "form": 0,
+              "input": 2,
+              "script": 23,
+              "div": 87
+            },
+            "shape": {
+              "hasDataTable": false,
+              "hasCards": false,
+              "scriptToTextRatio": 3.13
+            },
+            "textLength": 6810,
+            "textSha256": "59e2e8cb1d177ff1",
+            "keywordHits": {
+              "免费额度": 90,
+              "新用户": 0,
+              "有效期": 10,
+              "模型": 107
+            },
+            "selectorHits": {
+              "table": 0,
+              "table tr": 0,
+              "table td": 0,
+              "body": 1
+            },
+            "regexHits": {
+              "free-quota": 280
+            },
+            "topClasses": [
+              {
+                "name": "help-letter-space",
+                "count": 48
+              },
+              {
+                "name": "_2cdcedb5935313401458d214540870bc_menu",
+                "count": 9
+              },
+              {
+                "name": "iconfont",
+                "count": 9
+              },
+              {
+                "name": "help-iconfont",
+                "count": 8
+              },
+              {
+                "name": "_174801eef2caf75aeaee91c72b19c09a_item",
+                "count": 7
+              },
+              {
+                "name": "icon-close-arrow",
+                "count": 7
+              },
+              {
+                "name": "Menu--level1--UN3zYr3",
+                "count": 7
+              },
+              {
+                "name": "Menu--menuItemText--a6B4ZGH",
+                "count": 7
+              },
+              {
+                "name": "BreadCrumb--arrow--FD7AzzB",
+                "count": 4
+              },
+              {
+                "name": "ee52067fb65534cb06d3b35f654f5441_icon",
+                "count": 4
+              },
+              {
+                "name": "help-icon-right-arrow",
+                "count": 4
+              },
+              {
+                "name": "_18a32969382a277c44015217fbc5cb5a_box",
+                "count": 3
+              }
+            ]
+          }
+        ]
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -760,19 +870,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "cn_qianfan",
+      "name": "百度千帆",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
-            "capturedAt": "2026-12-30T19:06:19.144Z",
+            "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+            "capturedAt": "2026-12-31T19:34:03.165Z",
             "httpStatus": 200,
-            "bytes": 72372,
-            "htmlSha256": "bab75e7dfdf68286",
-            "titleSha256": "645631f20b7050a3",
+            "bytes": 275704,
+            "htmlSha256": "f222084358e2e9de",
+            "titleSha256": "b6d7bbe6c415ad35",
             "markers": {
               "login": false,
               "captcha": false,
@@ -780,103 +895,98 @@
               "errorPage": false,
               "consentOnly": false,
               "spaShell": false,
-              "noDataTable": true
+              "noDataTable": false
             },
             "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
+              "table": 1,
+              "tr": 18,
+              "td": 68,
               "card": 0,
-              "listItem": 40,
-              "heading": 36,
-              "heading1": 1,
-              "link": 135,
+              "listItem": 1416,
+              "heading": 33,
+              "heading1": 2,
+              "link": 1152,
               "form": 0,
-              "input": 2,
-              "script": 23,
-              "div": 87
+              "input": 3,
+              "script": 9,
+              "div": 47
             },
             "shape": {
-              "hasDataTable": false,
+              "hasDataTable": true,
               "hasCards": false,
-              "scriptToTextRatio": 3.12
+              "scriptToTextRatio": 0.07
             },
-            "textLength": 6810,
-            "textSha256": "59e2e8cb1d177ff1",
+            "textLength": 12681,
+            "textSha256": "3d85d02c6505ef7a",
             "keywordHits": {
-              "免费额度": 90,
-              "新用户": 0,
-              "有效期": 10,
-              "模型": 107
+              "免费": 2,
+              "赠送": 1,
+              "Tokens": 1,
+              "有效期": 0,
+              "新用户": 3
             },
             "selectorHits": {
-              "table": 0,
-              "table tr": 0,
-              "table td": 0,
-              "body": 1
+              "table": 1,
+              "table tr": 18,
+              "table td": 68
             },
             "regexHits": {
-              "free-quota": 280
+              "token-grant": 6
             },
             "topClasses": [
               {
-                "name": "help-letter-space",
-                "count": 48
+                "name": "menu-item",
+                "count": 950
               },
               {
-                "name": "_2cdcedb5935313401458d214540870bc_menu",
-                "count": 9
+                "name": "level-3",
+                "count": 538
               },
               {
-                "name": "iconfont",
-                "count": 9
+                "name": "level-2",
+                "count": 252
               },
               {
-                "name": "help-iconfont",
-                "count": 8
+                "name": "submenu",
+                "count": 250
               },
               {
-                "name": "_174801eef2caf75aeaee91c72b19c09a_item",
-                "count": 7
+                "name": "submenu__items",
+                "count": 250
               },
               {
-                "name": "icon-close-arrow",
-                "count": 7
+                "name": "submenu__title",
+                "count": 250
               },
               {
-                "name": "Menu--level1--UN3zYr3",
-                "count": 7
+                "name": "level-4",
+                "count": 226
               },
               {
-                "name": "Menu--menuItemText--a6B4ZGH",
-                "count": 7
+                "name": "level-5",
+                "count": 80
               },
               {
-                "name": "BreadCrumb--arrow--FD7AzzB",
-                "count": 4
+                "name": "level-1",
+                "count": 72
               },
               {
-                "name": "ee52067fb65534cb06d3b35f654f5441_icon",
-                "count": 4
+                "name": "level-6",
+                "count": 20
               },
               {
-                "name": "help-icon-right-arrow",
-                "count": 4
+                "name": "level-0",
+                "count": 10
               },
               {
-                "name": "_18a32969382a277c44015217fbc5cb5a_box",
-                "count": 3
+                "name": "breadcrumb__item",
+                "count": 5
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "cn_qianfan",
-      "name": "百度千帆",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -985,19 +1095,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "cn_volc_ark",
+      "name": "火山方舟",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
-            "capturedAt": "2026-12-30T19:06:16.943Z",
-            "httpStatus": 200,
-            "bytes": 275704,
-            "htmlSha256": "f222084358e2e9de",
-            "titleSha256": "b6d7bbe6c415ad35",
+            "url": "https://www.volcengine.com/product/ark",
+            "capturedAt": "2026-12-31T19:35:20.883Z",
+            "httpStatus": null,
+            "bytes": 488251,
+            "htmlSha256": "6018c3f2a9466a8d",
+            "titleSha256": "e08d1beecacc59dd",
             "markers": {
               "login": false,
               "captcha": false,
@@ -1005,103 +1120,97 @@
               "errorPage": false,
               "consentOnly": false,
               "spaShell": false,
-              "noDataTable": false
+              "noDataTable": true
             },
             "counts": {
-              "table": 1,
-              "tr": 18,
-              "td": 68,
-              "card": 0,
-              "listItem": 1416,
-              "heading": 33,
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 444,
+              "listItem": 5,
+              "heading": 35,
               "heading1": 2,
-              "link": 1152,
+              "link": 122,
               "form": 0,
-              "input": 3,
-              "script": 9,
-              "div": 47
+              "input": 0,
+              "script": 46,
+              "div": 1713
             },
             "shape": {
-              "hasDataTable": true,
-              "hasCards": false,
-              "scriptToTextRatio": 0.07
+              "hasDataTable": false,
+              "hasCards": true,
+              "scriptToTextRatio": 20.78
             },
-            "textLength": 12681,
-            "textSha256": "3d85d02c6505ef7a",
+            "textLength": 8400,
+            "textSha256": "7f6de54722b99c1b",
             "keywordHits": {
-              "免费": 2,
-              "赠送": 1,
-              "Tokens": 1,
-              "有效期": 0,
-              "新用户": 3
+              "免费": 7,
+              "额度": 2,
+              "Token": 9,
+              "活动": 7
             },
             "selectorHits": {
-              "table": 1,
-              "table tr": 18,
-              "table td": 68
+              "table": 0,
+              "table tr": 0,
+              "div": 1713
             },
             "regexHits": {
-              "token-grant": 6
+              "free-word": 20
             },
             "topClasses": [
               {
-                "name": "menu-item",
-                "count": 950
+                "name": "item_60d3d",
+                "count": 340
               },
               {
-                "name": "level-3",
-                "count": 538
+                "name": "card_60d3d",
+                "count": 148
               },
               {
-                "name": "level-2",
-                "count": 252
+                "name": "card-content_60d3d",
+                "count": 148
               },
               {
-                "name": "submenu",
-                "count": 250
+                "name": "card-content-inner_60d3d",
+                "count": 148
               },
               {
-                "name": "submenu__items",
-                "count": 250
+                "name": "sc-fAUdSK",
+                "count": 148
               },
               {
-                "name": "submenu__title",
-                "count": 250
+                "name": "size-all_60d3d",
+                "count": 148
               },
               {
-                "name": "level-4",
-                "count": 226
+                "name": "title_60d3d",
+                "count": 148
               },
               {
-                "name": "level-5",
-                "count": 80
+                "name": "description_60d3d",
+                "count": 120
               },
               {
-                "name": "level-1",
-                "count": 72
+                "name": "description-wrap_60d3d",
+                "count": 120
               },
               {
-                "name": "level-6",
-                "count": 20
+                "name": "sc-egkSDF",
+                "count": 120
               },
               {
-                "name": "level-0",
-                "count": 10
+                "name": "eNwAmx",
+                "count": 104
               },
               {
-                "name": "breadcrumb__item",
-                "count": 5
+                "name": "hTaAzU",
+                "count": 96
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "cn_volc_ark",
-      "name": "火山方舟",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -1209,19 +1318,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "cn_zhipu",
+      "name": "智谱AI",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://www.volcengine.com/product/ark",
-            "capturedAt": "2026-12-30T19:07:13.061Z",
-            "httpStatus": null,
-            "bytes": 504502,
-            "htmlSha256": "1eea41cfcb39b942",
-            "titleSha256": "e08d1beecacc59dd",
+            "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+            "capturedAt": "2026-12-31T19:34:05.663Z",
+            "httpStatus": 200,
+            "bytes": 231409,
+            "htmlSha256": "bc36e98092ca7e9d",
+            "titleSha256": "1eb5be638a21ce44",
             "markers": {
               "login": false,
               "captcha": false,
@@ -1229,102 +1343,96 @@
               "errorPage": false,
               "consentOnly": false,
               "spaShell": false,
-              "noDataTable": true
+              "noDataTable": false
             },
             "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 444,
-              "listItem": 5,
-              "heading": 35,
-              "heading1": 2,
-              "link": 197,
+              "table": 6,
+              "tr": 49,
+              "td": 164,
+              "card": 3,
+              "listItem": 38,
+              "heading": 17,
+              "heading1": 1,
+              "link": 95,
               "form": 0,
               "input": 0,
-              "script": 49,
-              "div": 1838
+              "script": 19,
+              "div": 180
             },
             "shape": {
-              "hasDataTable": false,
+              "hasDataTable": true,
               "hasCards": true,
-              "scriptToTextRatio": 18.28
+              "scriptToTextRatio": 0.33
             },
-            "textLength": 9518,
-            "textSha256": "2edd76e5d1d00675",
+            "textLength": 62680,
+            "textSha256": "9038a1530bdb2290",
             "keywordHits": {
               "免费": 7,
-              "额度": 2,
-              "Token": 9,
-              "活动": 7
+              "模型": 67,
+              "额度": 0
             },
             "selectorHits": {
-              "table": 0,
-              "table tr": 0,
-              "div": 1838
+              "table": 6,
+              "table tr": 49,
+              "table td": 164
             },
             "regexHits": {
-              "free-word": 20
+              "free-word": 14
             },
             "topClasses": [
               {
-                "name": "item_60d3d",
-                "count": 340
+                "name": "flex",
+                "count": 161
               },
               {
-                "name": "card_60d3d",
-                "count": 148
+                "name": "min-w-0",
+                "count": 111
               },
               {
-                "name": "card-content_60d3d",
-                "count": 148
+                "name": "items-center",
+                "count": 79
               },
               {
-                "name": "card-content-inner_60d3d",
-                "count": 148
+                "name": "w-full",
+                "count": 61
               },
               {
-                "name": "sc-fAUdSK",
-                "count": 148
+                "name": "break-words",
+                "count": 60
               },
               {
-                "name": "size-all_60d3d",
-                "count": 148
+                "name": "flex-1",
+                "count": 59
               },
               {
-                "name": "title_60d3d",
-                "count": 148
+                "name": "items-start",
+                "count": 57
               },
               {
-                "name": "description_60d3d",
-                "count": 120
+                "name": "relative",
+                "count": 55
               },
               {
-                "name": "description-wrap_60d3d",
-                "count": 120
+                "name": "hyphens-auto",
+                "count": 53
               },
               {
-                "name": "sc-egkSDF",
-                "count": 120
+                "name": "dark:text-gray-400",
+                "count": 51
               },
               {
-                "name": "eNwAmx",
-                "count": 104
+                "name": "group",
+                "count": 49
               },
               {
-                "name": "hTaAzU",
-                "count": 96
+                "name": "link",
+                "count": 48
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "cn_zhipu",
-      "name": "智谱AI",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -1431,19 +1539,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "cn_zhipu_pricing",
+      "name": "智谱AI活动页",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
-            "capturedAt": "2026-12-30T19:06:20.170Z",
-            "httpStatus": 200,
-            "bytes": 231409,
-            "htmlSha256": "846984a8461e8c9e",
-            "titleSha256": "1eb5be638a21ce44",
+            "url": "https://bigmodel.cn/pricing",
+            "capturedAt": "2026-12-31T19:35:14.525Z",
+            "httpStatus": null,
+            "bytes": 586637,
+            "htmlSha256": "965591ad58c61d00",
+            "titleSha256": "5e48a507d22998aa",
             "markers": {
               "login": false,
               "captcha": false,
@@ -1454,98 +1567,94 @@
               "noDataTable": false
             },
             "counts": {
-              "table": 6,
-              "tr": 49,
-              "td": 164,
-              "card": 3,
-              "listItem": 38,
-              "heading": 17,
+              "table": 2,
+              "tr": 12,
+              "td": 24,
+              "card": 30,
+              "listItem": 87,
+              "heading": 12,
               "heading1": 1,
-              "link": 95,
+              "link": 84,
               "form": 0,
-              "input": 0,
-              "script": 19,
-              "div": 180
+              "input": 1,
+              "script": 21,
+              "div": 286
             },
             "shape": {
               "hasDataTable": true,
               "hasCards": true,
-              "scriptToTextRatio": 0.33
+              "scriptToTextRatio": 0.22
             },
-            "textLength": 62680,
-            "textSha256": "370424896b5367a7",
+            "textLength": 3096,
+            "textSha256": "42e7c053777a0703",
             "keywordHits": {
-              "免费": 7,
-              "模型": 67,
-              "额度": 0
+              "免费": 18,
+              "Tokens": 14,
+              "资源包": 0,
+              "新用户注册专享": 0
             },
             "selectorHits": {
-              "table": 6,
-              "table tr": 49,
-              "table td": 164
+              "table": 2,
+              "table tr": 12,
+              "table td": 24
             },
             "regexHits": {
-              "free-word": 14
+              "new-user-package": 0
             },
             "topClasses": [
               {
                 "name": "flex",
-                "count": 161
+                "count": 99
               },
               {
-                "name": "min-w-0",
-                "count": 111
-              },
-              {
-                "name": "items-center",
-                "count": 79
-              },
-              {
-                "name": "w-full",
-                "count": 61
-              },
-              {
-                "name": "break-words",
-                "count": 60
-              },
-              {
-                "name": "flex-1",
-                "count": 59
-              },
-              {
-                "name": "items-start",
+                "name": "fs16",
                 "count": 57
               },
               {
-                "name": "relative",
-                "count": 55
+                "name": "iconfont",
+                "count": 45
               },
               {
-                "name": "hyphens-auto",
-                "count": 53
+                "name": "hover-line-mixin",
+                "count": 38
               },
               {
-                "name": "dark:text-gray-400",
-                "count": 51
+                "name": "icon-a-Left-small-upzuoshang-xiao",
+                "count": 38
               },
               {
-                "name": "group",
-                "count": 49
+                "name": "menu-link-item",
+                "count": 38
               },
               {
-                "name": "link",
-                "count": 48
+                "name": "menu-link-label",
+                "count": 38
+              },
+              {
+                "name": "cancel-color",
+                "count": 33
+              },
+              {
+                "name": "lh30",
+                "count": 28
+              },
+              {
+                "name": "items-center",
+                "count": 27
+              },
+              {
+                "name": "flex-col",
+                "count": 26
+              },
+              {
+                "name": "cell-line",
+                "count": 24
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "cn_zhipu_pricing",
-      "name": "智谱AI活动页",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -1653,19 +1762,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
-        "itemCount": 1,
+      }
+    },
+    {
+      "source": "futuretools",
+      "name": "Futuretools",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
+        "itemCount": 38,
         "items": [
           {
             "v": 1,
-            "url": "https://bigmodel.cn/pricing",
-            "capturedAt": "2026-12-30T19:07:02.694Z",
-            "httpStatus": null,
-            "bytes": 586635,
-            "htmlSha256": "d073c2c5bf9c9e94",
-            "titleSha256": "5e48a507d22998aa",
+            "url": "https://www.futuretools.io/",
+            "capturedAt": "2026-12-31T19:34:21.515Z",
+            "httpStatus": 200,
+            "bytes": 434661,
+            "htmlSha256": "523bb057612bc573",
+            "titleSha256": "e042c9a77d0f9e16",
             "markers": {
               "login": false,
               "captcha": false,
@@ -1673,102 +1787,398 @@
               "errorPage": false,
               "consentOnly": false,
               "spaShell": false,
-              "noDataTable": false
+              "noDataTable": true
             },
             "counts": {
-              "table": 2,
-              "tr": 12,
-              "td": 24,
-              "card": 30,
-              "listItem": 87,
-              "heading": 12,
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 38,
+              "listItem": 25,
+              "heading": 24,
               "heading1": 1,
-              "link": 84,
-              "form": 0,
-              "input": 1,
-              "script": 21,
-              "div": 286
+              "link": 102,
+              "form": 2,
+              "input": 4,
+              "script": 92,
+              "div": 227
             },
             "shape": {
-              "hasDataTable": true,
+              "hasDataTable": false,
               "hasCards": true,
-              "scriptToTextRatio": 0.22
+              "scriptToTextRatio": 17.32
             },
-            "textLength": 3096,
-            "textSha256": "42e7c053777a0703",
+            "textLength": 9874,
+            "textSha256": "df04717563587352",
             "keywordHits": {
-              "免费": 18,
-              "Tokens": 14,
-              "资源包": 0,
-              "新用户注册专享": 0
+              "free": 1,
+              "deal": 0,
+              "discount": 0
             },
             "selectorHits": {
-              "table": 2,
-              "table tr": 12,
-              "table td": 24
+              "a[href^=\"/tools/\"]": 40,
+              "a[href^=\"/go/\"]": 1
             },
             "regexHits": {
-              "new-user-package": 0
+              "deal-word": 12
             },
             "topClasses": [
               {
+                "name": "transition-colors",
+                "count": 186
+              },
+              {
                 "name": "flex",
-                "count": 99
+                "count": 161
               },
               {
-                "name": "fs16",
-                "count": 57
+                "name": "text-sm",
+                "count": 157
               },
               {
-                "name": "iconfont",
-                "count": 45
+                "name": "shrink-0",
+                "count": 147
               },
               {
-                "name": "hover-line-mixin",
-                "count": 38
+                "name": "group-hover:text-primary",
+                "count": 140
               },
               {
-                "name": "icon-a-Left-small-upzuoshang-xiao",
-                "count": 38
-              },
-              {
-                "name": "menu-link-item",
-                "count": 38
-              },
-              {
-                "name": "menu-link-label",
-                "count": 38
-              },
-              {
-                "name": "cancel-color",
-                "count": 33
-              },
-              {
-                "name": "lh30",
-                "count": 28
+                "name": "text-muted-foreground",
+                "count": 121
               },
               {
                 "name": "items-center",
-                "count": 27
+                "count": 108
               },
               {
-                "name": "flex-col",
-                "count": 26
+                "name": "border",
+                "count": 101
               },
               {
-                "name": "cell-line",
+                "name": "font-semibold",
+                "count": 97
+              },
+              {
+                "name": "rounded-lg",
+                "count": 95
+              },
+              {
+                "name": "font-display",
+                "count": 82
+              },
+              {
+                "name": "truncate",
+                "count": 82
+              }
+            ]
+          },
+          {
+            "v": 1,
+            "url": "https://futuretools.io/tools/ankon-ai-kos341",
+            "capturedAt": "2026-12-31T19:34:21.716Z",
+            "httpStatus": 200,
+            "bytes": 90933,
+            "htmlSha256": "33495cdd36ab9b60",
+            "titleSha256": "764b0b5720ab2507",
+            "markers": {
+              "login": true,
+              "captcha": false,
+              "cloudflare": false,
+              "errorPage": false,
+              "consentOnly": false,
+              "spaShell": false,
+              "noDataTable": true
+            },
+            "counts": {
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 13,
+              "listItem": 27,
+              "heading": 11,
+              "heading1": 1,
+              "link": 47,
+              "form": 2,
+              "input": 4,
+              "script": 41,
+              "div": 83
+            },
+            "shape": {
+              "hasDataTable": false,
+              "hasCards": true,
+              "scriptToTextRatio": 24.98
+            },
+            "textLength": 1905,
+            "textSha256": "6366896244ff9691",
+            "keywordHits": {
+              "free": 2,
+              "deal": 0,
+              "discount": 0
+            },
+            "selectorHits": {
+              "a[href^=\"/tools/\"]": 0,
+              "a[href^=\"/go/\"]": 2
+            },
+            "regexHits": {
+              "deal-word": 4
+            },
+            "topClasses": [
+              {
+                "name": "transition-colors",
+                "count": 56
+              },
+              {
+                "name": "text-muted-foreground",
+                "count": 52
+              },
+              {
+                "name": "text-sm",
+                "count": 47
+              },
+              {
+                "name": "flex",
+                "count": 41
+              },
+              {
+                "name": "items-center",
+                "count": 40
+              },
+              {
+                "name": "font-medium",
+                "count": 34
+              },
+              {
+                "name": "rounded-lg",
+                "count": 30
+              },
+              {
+                "name": "px-3",
+                "count": 28
+              },
+              {
+                "name": "hover:text-primary",
+                "count": 25
+              },
+              {
+                "name": "border",
+                "count": 20
+              },
+              {
+                "name": "gap-2",
+                "count": 20
+              },
+              {
+                "name": "py-2",
+                "count": 20
+              }
+            ]
+          },
+          {
+            "v": 1,
+            "url": "https://futuretools.io/tools/cliphi-w0gfbv",
+            "capturedAt": "2026-12-31T19:34:21.733Z",
+            "httpStatus": 200,
+            "bytes": 93800,
+            "htmlSha256": "2b2157fba7d38cf9",
+            "titleSha256": "fb85ca5dc8045183",
+            "markers": {
+              "login": true,
+              "captcha": false,
+              "cloudflare": false,
+              "errorPage": false,
+              "consentOnly": false,
+              "spaShell": false,
+              "noDataTable": true
+            },
+            "counts": {
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 13,
+              "listItem": 27,
+              "heading": 11,
+              "heading1": 1,
+              "link": 47,
+              "form": 2,
+              "input": 4,
+              "script": 44,
+              "div": 88
+            },
+            "shape": {
+              "hasDataTable": false,
+              "hasCards": true,
+              "scriptToTextRatio": 27.67
+            },
+            "textLength": 1768,
+            "textSha256": "1303af46fec351b5",
+            "keywordHits": {
+              "free": 2,
+              "deal": 0,
+              "discount": 0
+            },
+            "selectorHits": {
+              "a[href^=\"/tools/\"]": 0,
+              "a[href^=\"/go/\"]": 2
+            },
+            "regexHits": {
+              "deal-word": 4
+            },
+            "topClasses": [
+              {
+                "name": "transition-colors",
+                "count": 56
+              },
+              {
+                "name": "text-muted-foreground",
+                "count": 52
+              },
+              {
+                "name": "text-sm",
+                "count": 47
+              },
+              {
+                "name": "flex",
+                "count": 43
+              },
+              {
+                "name": "items-center",
+                "count": 42
+              },
+              {
+                "name": "font-medium",
+                "count": 34
+              },
+              {
+                "name": "rounded-lg",
+                "count": 30
+              },
+              {
+                "name": "px-3",
+                "count": 28
+              },
+              {
+                "name": "hover:text-primary",
+                "count": 25
+              },
+              {
+                "name": "border",
+                "count": 21
+              },
+              {
+                "name": "gap-2",
+                "count": 20
+              },
+              {
+                "name": "py-2",
+                "count": 20
+              }
+            ]
+          },
+          {
+            "v": 1,
+            "url": "https://futuretools.io/tools/chatgpt-openai",
+            "capturedAt": "2026-12-31T19:34:21.748Z",
+            "httpStatus": 200,
+            "bytes": 96169,
+            "htmlSha256": "997e6a6f0f694fb7",
+            "titleSha256": "10442441aa54ac92",
+            "markers": {
+              "login": true,
+              "captcha": false,
+              "cloudflare": false,
+              "errorPage": false,
+              "consentOnly": false,
+              "spaShell": false,
+              "noDataTable": true
+            },
+            "counts": {
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 12,
+              "listItem": 27,
+              "heading": 13,
+              "heading1": 1,
+              "link": 46,
+              "form": 2,
+              "input": 4,
+              "script": 46,
+              "div": 94
+            },
+            "shape": {
+              "hasDataTable": false,
+              "hasCards": true,
+              "scriptToTextRatio": 22.73
+            },
+            "textLength": 2284,
+            "textSha256": "634939020e9cf6d2",
+            "keywordHits": {
+              "free": 6,
+              "deal": 0,
+              "discount": 0
+            },
+            "selectorHits": {
+              "a[href^=\"/tools/\"]": 0,
+              "a[href^=\"/go/\"]": 2
+            },
+            "regexHits": {
+              "deal-word": 12
+            },
+            "topClasses": [
+              {
+                "name": "transition-colors",
+                "count": 55
+              },
+              {
+                "name": "text-muted-foreground",
+                "count": 53
+              },
+              {
+                "name": "text-sm",
+                "count": 49
+              },
+              {
+                "name": "flex",
+                "count": 42
+              },
+              {
+                "name": "items-center",
+                "count": 42
+              },
+              {
+                "name": "font-medium",
+                "count": 34
+              },
+              {
+                "name": "rounded-lg",
+                "count": 31
+              },
+              {
+                "name": "px-3",
+                "count": 28
+              },
+              {
+                "name": "border",
                 "count": 24
+              },
+              {
+                "name": "hover:text-primary",
+                "count": 24
+              },
+              {
+                "name": "py-2",
+                "count": 21
+              },
+              {
+                "name": "relative",
+                "count": 21
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "futuretools",
-      "name": "Futuretools",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 38,
         "items": [
@@ -2177,19 +2587,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
-        "itemCount": 38,
+      }
+    },
+    {
+      "source": "layer3labs",
+      "name": "Layer3Labs",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
+        "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://www.futuretools.io/",
-            "capturedAt": "2026-12-30T19:06:39.920Z",
+            "url": "https://www.layer3labs.io/ai-discounts",
+            "capturedAt": "2026-12-31T19:34:05.927Z",
             "httpStatus": 200,
-            "bytes": 430005,
-            "htmlSha256": "fed0a16e3f8d5f59",
-            "titleSha256": "e042c9a77d0f9e16",
+            "bytes": 60616,
+            "htmlSha256": "4fec08bc7322cd8f",
+            "titleSha256": "c0d54efbb51eb330",
             "markers": {
               "login": false,
               "captcha": false,
@@ -2197,403 +2612,98 @@
               "errorPage": false,
               "consentOnly": false,
               "spaShell": false,
-              "noDataTable": true
+              "noDataTable": false
             },
             "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 38,
-              "listItem": 25,
-              "heading": 24,
+              "table": 2,
+              "tr": 20,
+              "td": 80,
+              "card": 61,
+              "listItem": 55,
+              "heading": 17,
               "heading1": 1,
-              "link": 102,
-              "form": 2,
-              "input": 4,
-              "script": 92,
-              "div": 227
+              "link": 141,
+              "form": 0,
+              "input": 0,
+              "script": 21,
+              "div": 67
             },
             "shape": {
-              "hasDataTable": false,
+              "hasDataTable": true,
               "hasCards": true,
-              "scriptToTextRatio": 17.27
+              "scriptToTextRatio": 0.62
             },
-            "textLength": 9744,
-            "textSha256": "05c1f87892265de9",
+            "textLength": 18209,
+            "textSha256": "fae09e262b1e92ef",
             "keywordHits": {
-              "free": 1,
-              "deal": 0,
-              "discount": 0
+              "Provider": 4,
+              "discount": 25,
+              "Best for": 1,
+              "How to get": 1
             },
             "selectorHits": {
-              "a[href^=\"/tools/\"]": 40,
-              "a[href^=\"/go/\"]": 1
+              "table": 2,
+              "table tr": 20,
+              "table td": 80,
+              "a[href^=\"http\"]": 31
             },
             "regexHits": {
-              "deal-word": 14
+              "deal-table-header": 1
             },
             "topClasses": [
               {
-                "name": "transition-colors",
-                "count": 186
+                "name": "Pillar_pillar__p__QOEwr",
+                "count": 10
               },
               {
-                "name": "flex",
-                "count": 161
+                "name": "FaqSection_faq__answer__C1wre",
+                "count": 9
               },
               {
-                "name": "text-sm",
-                "count": 157
+                "name": "FaqSection_faq__answer-inner__ku45e",
+                "count": 9
               },
               {
-                "name": "shrink-0",
-                "count": 147
+                "name": "FaqSection_faq__icon__esy84",
+                "count": 9
               },
               {
-                "name": "group-hover:text-primary",
-                "count": 140
+                "name": "FaqSection_faq__item__zduQy",
+                "count": 9
               },
               {
-                "name": "text-muted-foreground",
-                "count": 121
+                "name": "FaqSection_faq__question__Hu04R",
+                "count": 9
               },
               {
-                "name": "items-center",
-                "count": 103
+                "name": "RelatedResources_related__card__uJcZ0",
+                "count": 9
               },
               {
-                "name": "border",
-                "count": 100
+                "name": "Pillar_pillar__section__monQV",
+                "count": 8
               },
               {
-                "name": "font-semibold",
-                "count": 97
+                "name": "TableOfContents_toc__item__1HkyI",
+                "count": 8
               },
               {
-                "name": "rounded-lg",
-                "count": 95
+                "name": "Footer_footer__col__UsD2_",
+                "count": 7
               },
               {
-                "name": "font-display",
-                "count": 82
+                "name": "Pillar_pillar__h2__Lar__",
+                "count": 7
               },
               {
-                "name": "truncate",
-                "count": 82
-              }
-            ]
-          },
-          {
-            "v": 1,
-            "url": "https://futuretools.io/tools/ankon-ai-kos341",
-            "capturedAt": "2026-12-30T19:06:40.160Z",
-            "httpStatus": 200,
-            "bytes": 92165,
-            "htmlSha256": "cac88d82862c0672",
-            "titleSha256": "764b0b5720ab2507",
-            "markers": {
-              "login": true,
-              "captcha": false,
-              "cloudflare": false,
-              "errorPage": false,
-              "consentOnly": false,
-              "spaShell": false,
-              "noDataTable": true
-            },
-            "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 13,
-              "listItem": 27,
-              "heading": 11,
-              "heading1": 1,
-              "link": 47,
-              "form": 2,
-              "input": 4,
-              "script": 45,
-              "div": 85
-            },
-            "shape": {
-              "hasDataTable": false,
-              "hasCards": true,
-              "scriptToTextRatio": 25.23
-            },
-            "textLength": 1928,
-            "textSha256": "c90806d8dc2aaab7",
-            "keywordHits": {
-              "free": 2,
-              "deal": 0,
-              "discount": 0
-            },
-            "selectorHits": {
-              "a[href^=\"/tools/\"]": 0,
-              "a[href^=\"/go/\"]": 2
-            },
-            "regexHits": {
-              "deal-word": 4
-            },
-            "topClasses": [
-              {
-                "name": "transition-colors",
-                "count": 56
-              },
-              {
-                "name": "text-muted-foreground",
-                "count": 52
-              },
-              {
-                "name": "text-sm",
-                "count": 47
-              },
-              {
-                "name": "flex",
-                "count": 41
-              },
-              {
-                "name": "items-center",
-                "count": 40
-              },
-              {
-                "name": "font-medium",
-                "count": 34
-              },
-              {
-                "name": "rounded-lg",
-                "count": 30
-              },
-              {
-                "name": "px-3",
-                "count": 28
-              },
-              {
-                "name": "hover:text-primary",
-                "count": 25
-              },
-              {
-                "name": "border",
-                "count": 20
-              },
-              {
-                "name": "gap-2",
-                "count": 20
-              },
-              {
-                "name": "py-2",
-                "count": 20
-              }
-            ]
-          },
-          {
-            "v": 1,
-            "url": "https://futuretools.io/tools/cliphi-w0gfbv",
-            "capturedAt": "2026-12-30T19:06:40.248Z",
-            "httpStatus": 200,
-            "bytes": 93800,
-            "htmlSha256": "f73aa0be0fce458e",
-            "titleSha256": "fb85ca5dc8045183",
-            "markers": {
-              "login": true,
-              "captcha": false,
-              "cloudflare": false,
-              "errorPage": false,
-              "consentOnly": false,
-              "spaShell": false,
-              "noDataTable": true
-            },
-            "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 13,
-              "listItem": 27,
-              "heading": 11,
-              "heading1": 1,
-              "link": 47,
-              "form": 2,
-              "input": 4,
-              "script": 44,
-              "div": 88
-            },
-            "shape": {
-              "hasDataTable": false,
-              "hasCards": true,
-              "scriptToTextRatio": 27.67
-            },
-            "textLength": 1768,
-            "textSha256": "1303af46fec351b5",
-            "keywordHits": {
-              "free": 2,
-              "deal": 0,
-              "discount": 0
-            },
-            "selectorHits": {
-              "a[href^=\"/tools/\"]": 0,
-              "a[href^=\"/go/\"]": 2
-            },
-            "regexHits": {
-              "deal-word": 4
-            },
-            "topClasses": [
-              {
-                "name": "transition-colors",
-                "count": 56
-              },
-              {
-                "name": "text-muted-foreground",
-                "count": 52
-              },
-              {
-                "name": "text-sm",
-                "count": 47
-              },
-              {
-                "name": "flex",
-                "count": 43
-              },
-              {
-                "name": "items-center",
-                "count": 42
-              },
-              {
-                "name": "font-medium",
-                "count": 34
-              },
-              {
-                "name": "rounded-lg",
-                "count": 30
-              },
-              {
-                "name": "px-3",
-                "count": 28
-              },
-              {
-                "name": "hover:text-primary",
-                "count": 25
-              },
-              {
-                "name": "border",
-                "count": 21
-              },
-              {
-                "name": "gap-2",
-                "count": 20
-              },
-              {
-                "name": "py-2",
-                "count": 20
-              }
-            ]
-          },
-          {
-            "v": 1,
-            "url": "https://futuretools.io/tools/chatgpt-openai",
-            "capturedAt": "2026-12-30T19:06:40.274Z",
-            "httpStatus": 200,
-            "bytes": 96169,
-            "htmlSha256": "4650b6e7fe65bc26",
-            "titleSha256": "10442441aa54ac92",
-            "markers": {
-              "login": true,
-              "captcha": false,
-              "cloudflare": false,
-              "errorPage": false,
-              "consentOnly": false,
-              "spaShell": false,
-              "noDataTable": true
-            },
-            "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 12,
-              "listItem": 27,
-              "heading": 13,
-              "heading1": 1,
-              "link": 46,
-              "form": 2,
-              "input": 4,
-              "script": 46,
-              "div": 94
-            },
-            "shape": {
-              "hasDataTable": false,
-              "hasCards": true,
-              "scriptToTextRatio": 22.73
-            },
-            "textLength": 2284,
-            "textSha256": "e105bc8160fc10c5",
-            "keywordHits": {
-              "free": 6,
-              "deal": 0,
-              "discount": 0
-            },
-            "selectorHits": {
-              "a[href^=\"/tools/\"]": 0,
-              "a[href^=\"/go/\"]": 2
-            },
-            "regexHits": {
-              "deal-word": 12
-            },
-            "topClasses": [
-              {
-                "name": "transition-colors",
-                "count": 55
-              },
-              {
-                "name": "text-muted-foreground",
-                "count": 53
-              },
-              {
-                "name": "text-sm",
-                "count": 49
-              },
-              {
-                "name": "flex",
-                "count": 42
-              },
-              {
-                "name": "items-center",
-                "count": 42
-              },
-              {
-                "name": "font-medium",
-                "count": 34
-              },
-              {
-                "name": "rounded-lg",
-                "count": 31
-              },
-              {
-                "name": "px-3",
-                "count": 28
-              },
-              {
-                "name": "border",
-                "count": 24
-              },
-              {
-                "name": "hover:text-primary",
-                "count": 24
-              },
-              {
-                "name": "py-2",
-                "count": 21
-              },
-              {
-                "name": "relative",
-                "count": 21
+                "name": "Footer_footer__heading__AEDCE",
+                "count": 6
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "layer3labs",
-      "name": "Layer3Labs",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -2702,19 +2812,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "leads_36kr",
+      "name": "36氪",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://www.layer3labs.io/ai-discounts",
-            "capturedAt": "2026-12-30T19:06:20.665Z",
+            "url": "https://www.36kr.com/feed",
+            "capturedAt": "2026-12-31T19:34:11.241Z",
             "httpStatus": 200,
-            "bytes": 60708,
-            "htmlSha256": "abf4c92bbf68670c",
-            "titleSha256": "c0d54efbb51eb330",
+            "bytes": 172491,
+            "htmlSha256": "a26b7056b281c9cd",
+            "titleSha256": "b888b9bfd6b78d16",
             "markers": {
               "login": false,
               "captcha": false,
@@ -2722,103 +2837,57 @@
               "errorPage": false,
               "consentOnly": false,
               "spaShell": false,
-              "noDataTable": false
+              "noDataTable": true
             },
             "counts": {
-              "table": 2,
-              "tr": 20,
-              "td": 80,
-              "card": 61,
-              "listItem": 55,
-              "heading": 17,
-              "heading1": 1,
-              "link": 142,
+              "table": 0,
+              "tr": 0,
+              "td": 0,
+              "card": 0,
+              "listItem": 5,
+              "heading": 83,
+              "heading1": 0,
+              "link": 556,
               "form": 0,
               "input": 0,
-              "script": 21,
-              "div": 67
+              "script": 0,
+              "div": 0
             },
             "shape": {
-              "hasDataTable": true,
-              "hasCards": true,
-              "scriptToTextRatio": 0.62
+              "hasDataTable": false,
+              "hasCards": false,
+              "scriptToTextRatio": 0
             },
-            "textLength": 18209,
-            "textSha256": "fae09e262b1e92ef",
+            "textLength": 77627,
+            "textSha256": "e46245a5e71c31f2",
             "keywordHits": {
-              "Provider": 4,
-              "discount": 25,
-              "Best for": 1,
-              "How to get": 1
+              "item": 0,
+              "title": 0,
+              "link": 0,
+              "pubDate": 0
             },
             "selectorHits": {
-              "table": 2,
-              "table tr": 20,
-              "table td": 80,
-              "a[href^=\"http\"]": 32
+              "item": 30,
+              "item title": 30,
+              "item link": 30
             },
             "regexHits": {
-              "deal-table-header": 1
+              "rss-items": 30
             },
             "topClasses": [
               {
-                "name": "Pillar_pillar__p__QOEwr",
-                "count": 10
+                "name": "image-wrapper",
+                "count": 53
               },
               {
-                "name": "FaqSection_faq__answer__C1wre",
-                "count": 9
-              },
-              {
-                "name": "FaqSection_faq__answer-inner__ku45e",
-                "count": 9
-              },
-              {
-                "name": "FaqSection_faq__icon__esy84",
-                "count": 9
-              },
-              {
-                "name": "FaqSection_faq__item__zduQy",
-                "count": 9
-              },
-              {
-                "name": "FaqSection_faq__question__Hu04R",
-                "count": 9
-              },
-              {
-                "name": "RelatedResources_related__card__uJcZ0",
-                "count": 9
-              },
-              {
-                "name": "Pillar_pillar__section__monQV",
-                "count": 8
-              },
-              {
-                "name": "TableOfContents_toc__item__1HkyI",
-                "count": 8
-              },
-              {
-                "name": "Footer_footer__col__UsD2_",
-                "count": 7
-              },
-              {
-                "name": "Pillar_pillar__h2__Lar__",
-                "count": 7
-              },
-              {
-                "name": "Footer_footer__heading__AEDCE",
-                "count": 6
+                "name": "img-desc",
+                "count": 45
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "leads_36kr",
-      "name": "36氪",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 2,
         "items": [
@@ -2965,19 +3034,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "leads_ifanr",
+      "name": "爱范儿",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 2,
         "items": [
           {
             "v": 1,
-            "url": "https://www.36kr.com/feed",
-            "capturedAt": "2026-12-30T19:06:25.760Z",
+            "url": "https://www.ifanr.com/feed",
+            "capturedAt": "2026-12-31T19:34:14.843Z",
             "httpStatus": 200,
-            "bytes": 75666,
-            "htmlSha256": "d86f1661680c754a",
-            "titleSha256": "b888b9bfd6b78d16",
+            "bytes": 314304,
+            "htmlSha256": "42a77dd4411d646a",
+            "titleSha256": "203b559a3a2a9005",
             "markers": {
               "login": false,
               "captcha": false,
@@ -2992,22 +3066,22 @@
               "tr": 0,
               "td": 0,
               "card": 0,
-              "listItem": 5,
-              "heading": 33,
+              "listItem": 19,
+              "heading": 126,
               "heading1": 0,
-              "link": 1,
+              "link": 3,
               "form": 0,
               "input": 0,
               "script": 0,
-              "div": 0
+              "div": 133
             },
             "shape": {
               "hasDataTable": false,
               "hasCards": false,
               "scriptToTextRatio": 0
             },
-            "textLength": 48036,
-            "textSha256": "6fcffb64a2bfbe45",
+            "textLength": 106288,
+            "textSha256": "92f4eb87f3390e08",
             "keywordHits": {
               "item": 0,
               "title": 0,
@@ -3015,66 +3089,102 @@
               "pubDate": 0
             },
             "selectorHits": {
-              "item": 30,
-              "item title": 30,
-              "item link": 30
+              "item": 20,
+              "item title": 20,
+              "item link": 20
             },
             "regexHits": {
-              "rss-items": 30
+              "rss-items": 20
             },
             "topClasses": [
               {
-                "name": "image-wrapper",
-                "count": 37
+                "name": "editor-image-source",
+                "count": 107
               },
               {
-                "name": "img-desc",
-                "count": 22
+                "name": "wp-smiley",
+                "count": 78
               },
               {
-                "name": "editor-note",
+                "name": "size-full",
+                "count": 26
+              },
+              {
+                "name": "alignnone",
+                "count": 25
+              },
+              {
+                "name": "aligncenter",
+                "count": 6
+              },
+              {
+                "name": "wp-image-1705681",
+                "count": 2
+              },
+              {
+                "name": "wp-image-1705218",
+                "count": 1
+              },
+              {
+                "name": "wp-image-1705248",
+                "count": 1
+              },
+              {
+                "name": "wp-image-1705327",
+                "count": 1
+              },
+              {
+                "name": "wp-image-1705341",
+                "count": 1
+              },
+              {
+                "name": "wp-image-1705439",
+                "count": 1
+              },
+              {
+                "name": "wp-image-1705440",
                 "count": 1
               }
             ]
           },
           {
             "v": 1,
-            "url": "https://36kr.com/p/4133946246620680?f=rss",
-            "capturedAt": "2026-12-30T19:06:27.212Z",
+            "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+            "capturedAt": "2026-12-31T19:34:15.153Z",
             "httpStatus": 200,
-            "bytes": 25258,
-            "htmlSha256": "0261c83f73181c73",
-            "titleSha256": null,
+            "bytes": 100643,
+            "htmlSha256": "57e112ab6937fee7",
+            "titleSha256": "fa6ef27a13d4e0f4",
             "markers": {
               "login": false,
               "captcha": false,
               "cloudflare": false,
               "errorPage": false,
               "consentOnly": false,
-              "spaShell": true,
+              "spaShell": false,
               "noDataTable": true
             },
             "counts": {
               "table": 0,
               "tr": 0,
               "td": 0,
-              "card": 1,
-              "listItem": 0,
-              "heading": 0,
-              "heading1": 0,
-              "link": 0,
-              "form": 0,
-              "input": 0,
-              "script": 3,
-              "div": 1
+              "card": 20,
+              "listItem": 15,
+              "heading": 47,
+              "heading1": 1,
+              "link": 59,
+              "form": 1,
+              "input": 1,
+              "script": 11,
+              "div": 125
             },
             "shape": {
               "hasDataTable": false,
               "hasCards": true,
-              "scriptToTextRatio": 99
+              "scriptToTextRatio": 0.09
             },
-            "textLength": 56,
-            "textSha256": "63f490b0d69e5c3e",
+            "textLength": 15262,
+            "textSha256": "8f2ecded9dd47f47",
             "keywordHits": {
               "item": 0,
               "title": 0,
@@ -3091,39 +3201,58 @@
             },
             "topClasses": [
               {
-                "name": "brand",
-                "count": 1
+                "name": "ifanrx",
+                "count": 9
               },
               {
-                "name": "card",
-                "count": 1
+                "name": "c-contacts__icon",
+                "count": 8
               },
               {
-                "name": "desc",
-                "count": 1
+                "name": "o-single-content__body__content",
+                "count": 6
               },
               {
-                "name": "page",
-                "count": 1
+                "name": "c-social-bar__icon",
+                "count": 5
               },
               {
-                "name": "spinner",
-                "count": 1
+                "name": "c-article-tags__item",
+                "count": 4
               },
               {
-                "name": "title",
-                "count": 1
+                "name": "c-card",
+                "count": 4
+              },
+              {
+                "name": "c-goto-top-item",
+                "count": 4
+              },
+              {
+                "name": "c-goto-top-qrcodes__tab",
+                "count": 4
+              },
+              {
+                "name": "c-goto-top-qrcodes-body",
+                "count": 4
+              },
+              {
+                "name": "c-goto-top-qrcodes-body__image",
+                "count": 4
+              },
+              {
+                "name": "c-goto-top-qrcodes-body__text",
+                "count": 4
+              },
+              {
+                "name": "c-goto-top-qrcodes-header",
+                "count": 4
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "leads_ifanr",
-      "name": "爱范儿",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 2,
         "items": [
@@ -3334,19 +3463,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "leads_ithome",
+      "name": "IT之家",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 2,
         "items": [
           {
             "v": 1,
-            "url": "https://www.ifanr.com/feed",
-            "capturedAt": "2026-12-30T19:06:30.873Z",
+            "url": "https://www.ithome.com/rss/",
+            "capturedAt": "2026-12-31T19:34:08.778Z",
             "httpStatus": 200,
-            "bytes": 348073,
-            "htmlSha256": "c1d50a4b4604c6dc",
-            "titleSha256": "203b559a3a2a9005",
+            "bytes": 133626,
+            "htmlSha256": "6897f635ad58ac13",
+            "titleSha256": "7dd91dd2e34dbe31",
             "markers": {
               "login": false,
               "captcha": false,
@@ -3361,95 +3495,46 @@
               "tr": 0,
               "td": 0,
               "card": 0,
-              "listItem": 23,
-              "heading": 154,
+              "listItem": 0,
+              "heading": 0,
               "heading1": 0,
-              "link": 8,
+              "link": 0,
               "form": 0,
               "input": 0,
               "script": 0,
-              "div": 62
+              "div": 0
             },
             "shape": {
               "hasDataTable": false,
               "hasCards": false,
               "scriptToTextRatio": 0
             },
-            "textLength": 110186,
-            "textSha256": "8999554d1dc16218",
+            "textLength": 111355,
+            "textSha256": "b46dfea0285bb6e0",
             "keywordHits": {
               "item": 0,
-              "title": 0,
-              "link": 0,
+              "title": 1,
+              "link": 1,
               "pubDate": 0
             },
             "selectorHits": {
-              "item": 20,
-              "item title": 20,
-              "item link": 20
+              "item": 60,
+              "item title": 60,
+              "item link": 60
             },
             "regexHits": {
-              "rss-items": 20
+              "rss-items": 60
             },
-            "topClasses": [
-              {
-                "name": "wp-smiley",
-                "count": 110
-              },
-              {
-                "name": "size-full",
-                "count": 46
-              },
-              {
-                "name": "aligncenter",
-                "count": 32
-              },
-              {
-                "name": "alignnone",
-                "count": 22
-              },
-              {
-                "name": "editor-image-source",
-                "count": 22
-              },
-              {
-                "name": "wp-video",
-                "count": 7
-              },
-              {
-                "name": "wp-video-shortcode",
-                "count": 7
-              },
-              {
-                "name": "wp-image-1704725",
-                "count": 1
-              },
-              {
-                "name": "wp-image-1704774",
-                "count": 1
-              },
-              {
-                "name": "wp-image-1704839",
-                "count": 1
-              },
-              {
-                "name": "wp-image-1704840",
-                "count": 1
-              },
-              {
-                "name": "wp-image-1704842",
-                "count": 1
-              }
-            ]
+            "topClasses": []
           },
           {
             "v": 1,
-            "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
-            "capturedAt": "2026-12-30T19:06:31.147Z",
+            "url": "https://www.ithome.com/1/050/618.htm",
+            "capturedAt": "2026-12-31T19:34:08.822Z",
             "httpStatus": 200,
-            "bytes": 100657,
-            "htmlSha256": "237b12dbffd0b3d0",
-            "titleSha256": "fa6ef27a13d4e0f4",
+            "bytes": 23667,
+            "htmlSha256": "9fd5e8b26c1e9f4e",
+            "titleSha256": "e3fd10c31b39d75a",
             "markers": {
               "login": false,
               "captcha": false,
@@ -3457,29 +3542,29 @@
               "errorPage": false,
               "consentOnly": false,
               "spaShell": false,
-              "noDataTable": true
+              "noDataTable": false
             },
             "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 20,
-              "listItem": 15,
-              "heading": 47,
+              "table": 1,
+              "tr": 8,
+              "td": 21,
+              "card": 0,
+              "listItem": 16,
+              "heading": 2,
               "heading1": 1,
-              "link": 59,
-              "form": 1,
+              "link": 75,
+              "form": 0,
               "input": 1,
-              "script": 11,
-              "div": 125
+              "script": 25,
+              "div": 51
             },
             "shape": {
-              "hasDataTable": false,
-              "hasCards": true,
-              "scriptToTextRatio": 0.09
+              "hasDataTable": true,
+              "hasCards": false,
+              "scriptToTextRatio": 3.84
             },
-            "textLength": 15276,
-            "textSha256": "08871a8ae45b7d07",
+            "textLength": 1767,
+            "textSha256": "9233c6500acd5e1f",
             "keywordHits": {
               "item": 0,
               "title": 0,
@@ -3496,63 +3581,58 @@
             },
             "topClasses": [
               {
-                "name": "ifanrx",
-                "count": 9
-              },
-              {
-                "name": "c-contacts__icon",
+                "name": "mt",
                 "count": 8
               },
               {
-                "name": "o-single-content__body__content",
-                "count": 6
-              },
-              {
-                "name": "c-social-bar__icon",
+                "name": "bb",
                 "count": 5
               },
               {
-                "name": "c-article-tags__item",
+                "name": "l",
                 "count": 4
               },
               {
-                "name": "c-card",
-                "count": 4
+                "name": "fl",
+                "count": 3
               },
               {
-                "name": "c-goto-top-item",
-                "count": 4
+                "name": "fr",
+                "count": 3
               },
               {
-                "name": "c-goto-top-qrcodes__tab",
-                "count": 4
+                "name": "mu",
+                "count": 3
               },
               {
-                "name": "c-goto-top-qrcodes-body",
-                "count": 4
+                "name": "s",
+                "count": 3
               },
               {
-                "name": "c-goto-top-qrcodes-body__image",
-                "count": 4
+                "name": "clearfix",
+                "count": 2
               },
               {
-                "name": "c-goto-top-qrcodes-body__text",
-                "count": 4
+                "name": "sub",
+                "count": 2
               },
               {
-                "name": "c-goto-top-qrcodes-header",
-                "count": 4
+                "name": "bds_qzone",
+                "count": 1
+              },
+              {
+                "name": "bds_tsina",
+                "count": 1
+              },
+              {
+                "name": "bds_weixin",
+                "count": 1
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "leads_ithome",
-      "name": "IT之家",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 2,
         "items": [
@@ -3714,19 +3794,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "leads_mydrivers",
+      "name": "快科技",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://www.ithome.com/rss/",
-            "capturedAt": "2026-12-30T19:06:23.590Z",
+            "url": "https://rss.mydrivers.com/rss.aspx?Tid=1",
+            "capturedAt": "2026-12-31T19:34:17.420Z",
             "httpStatus": 200,
-            "bytes": 192871,
-            "htmlSha256": "57ea0837b7d97cbb",
-            "titleSha256": "7dd91dd2e34dbe31",
+            "bytes": 237145,
+            "htmlSha256": "3cee98de9c1a6c22",
+            "titleSha256": "9ab3aa2f7fcc1f5a",
             "markers": {
               "login": false,
               "captcha": false,
@@ -3744,7 +3829,7 @@
               "listItem": 0,
               "heading": 0,
               "heading1": 0,
-              "link": 0,
+              "link": 296,
               "form": 0,
               "input": 0,
               "script": 0,
@@ -3755,8 +3840,8 @@
               "hasCards": false,
               "scriptToTextRatio": 0
             },
-            "textLength": 161625,
-            "textSha256": "6069949397ed1355",
+            "textLength": 94626,
+            "textSha256": "619eff1747f0ccdf",
             "keywordHits": {
               "item": 0,
               "title": 0,
@@ -3764,23 +3849,27 @@
               "pubDate": 0
             },
             "selectorHits": {
-              "item": 60,
-              "item title": 60,
-              "item link": 60
+              "item": 100,
+              "item title": 100,
+              "item link": 100
             },
             "regexHits": {
-              "rss-items": 60
+              "rss-items": 100
             },
-            "topClasses": []
+            "topClasses": [
+              {
+                "name": "f14_link",
+                "count": 5
+              },
+              {
+                "name": "mydrivers_recommended_goods",
+                "count": 1
+              }
+            ]
           }
         ]
-      }
-    },
-    {
-      "source": "leads_mydrivers",
-      "name": "快科技",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -3848,19 +3937,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "leads_qbitai",
+      "name": "量子位",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://rss.mydrivers.com/rss.aspx?Tid=1",
-            "capturedAt": "2026-12-30T19:06:33.745Z",
+            "url": "https://www.qbitai.com/feed",
+            "capturedAt": "2026-12-31T19:34:13.210Z",
             "httpStatus": 200,
-            "bytes": 241288,
-            "htmlSha256": "3aa8dff540ab1416",
-            "titleSha256": "9ab3aa2f7fcc1f5a",
+            "bytes": 5632,
+            "htmlSha256": "fde49ba10ebb9c5d",
+            "titleSha256": "8ed19a583f73981b",
             "markers": {
               "login": false,
               "captcha": false,
@@ -3878,7 +3972,7 @@
               "listItem": 0,
               "heading": 0,
               "heading1": 0,
-              "link": 281,
+              "link": 0,
               "form": 0,
               "input": 0,
               "script": 0,
@@ -3889,8 +3983,8 @@
               "hasCards": false,
               "scriptToTextRatio": 0
             },
-            "textLength": 99198,
-            "textSha256": "e324a5acac4e4679",
+            "textLength": 1577,
+            "textSha256": "28b1c6ef2c4f3a7a",
             "keywordHits": {
               "item": 0,
               "title": 0,
@@ -3898,28 +3992,18 @@
               "pubDate": 0
             },
             "selectorHits": {
-              "item": 100,
-              "item title": 100,
-              "item link": 100
+              "item": 10,
+              "item title": 10,
+              "item link": 10
             },
             "regexHits": {
-              "rss-items": 100
+              "rss-items": 10
             },
-            "topClasses": [
-              {
-                "name": "mydrivers_recommended_goods",
-                "count": 2
-              }
-            ]
+            "topClasses": []
           }
         ]
-      }
-    },
-    {
-      "source": "leads_qbitai",
-      "name": "量子位",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -3978,19 +4062,24 @@
             "topClasses": []
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "leads_sspai",
+      "name": "少数派",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://www.qbitai.com/feed",
-            "capturedAt": "2026-12-30T19:06:29.097Z",
+            "url": "https://sspai.com/feed",
+            "capturedAt": "2026-12-31T19:34:16.478Z",
             "httpStatus": 200,
-            "bytes": 5609,
-            "htmlSha256": "d6dd691739ae6ea2",
-            "titleSha256": "8ed19a583f73981b",
+            "bytes": 4138,
+            "htmlSha256": "67b9a7f71b7665b2",
+            "titleSha256": "4e46b434e5c83ec4",
             "markers": {
               "login": false,
               "captcha": false,
@@ -4019,8 +4108,8 @@
               "hasCards": false,
               "scriptToTextRatio": 0
             },
-            "textLength": 1576,
-            "textSha256": "d73c184733c28f1c",
+            "textLength": 2341,
+            "textSha256": "b167da3b0cfadefe",
             "keywordHits": {
               "item": 0,
               "title": 0,
@@ -4038,13 +4127,8 @@
             "topClasses": []
           }
         ]
-      }
-    },
-    {
-      "source": "leads_sspai",
-      "name": "少数派",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -4103,19 +4187,24 @@
             "topClasses": []
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
+      }
+    },
+    {
+      "source": "leads_tmtpost",
+      "name": "钛媒体",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
         "itemCount": 1,
         "items": [
           {
             "v": 1,
-            "url": "https://sspai.com/feed",
-            "capturedAt": "2026-12-30T19:06:32.378Z",
+            "url": "https://www.tmtpost.com/rss",
+            "capturedAt": "2026-12-31T19:34:19.907Z",
             "httpStatus": 200,
-            "bytes": 4155,
-            "htmlSha256": "6afde1e530224260",
-            "titleSha256": "4e46b434e5c83ec4",
+            "bytes": 129059,
+            "htmlSha256": "4ccf95e56ec17bec",
+            "titleSha256": "a41d8277d1a6a9c2",
             "markers": {
               "login": false,
               "captcha": false,
@@ -4130,22 +4219,22 @@
               "tr": 0,
               "td": 0,
               "card": 0,
-              "listItem": 0,
-              "heading": 0,
+              "listItem": 6,
+              "heading": 43,
               "heading1": 0,
               "link": 0,
               "form": 0,
               "input": 0,
               "script": 0,
-              "div": 0
+              "div": 11
             },
             "shape": {
               "hasDataTable": false,
               "hasCards": false,
               "scriptToTextRatio": 0
             },
-            "textLength": 2352,
-            "textSha256": "5dc679d3e40697f4",
+            "textLength": 83279,
+            "textSha256": "1e6a47b65243084a",
             "keywordHits": {
               "item": 0,
               "title": 0,
@@ -4153,23 +4242,43 @@
               "pubDate": 0
             },
             "selectorHits": {
-              "item": 10,
-              "item title": 10,
-              "item link": 10
+              "item": 19,
+              "item title": 19,
+              "item link": 19
             },
             "regexHits": {
-              "rss-items": 10
+              "rss-items": 19
             },
-            "topClasses": []
+            "topClasses": [
+              {
+                "name": "aligncenter",
+                "count": 89
+              },
+              {
+                "name": "stockcode_kegu",
+                "count": 33
+              },
+              {
+                "name": "stockcode_kegu_first",
+                "count": 33
+              },
+              {
+                "name": "image",
+                "count": 27
+              },
+              {
+                "name": "pgc-img",
+                "count": 11
+              },
+              {
+                "name": "pgc-h-forward-slash",
+                "count": 3
+              }
+            ]
           }
         ]
-      }
-    },
-    {
-      "source": "leads_tmtpost",
-      "name": "钛媒体",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 1,
         "items": [
@@ -4253,19 +4362,24 @@
             ]
           }
         ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
-        "itemCount": 1,
+      }
+    },
+    {
+      "source": "openrouter",
+      "name": "OpenRouter",
+      "updatedAt": "2026-12-31T19:35:21.897Z",
+      "current": {
+        "capturedAt": "2026-12-31T19:35:21.897Z",
+        "itemCount": 2,
         "items": [
           {
             "v": 1,
-            "url": "https://www.tmtpost.com/rss",
-            "capturedAt": "2026-12-30T19:06:35.882Z",
+            "url": "https://openrouter.ai/api/v1/models",
+            "capturedAt": "2026-12-31T19:34:07.782Z",
             "httpStatus": 200,
-            "bytes": 97943,
-            "htmlSha256": "11292eb5255ddcae",
-            "titleSha256": "a41d8277d1a6a9c2",
+            "bytes": 996527,
+            "htmlSha256": "d8af8b2563fc6684",
+            "titleSha256": null,
             "markers": {
               "login": false,
               "captcha": false,
@@ -4280,75 +4394,138 @@
               "tr": 0,
               "td": 0,
               "card": 0,
-              "listItem": 1,
-              "heading": 51,
+              "listItem": 0,
+              "heading": 0,
               "heading1": 0,
               "link": 0,
               "form": 0,
               "input": 0,
               "script": 0,
-              "div": 11
+              "div": 0
             },
             "shape": {
               "hasDataTable": false,
               "hasCards": false,
               "scriptToTextRatio": 0
             },
-            "textLength": 62666,
-            "textSha256": "96d77f1d14d8759c",
+            "textLength": 996388,
+            "textSha256": "3760f6a78a1d71e4",
             "keywordHits": {
-              "item": 0,
-              "title": 0,
-              "link": 0,
-              "pubDate": 0
+              "pricing": 3,
+              "expiration_date": 2,
+              "created": 3,
+              "per_request_limits": 2
             },
-            "selectorHits": {
-              "item": 17,
-              "item title": 17,
-              "item link": 17
-            },
+            "selectorHits": {},
             "regexHits": {
-              "rss-items": 17
+              "models-data": 1,
+              "free-price": 18
+            },
+            "topClasses": []
+          },
+          {
+            "v": 1,
+            "url": "https://openrouter.ai/docs/api-reference/limits",
+            "capturedAt": "2026-12-31T19:34:08.278Z",
+            "httpStatus": 200,
+            "bytes": 563311,
+            "htmlSha256": "55437e42dddc7e46",
+            "titleSha256": "0e7ba75d029cd940",
+            "markers": {
+              "login": false,
+              "captcha": false,
+              "cloudflare": true,
+              "errorPage": false,
+              "consentOnly": false,
+              "spaShell": false,
+              "noDataTable": false
+            },
+            "counts": {
+              "table": 3,
+              "tr": 10,
+              "td": 24,
+              "card": 1,
+              "listItem": 113,
+              "heading": 16,
+              "heading1": 1,
+              "link": 72,
+              "form": 0,
+              "input": 1,
+              "script": 20,
+              "div": 395
+            },
+            "shape": {
+              "hasDataTable": true,
+              "hasCards": true,
+              "scriptToTextRatio": 0.07
+            },
+            "textLength": 266365,
+            "textSha256": "cb9012f1c764fef7",
+            "keywordHits": {
+              "pricing": 1,
+              "expiration_date": 0,
+              "created": 1,
+              "per_request_limits": 0
+            },
+            "selectorHits": {},
+            "regexHits": {
+              "models-data": 0,
+              "free-price": 0
             },
             "topClasses": [
               {
-                "name": "aligncenter",
-                "count": 77
+                "name": "line",
+                "count": 322
               },
               {
-                "name": "image",
-                "count": 16
+                "name": "flex",
+                "count": 288
               },
               {
-                "name": "stockcode_kegu",
-                "count": 14
+                "name": "items-center",
+                "count": 182
               },
               {
-                "name": "stockcode_kegu_first",
-                "count": 14
+                "name": "shrink-0",
+                "count": 161
               },
               {
-                "name": "pgc-img",
-                "count": 8
+                "name": "h-[1lh]",
+                "count": 103
               },
               {
-                "name": "caption",
-                "count": 6
+                "name": "group",
+                "count": 99
               },
               {
-                "name": "pgc-h-forward-slash",
-                "count": 4
+                "name": "w-full",
+                "count": 95
+              },
+              {
+                "name": "dark:text-gray-400",
+                "count": 91
+              },
+              {
+                "name": "focus-visible:-outline-offset-2",
+                "count": 76
+              },
+              {
+                "name": "text-gray-400",
+                "count": 76
+              },
+              {
+                "name": "dark:hover:text-gray-300",
+                "count": 75
+              },
+              {
+                "name": "min-w-0",
+                "count": 74
               }
             ]
           }
         ]
-      }
-    },
-    {
-      "source": "openrouter",
-      "name": "OpenRouter",
-      "updatedAt": "2026-12-31T05:08:54.029Z",
-      "current": {
+      },
+      "previous": {
         "capturedAt": "2026-12-31T05:08:54.029Z",
         "itemCount": 2,
         "items": [
@@ -4441,163 +4618,6 @@
             },
             "textLength": 266365,
             "textSha256": "d59c355f0cbdbe17",
-            "keywordHits": {
-              "pricing": 1,
-              "expiration_date": 0,
-              "created": 1,
-              "per_request_limits": 0
-            },
-            "selectorHits": {},
-            "regexHits": {
-              "models-data": 0,
-              "free-price": 0
-            },
-            "topClasses": [
-              {
-                "name": "line",
-                "count": 322
-              },
-              {
-                "name": "flex",
-                "count": 288
-              },
-              {
-                "name": "items-center",
-                "count": 182
-              },
-              {
-                "name": "shrink-0",
-                "count": 161
-              },
-              {
-                "name": "h-[1lh]",
-                "count": 103
-              },
-              {
-                "name": "group",
-                "count": 99
-              },
-              {
-                "name": "w-full",
-                "count": 95
-              },
-              {
-                "name": "dark:text-gray-400",
-                "count": 91
-              },
-              {
-                "name": "focus-visible:-outline-offset-2",
-                "count": 76
-              },
-              {
-                "name": "text-gray-400",
-                "count": 76
-              },
-              {
-                "name": "dark:hover:text-gray-300",
-                "count": 75
-              },
-              {
-                "name": "min-w-0",
-                "count": 74
-              }
-            ]
-          }
-        ]
-      },
-      "previous": {
-        "capturedAt": "2026-12-30T19:07:13.558Z",
-        "itemCount": 2,
-        "items": [
-          {
-            "v": 1,
-            "url": "https://openrouter.ai/api/v1/models",
-            "capturedAt": "2026-12-30T19:06:22.440Z",
-            "httpStatus": 200,
-            "bytes": 998378,
-            "htmlSha256": "16bfbeb44f5f9702",
-            "titleSha256": null,
-            "markers": {
-              "login": false,
-              "captcha": false,
-              "cloudflare": false,
-              "errorPage": false,
-              "consentOnly": false,
-              "spaShell": false,
-              "noDataTable": true
-            },
-            "counts": {
-              "table": 0,
-              "tr": 0,
-              "td": 0,
-              "card": 0,
-              "listItem": 0,
-              "heading": 0,
-              "heading1": 0,
-              "link": 0,
-              "form": 0,
-              "input": 0,
-              "script": 0,
-              "div": 0
-            },
-            "shape": {
-              "hasDataTable": false,
-              "hasCards": false,
-              "scriptToTextRatio": 0
-            },
-            "textLength": 998239,
-            "textSha256": "6daa3fdd3ac8f88f",
-            "keywordHits": {
-              "pricing": 3,
-              "expiration_date": 2,
-              "created": 3,
-              "per_request_limits": 3
-            },
-            "selectorHits": {},
-            "regexHits": {
-              "models-data": 1,
-              "free-price": 18
-            },
-            "topClasses": []
-          },
-          {
-            "v": 1,
-            "url": "https://openrouter.ai/docs/api-reference/limits",
-            "capturedAt": "2026-12-30T19:06:22.992Z",
-            "httpStatus": 200,
-            "bytes": 563311,
-            "htmlSha256": "3bcd243c97dd5c13",
-            "titleSha256": "0e7ba75d029cd940",
-            "markers": {
-              "login": false,
-              "captcha": false,
-              "cloudflare": true,
-              "errorPage": false,
-              "consentOnly": false,
-              "spaShell": false,
-              "noDataTable": false
-            },
-            "counts": {
-              "table": 3,
-              "tr": 10,
-              "td": 24,
-              "card": 1,
-              "listItem": 113,
-              "heading": 16,
-              "heading1": 1,
-              "link": 72,
-              "form": 0,
-              "input": 1,
-              "script": 20,
-              "div": 395
-            },
-            "shape": {
-              "hasDataTable": true,
-              "hasCards": true,
-              "scriptToTextRatio": 0.07
-            },
-            "textLength": 266365,
-            "textSha256": "696d7cc4d49e9589",
             "keywordHits": {
               "pricing": 1,
               "expiration_date": 0,
