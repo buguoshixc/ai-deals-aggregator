@@ -2988,6 +2988,12 @@
       "since": "2026-11-17",
       "endedAt": "2026-11-17"
     },
+    "39d2832e3c8f": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2026-12-31",
+      "endedAt": null
+    },
     "3b1c81a93452": {
       "source": "AppSumo",
       "misses": 2,
@@ -3134,9 +3140,9 @@
     },
     "4d6affa78a34": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-31",
-      "endedAt": null
+      "endedAt": "2026-12-31"
     },
     "4de51b8410b0": {
       "source": "aitools.fyi",
@@ -3570,6 +3576,12 @@
       "since": "2026-11-18",
       "endedAt": "2026-11-18"
     },
+    "8bf0a44a93b7": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2026-12-31",
+      "endedAt": null
+    },
     "8c2a12fcf560": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3690,12 +3702,6 @@
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
     },
-    "9b1c89d641ae": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-29",
-      "endedAt": "2026-12-29"
-    },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3719,6 +3725,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "9e82b6dbb6f0": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2026-12-31",
+      "endedAt": null
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -4136,9 +4148,9 @@
     },
     "f1323ce17329": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2026-12-31",
-      "endedAt": null
+      "endedAt": "2026-12-31"
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -18514,6 +18526,99 @@
       "from": null,
       "to": null,
       "runAt": "2026-12-30T19:07:13.547Z"
+    },
+    {
+      "id": "265f61f05f4d",
+      "at": "2026-12-31",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "对话模型",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2026-12-31T05:08:54.016Z"
+    },
+    {
+      "id": "4d6affa78a34",
+      "at": "2026-12-31",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-31",
+      "runAt": "2026-12-31T05:08:54.016Z",
+      "label": {
+        "title": "LeadStal",
+        "vendor": "LeadStal"
+      }
+    },
+    {
+      "id": "9b1c89d641ae",
+      "at": "2026-12-31",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2026-12-31T05:08:54.016Z"
+    },
+    {
+      "id": "a0c6faf7f6e7",
+      "at": "2026-12-31",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-31T05:08:54.016Z"
+    },
+    {
+      "id": "bc2a1c40c0ac",
+      "at": "2026-12-31",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2026-12-31T05:08:54.016Z"
+    },
+    {
+      "id": "eac187af61fb",
+      "at": "2026-12-31",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "对话模型",
+        "region": "global",
+        "source": "Futuretools",
+        "sourceUrl": "https://futuretools.io/tools/godmode",
+        "verified": false
+      },
+      "runAt": "2026-12-31T05:08:54.016Z"
+    },
+    {
+      "id": "f1323ce17329",
+      "at": "2026-12-31",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2026-12-31",
+      "runAt": "2026-12-31T05:08:54.016Z",
+      "label": {
+        "title": "NotiQ",
+        "vendor": "NotiQ"
+      }
     }
   ]
 }
