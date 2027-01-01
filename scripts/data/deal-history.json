@@ -2762,9 +2762,9 @@
     },
     "0d58e714f67c": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-01",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "0d9b9646f1a5": {
       "source": "AppSumo",
@@ -2801,6 +2801,12 @@
       "misses": 2,
       "since": "2026-12-05",
       "endedAt": "2026-12-05"
+    },
+    "13fe7396378d": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
     },
     "14f39f10f728": {
       "source": "OpenRouter",
@@ -2888,9 +2894,9 @@
     },
     "265f61f05f4d": {
       "source": "IT之家",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-01",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "26a04b07193d": {
       "source": "钛媒体",
@@ -2939,6 +2945,12 @@
       "misses": 2,
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
+    },
+    "2b95f56ce3a1": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
     },
     "2d983b8730bc": {
       "source": "AppSumo",
@@ -3258,6 +3270,12 @@
       "since": "2026-12-29",
       "endedAt": "2026-12-29"
     },
+    "5c45f40df3ed": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
+    },
     "5d66f28a59b5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3281,12 +3299,6 @@
       "misses": 2,
       "since": "2026-11-28",
       "endedAt": "2026-11-28"
-    },
-    "620ef4290482": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-29",
-      "endedAt": "2026-12-29"
     },
     "62e3166acec0": {
       "source": "智谱AI",
@@ -3600,6 +3612,12 @@
       "since": "2026-11-18",
       "endedAt": "2026-11-18"
     },
+    "8b8b44476f52": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
+    },
     "8bf0a44a93b7": {
       "source": "IT之家",
       "misses": 1,
@@ -3720,6 +3738,12 @@
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
     },
+    "9b1c89d641ae": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
+    },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3743,6 +3767,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "9e82b6dbb6f0": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -3833,12 +3863,6 @@
       "misses": 2,
       "since": "2027-01-01",
       "endedAt": "2027-01-01"
-    },
-    "b86002ce8cef": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2027-01-01",
-      "endedAt": null
     },
     "b9120287876e": {
       "source": "快科技",
@@ -4152,6 +4176,12 @@
       "since": "2026-11-15",
       "endedAt": "2026-11-16"
     },
+    "ede73aa7a497": {
+      "source": "IT之家",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
+    },
     "ee446d349239": {
       "source": "AppSumo",
       "misses": 2,
@@ -4175,12 +4205,6 @@
       "misses": 2,
       "since": "2026-12-08",
       "endedAt": "2026-12-08"
-    },
-    "f1323ce17329": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-31",
-      "endedAt": "2026-12-31"
     },
     "f34797ef8750": {
       "source": "AppSumo",
@@ -18874,6 +18898,211 @@
         "title": "Stork.ai",
         "vendor": "Stork.ai"
       }
+    },
+    {
+      "id": "086534ebceeb",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "0d58e714f67c",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-01",
+      "runAt": "2027-01-01T19:31:02.978Z",
+      "label": {
+        "title": "Raft",
+        "vendor": "Raft"
+      }
+    },
+    {
+      "id": "265f61f05f4d",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-01",
+      "runAt": "2027-01-01T19:31:02.978Z",
+      "label": {
+        "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动",
+        "vendor": "DeepSeek"
+      }
+    },
+    {
+      "id": "48797d65b09b",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "620ef4290482",
+      "at": "2027-01-02",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "7437a9daf972",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "796d7352dd07",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "8e4af3df250c",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "a0c6faf7f6e7",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "bc2a1c40c0ac",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "c61916544faf",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-04",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "c6fee0cf11a5",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "e898c0e3d4da",
+      "at": "2027-01-02",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "API服务",
+        "region": "cn",
+        "source": "IT之家",
+        "sourceUrl": "https://www.ithome.com/rss/",
+        "verified": false
+      },
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "e9d1bf9f15a6",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-01",
+      "to": "2027-01-04",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "f1323ce17329",
+      "at": "2027-01-02",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "f1323ce17329",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2026-12-30",
+      "to": "2027-01-02",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "f6162b846e0e",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "fa69020c164a",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-02",
+      "to": "2027-01-05",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "ff8cbecdd5f6",
+      "at": "2027-01-02",
+      "type": "expiry_changed",
+      "field": "expiresAt",
+      "from": "2027-01-01",
+      "to": "2027-01-04",
+      "origin": "observed",
+      "runAt": "2027-01-01T19:31:02.978Z"
     }
   ]
 }
