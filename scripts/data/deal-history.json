@@ -2760,6 +2760,12 @@
       "since": "2026-12-04",
       "endedAt": "2026-12-04"
     },
+    "0d58e714f67c": {
+      "source": "AppSumo",
+      "misses": 1,
+      "since": "2027-01-01",
+      "endedAt": null
+    },
     "0d9b9646f1a5": {
       "source": "AppSumo",
       "misses": 2,
@@ -3338,9 +3344,9 @@
     },
     "698be3290114": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-01",
-      "endedAt": null
+      "endedAt": "2027-01-01"
     },
     "69a0d047e3f9": {
       "source": "Futuretools",
@@ -3672,12 +3678,6 @@
       "since": "2026-11-19",
       "endedAt": "2026-11-20"
     },
-    "9501997de47a": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-25",
-      "endedAt": "2026-12-25"
-    },
     "95c17c6f4b2a": {
       "source": "快科技",
       "misses": 1,
@@ -3720,12 +3720,6 @@
       "since": "2026-12-22",
       "endedAt": "2026-12-22"
     },
-    "9b1c89d641ae": {
-      "source": "AppSumo",
-      "misses": 1,
-      "since": "2027-01-01",
-      "endedAt": null
-    },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
       "misses": 2,
@@ -3749,12 +3743,6 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
-    },
-    "9e82b6dbb6f0": {
-      "source": "AppSumo",
-      "misses": 2,
-      "since": "2026-12-31",
-      "endedAt": "2027-01-01"
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -3842,6 +3830,12 @@
     },
     "b63e21241678": {
       "source": "OpenRouter",
+      "misses": 2,
+      "since": "2027-01-01",
+      "endedAt": "2027-01-01"
+    },
+    "b86002ce8cef": {
+      "source": "AppSumo",
       "misses": 1,
       "since": "2027-01-01",
       "endedAt": null
@@ -4064,9 +4058,9 @@
     },
     "deb7c8e2557d": {
       "source": "Futuretools",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-01",
-      "endedAt": null
+      "endedAt": "2027-01-01"
     },
     "dfa07fdc244d": {
       "source": "AppSumo",
@@ -18807,6 +18801,79 @@
       "to": null,
       "origin": "observed",
       "runAt": "2027-01-01T02:21:53.369Z"
+    },
+    {
+      "id": "698be3290114",
+      "at": "2027-01-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-01",
+      "runAt": "2027-01-01T05:31:48.520Z",
+      "label": {
+        "title": "More Good Reviews",
+        "vendor": "More Good"
+      }
+    },
+    {
+      "id": "9501997de47a",
+      "at": "2027-01-01",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2027-01-01T05:31:48.520Z"
+    },
+    {
+      "id": "9e82b6dbb6f0",
+      "at": "2027-01-01",
+      "type": "restored",
+      "field": null,
+      "from": null,
+      "to": null,
+      "runAt": "2027-01-01T05:31:48.520Z"
+    },
+    {
+      "id": "a0c6faf7f6e7",
+      "at": "2027-01-01",
+      "type": "updated",
+      "field": "sourceUrl",
+      "from": "https://appsumo.com/collections/ending-soon/",
+      "to": "https://appsumo.com/collections/new/",
+      "origin": "observed",
+      "runAt": "2027-01-01T05:31:48.520Z"
+    },
+    {
+      "id": "b63e21241678",
+      "at": "2027-01-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-01",
+      "runAt": "2027-01-01T05:31:48.520Z",
+      "label": {
+        "title": "ScaleDown: Toolcall (free)",
+        "vendor": "ScaleDown"
+      }
+    },
+    {
+      "id": "deb7c8e2557d",
+      "at": "2027-01-01",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-01",
+      "runAt": "2027-01-01T05:31:48.520Z",
+      "label": {
+        "title": "Stork.ai",
+        "vendor": "Stork.ai"
+      }
     }
   ]
 }
