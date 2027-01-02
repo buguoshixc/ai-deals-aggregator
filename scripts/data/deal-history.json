@@ -2804,9 +2804,9 @@
     },
     "13fe7396378d": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-02",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "14f39f10f728": {
       "source": "OpenRouter",
@@ -2948,9 +2948,9 @@
     },
     "2b95f56ce3a1": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-02",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "2d983b8730bc": {
       "source": "AppSumo",
@@ -3011,6 +3011,12 @@
       "misses": 2,
       "since": "2026-11-17",
       "endedAt": "2026-11-17"
+    },
+    "38dcebb31d86": {
+      "source": "Futuretools",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
     },
     "39d2832e3c8f": {
       "source": "Futuretools",
@@ -3272,9 +3278,9 @@
     },
     "5c45f40df3ed": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-02",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "5d66f28a59b5": {
       "source": "AppSumo",
@@ -3407,6 +3413,12 @@
       "misses": 2,
       "since": "2026-11-23",
       "endedAt": "2026-11-23"
+    },
+    "70429356df40": {
+      "source": "OpenRouter",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
     },
     "717bfce842bf": {
       "source": "快科技",
@@ -3614,9 +3626,9 @@
     },
     "8b8b44476f52": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-02",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "8bf0a44a93b7": {
       "source": "IT之家",
@@ -3740,9 +3752,9 @@
     },
     "9b1c89d641ae": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-02",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "9b734ca08ce5": {
       "source": "aitools.fyi",
@@ -3770,9 +3782,9 @@
     },
     "9e82b6dbb6f0": {
       "source": "AppSumo",
-      "misses": 1,
+      "misses": 2,
       "since": "2027-01-02",
-      "endedAt": null
+      "endedAt": "2027-01-02"
     },
     "a01ebd902884": {
       "source": "AppSumo",
@@ -3809,6 +3821,12 @@
       "misses": 2,
       "since": "2026-11-12",
       "endedAt": "2026-11-12"
+    },
+    "a51acd912e48": {
+      "source": "OpenRouter",
+      "misses": 1,
+      "since": "2027-01-02",
+      "endedAt": null
     },
     "a679dc7e78c6": {
       "source": "aitools.fyi",
@@ -19103,6 +19121,113 @@
       "to": "2027-01-04",
       "origin": "observed",
       "runAt": "2027-01-01T19:31:02.978Z"
+    },
+    {
+      "id": "13fe7396378d",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-02",
+      "runAt": "2027-01-02T04:58:09.317Z",
+      "label": {
+        "title": "CubeWP Sites",
+        "vendor": "CubeWP Sites"
+      }
+    },
+    {
+      "id": "2b95f56ce3a1",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-02",
+      "runAt": "2027-01-02T04:58:09.317Z",
+      "label": {
+        "title": "Boost.space AgentOS",
+        "vendor": "Boost.space AgentOS"
+      }
+    },
+    {
+      "id": "5c45f40df3ed",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-02",
+      "runAt": "2027-01-02T04:58:09.317Z",
+      "label": {
+        "title": "CluGTM (formerly Cleanlist AI)",
+        "vendor": "CluGTM"
+      }
+    },
+    {
+      "id": "8b8b44476f52",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-02",
+      "runAt": "2027-01-02T04:58:09.317Z",
+      "label": {
+        "title": "Webclaw",
+        "vendor": "Webclaw"
+      }
+    },
+    {
+      "id": "9b1c89d641ae",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-02",
+      "runAt": "2027-01-02T04:58:09.317Z",
+      "label": {
+        "title": "PostDashPro",
+        "vendor": "PostDashPro"
+      }
+    },
+    {
+      "id": "9e82b6dbb6f0",
+      "at": "2027-01-02",
+      "type": "ended",
+      "field": null,
+      "from": null,
+      "to": null,
+      "reason": "source_no_longer_lists",
+      "firstMissedAt": "2027-01-02",
+      "runAt": "2027-01-02T04:58:09.317Z",
+      "label": {
+        "title": "Stride",
+        "vendor": "Stride"
+      }
+    },
+    {
+      "id": "db43725e0ace",
+      "at": "2027-01-02",
+      "type": "created",
+      "field": null,
+      "from": null,
+      "to": null,
+      "fields": {
+        "type": "tool",
+        "category": "图像绘画",
+        "region": "global",
+        "source": "Futuretools",
+        "sourceUrl": "https://futuretools.io/tools/magic-eraser",
+        "verified": false
+      },
+      "runAt": "2027-01-02T04:58:09.317Z"
     }
   ]
 }
